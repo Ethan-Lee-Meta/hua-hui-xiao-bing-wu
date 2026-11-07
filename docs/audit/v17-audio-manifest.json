@@ -1,0 +1,458 @@
+{
+  "score": "Instrumental emotions",
+  "containsVoice": false,
+  "boardMusic": "Odd levels: Chrysocome; even levels: The Penguin March; short user-supplied instrumental score excerpts",
+  "movieRecordingIncluded": true,
+  "approvedAudition": "tools/audio-v17/approved-audition.json",
+  "totalBytes": 429108,
+  "clips": [
+    {
+      "id": "tap_0",
+      "seconds": 0.2,
+      "bytes": 1793,
+      "peakDbFS": -16.81,
+      "rmsDbFS": -29.75,
+      "sha256": "f163d9a0576accf9b6969c386dd600afab461a58ad8548258a44533fe9c7080c"
+    },
+    {
+      "id": "bump_0",
+      "seconds": 1.35,
+      "bytes": 7316,
+      "peakDbFS": -5.75,
+      "rmsDbFS": -20.04,
+      "sha256": "06a52b7291bbd44d091d842edc53ce9dd5bd3fb00d1be55bf6120cc030f30dc2",
+      "containsVoice": false,
+      "source": "tools/audio-v17/04_受阻_诙谐小遗憾.wav",
+      "sourceSha256": "f1fd4f4ed3af9650ccb7e09889aa96cc7cef19e8d603a79f4777deb6cc333f5c",
+      "transform": "volume=-3dB"
+    },
+    {
+      "id": "chirp_0",
+      "seconds": 0.6,
+      "bytes": 4144,
+      "peakDbFS": -21.16,
+      "rmsDbFS": -35.23,
+      "sha256": "8c8714ea7451f0ca7f41a9e8199bf7863b36d2734bf8eec52ae3cc524f962b75"
+    },
+    {
+      "id": "rustle_0",
+      "seconds": 0.7,
+      "bytes": 4771,
+      "peakDbFS": -19.77,
+      "rmsDbFS": -34.86,
+      "sha256": "6c909be4ba1b62d5acc94d16ee0f4fc2720d6d6759f65f412095d4296d5eb18b"
+    },
+    {
+      "id": "tap_1",
+      "seconds": 0.2,
+      "bytes": 1793,
+      "peakDbFS": -17.03,
+      "rmsDbFS": -29.75,
+      "sha256": "34ec530913e84ab3bd418d4b24e84a0ef65953b0a9e50a3efdaa6bd1514a1691"
+    },
+    {
+      "id": "bump_1",
+      "seconds": 1.4303,
+      "bytes": 7676,
+      "peakDbFS": -6.05,
+      "rmsDbFS": -20.05,
+      "sha256": "141464a1742ac2adb93323fd93615fde37a8b1485e91e03027bc75c488e38a80",
+      "containsVoice": false,
+      "source": "tools/audio-v17/04_受阻_诙谐小遗憾.wav",
+      "sourceSha256": "f1fd4f4ed3af9650ccb7e09889aa96cc7cef19e8d603a79f4777deb6cc333f5c",
+      "transform": "asetrate=41625,aresample=44100,volume=-3dB"
+    },
+    {
+      "id": "chirp_1",
+      "seconds": 0.6,
+      "bytes": 4144,
+      "peakDbFS": -21.01,
+      "rmsDbFS": -35.23,
+      "sha256": "9853b8a6bd4b82ef6c767067edac9edaac1e6243bf8926a1a8cee2d818e6c760"
+    },
+    {
+      "id": "rustle_1",
+      "seconds": 0.7,
+      "bytes": 4771,
+      "peakDbFS": -20.81,
+      "rmsDbFS": -35.07,
+      "sha256": "944d71c79635b752235e0d89582eedc1d03c8bbcee954ef79daff54ea202e64e"
+    },
+    {
+      "id": "tap_2",
+      "seconds": 0.2,
+      "bytes": 1793,
+      "peakDbFS": -17.49,
+      "rmsDbFS": -29.74,
+      "sha256": "b69ba06222395876c45b2e2cc2dd2d42c35a5ea0527d2fcb5ed2253b28758204"
+    },
+    {
+      "id": "bump_2",
+      "seconds": 1.2743,
+      "bytes": 6956,
+      "peakDbFS": -5.88,
+      "rmsDbFS": -20.01,
+      "sha256": "fcbba6c958f5f4938767ed98d5633ffb611246f16eb7f42a18810d9f4159f398",
+      "containsVoice": false,
+      "source": "tools/audio-v17/04_受阻_诙谐小遗憾.wav",
+      "sourceSha256": "f1fd4f4ed3af9650ccb7e09889aa96cc7cef19e8d603a79f4777deb6cc333f5c",
+      "transform": "asetrate=46722,aresample=44100,volume=-3dB"
+    },
+    {
+      "id": "chirp_2",
+      "seconds": 0.6,
+      "bytes": 4144,
+      "peakDbFS": -21.08,
+      "rmsDbFS": -35.22,
+      "sha256": "2eb2d949aa5916baa1f8491a9383ae08aa3d72ecc8d5f8824d91ef3067085f77"
+    },
+    {
+      "id": "rustle_2",
+      "seconds": 0.7,
+      "bytes": 4771,
+      "peakDbFS": -20.91,
+      "rmsDbFS": -34.94,
+      "sha256": "a0bbb7beeda7cf8c0fc02d530a6601c1347f4d08a359955080cfcc8cc7f295b2"
+    },
+    {
+      "id": "open",
+      "seconds": 0.32,
+      "bytes": 2577,
+      "peakDbFS": -19.24,
+      "rmsDbFS": -30.44,
+      "sha256": "eb58c45d4464ac8eff54b7c5d6bea0f1b840823b25165967608853b5ef42ae9b"
+    },
+    {
+      "id": "close",
+      "seconds": 0.295,
+      "bytes": 2420,
+      "peakDbFS": -19.41,
+      "rmsDbFS": -32.12,
+      "sha256": "67729c76c326fea7aaf7354bbb0fc48b4862a69f583cbf98e2e2f77990bc74ac"
+    },
+    {
+      "id": "ready",
+      "seconds": 8.8,
+      "bytes": 53372,
+      "peakDbFS": -4.82,
+      "rmsDbFS": -20.09,
+      "sha256": "d4e4b89fa27c1a2d6c957d436fcdb0891e4e60eae9139c7cf785ce1f1b51ff56",
+      "containsVoice": false,
+      "source": "tools/audio-v17/08_加载_活泼小乐队.wav",
+      "sourceSha256": "51de46b7c939e53aa4a84757cccbe69e49e99a3d4ae4b62a1f0f4a9c63d1b7e0",
+      "transform": "volume=-3dB"
+    },
+    {
+      "id": "level",
+      "seconds": 0.47,
+      "bytes": 2876,
+      "peakDbFS": -3.26,
+      "rmsDbFS": -14.28,
+      "sha256": "b9671e47f72868831ca19cc9ae8be414074fbc36a99f3a5f9c20b37f9b46272c"
+    },
+    {
+      "id": "depart",
+      "seconds": 0.18,
+      "bytes": 1436,
+      "peakDbFS": -3.15,
+      "rmsDbFS": -14.05,
+      "sha256": "530a2b261906bea824522f47d10114e2bfb1280a324598ad932cc9121a9f6a42"
+    },
+    {
+      "id": "ice_glide",
+      "seconds": 1.04,
+      "bytes": 6809,
+      "peakDbFS": -17.58,
+      "rmsDbFS": -31.4,
+      "sha256": "ffb76889a671941d8cb79ecf4fd05c2581e2305d8de24ef8eb4662946d04d5a3"
+    },
+    {
+      "id": "brake",
+      "seconds": 0.24,
+      "bytes": 1676,
+      "peakDbFS": -2.62,
+      "rmsDbFS": -19.15,
+      "sha256": "9c56d77df730c76087c4dd494869304f876836103e165e93b11dd8cc940d476c"
+    },
+    {
+      "id": "seat",
+      "seconds": 0.95,
+      "bytes": 5276,
+      "peakDbFS": -8.27,
+      "rmsDbFS": -20.05,
+      "sha256": "4147ab000ff41d9df33323f784d09aec6516d0c944f784d21e8acdb4e3200e5a",
+      "containsVoice": false,
+      "source": "tools/audio-v17/06_机关开启_发现办法.wav",
+      "sourceSha256": "cacfa03d916834f289f81d2419ddfbf570648f2adb3df5afa3b96f08bbe18123",
+      "transform": "volume=-3dB"
+    },
+    {
+      "id": "pair",
+      "seconds": 0.705,
+      "bytes": 4771,
+      "peakDbFS": -10.9,
+      "rmsDbFS": -23.91,
+      "sha256": "c2caa46e349855e6522dceb22d85d696bc965c3203136dc7a559751f57ef6caa"
+    },
+    {
+      "id": "home",
+      "seconds": 1.05,
+      "bytes": 5756,
+      "peakDbFS": -6.48,
+      "rmsDbFS": -20.08,
+      "sha256": "47314306935804e2286aeb9df7436d4e720c6195c00a3d87265c701c6cf40c08",
+      "containsVoice": false,
+      "source": "tools/audio-v17/01_普通归家_开心上扬.wav",
+      "sourceSha256": "22af6583509a5ac8c02adb23cec45f00543a0a83551d9463f5e3213e8c6f01b5",
+      "transform": "volume=-3dB"
+    },
+    {
+      "id": "hint",
+      "seconds": 0.71,
+      "bytes": 4928,
+      "peakDbFS": -14.56,
+      "rmsDbFS": -26.96,
+      "sha256": "a3eef1ffb085fada5bd5fb7d6226837cc9ebc86066d57fbb7acad04357a315bc"
+    },
+    {
+      "id": "full",
+      "seconds": 0.58,
+      "bytes": 4144,
+      "peakDbFS": -17.71,
+      "rmsDbFS": -30.37,
+      "sha256": "f7e243560399ed4ee5e202fae136cc191c96c5ddcb5fb904f82c3efef2ed1465"
+    },
+    {
+      "id": "undo",
+      "seconds": 0.85,
+      "bytes": 4796,
+      "peakDbFS": -6.14,
+      "rmsDbFS": -20.38,
+      "sha256": "9c110ed31bd20edb42b381bf15740e4e435452c269df5348e7280fc4baf9aa07",
+      "containsVoice": false,
+      "source": "tools/audio-v17/07_撤销_轻轻退回.wav",
+      "sourceSha256": "28f06d1438b1fa5b33f5661c09ec11f0e0929cd5b19aca707e6e9e5ac7ba1867",
+      "transform": "volume=-3dB"
+    },
+    {
+      "id": "restart",
+      "seconds": 0.56,
+      "bytes": 3987,
+      "peakDbFS": -17.38,
+      "rmsDbFS": -29.18,
+      "sha256": "0fdcc638e1045583be04242e9f627c89e3542dd0429aae62fb715943b260ded2"
+    },
+    {
+      "id": "outfit",
+      "seconds": 0.495,
+      "bytes": 3517,
+      "peakDbFS": -16.87,
+      "rmsDbFS": -28.98,
+      "sha256": "1c6809c1a3e741685cbba93a681dfeb31a384054a6e826131ced41642f31fdcb"
+    },
+    {
+      "id": "house",
+      "seconds": 0.56,
+      "bytes": 3987,
+      "peakDbFS": -15.02,
+      "rmsDbFS": -27.22,
+      "sha256": "2150942e79bf81bebf931c0a4a7b87bf0ef305ef0392d4d601008ed3cd16a54e"
+    },
+    {
+      "id": "launch",
+      "seconds": 0.65,
+      "bytes": 4458,
+      "peakDbFS": -21.43,
+      "rmsDbFS": -35.24,
+      "sha256": "64611bab57e955d354785362c5e60c6c366920da5fd3ea37b3c92f0e1713decd"
+    },
+    {
+      "id": "spark",
+      "seconds": 0.75,
+      "bytes": 5085,
+      "peakDbFS": -19.99,
+      "rmsDbFS": -34.95,
+      "sha256": "faee84c581d6dd81477e8af6efc82c21968e21ad91a6b81d71f8bf90eba71293"
+    },
+    {
+      "id": "win",
+      "seconds": 3.8,
+      "bytes": 19556,
+      "peakDbFS": -4.29,
+      "rmsDbFS": -21.94,
+      "sha256": "738027a7206a3a6160172e52696c8c93c9892eb93ee6654159bfebfb1b634733",
+      "containsVoice": false,
+      "source": "tools/audio-v17/05_过关_胜利短礼乐.wav",
+      "sourceSha256": "1d86e663ef1e4919ce84dd43d647bf8dc585e5c6e563e16a68555e3082d592e9",
+      "transform": "volume=-3dB"
+    },
+    {
+      "id": "result",
+      "seconds": 0.37,
+      "bytes": 2396,
+      "peakDbFS": -3.33,
+      "rmsDbFS": -13.25,
+      "sha256": "0489bf12ad087b5f47b58c0684fcafb12b5147f12e9a7551dbd40c5f6e0c3493"
+    },
+    {
+      "id": "sneeze",
+      "seconds": 0.78,
+      "bytes": 5241,
+      "peakDbFS": -20.03,
+      "rmsDbFS": -36.51,
+      "sha256": "17af9ac0e80f6e284ed069de3a3a3cf87838eaefe9105aa48743d1ea8d4efd5e"
+    },
+    {
+      "id": "doze",
+      "seconds": 1.05,
+      "bytes": 6965,
+      "peakDbFS": -24.84,
+      "rmsDbFS": -38.62,
+      "sha256": "11449ed69c1e2689d46e5babb195be68797a013946ad17aab85aa0d931e1b43f"
+    },
+    {
+      "id": "hop",
+      "seconds": 0.325,
+      "bytes": 2577,
+      "peakDbFS": -18.23,
+      "rmsDbFS": -30.72,
+      "sha256": "9c622eaa2e9a112cce08148351283fd242e7d7b66cb4fc3554cf6b2c0d8af2e7"
+    },
+    {
+      "id": "cuddle",
+      "seconds": 0.76,
+      "bytes": 5241,
+      "peakDbFS": -18.45,
+      "rmsDbFS": -30.23,
+      "sha256": "fb77dbc2bd8288f3b72fd2f7f16c452b633508ba5c1bff35e66ba4191db3f06d"
+    },
+    {
+      "id": "snowball",
+      "seconds": 0.8,
+      "bytes": 5398,
+      "peakDbFS": -19.77,
+      "rmsDbFS": -36.28,
+      "sha256": "5da2dc98adb20f989273321ed049f6d52427bc0a045adf72b9f72e419814ab7a"
+    },
+    {
+      "id": "dance",
+      "seconds": 0.83,
+      "bytes": 5555,
+      "peakDbFS": -19.06,
+      "rmsDbFS": -30.42,
+      "sha256": "9703d5b7779c34c39a70c5611a1a7c15741c25ee8a32a82955ed1f2a79482f65"
+    },
+    {
+      "id": "dizzy",
+      "seconds": 0.605,
+      "bytes": 4301,
+      "peakDbFS": -18.19,
+      "rmsDbFS": -29.61,
+      "sha256": "765b5f9a6619940616cbeaf578d7fe3d2e0f23fc8551cd1cff2c203c7b83ac35"
+    },
+    {
+      "id": "grumpy",
+      "seconds": 0.45,
+      "bytes": 3360,
+      "peakDbFS": -21.8,
+      "rmsDbFS": -34.32,
+      "sha256": "b15220d73031866b60a9fa75cbd8487e57d5c4ad36a623846381ac49d369a9ef"
+    },
+    {
+      "id": "blink",
+      "seconds": 0.12,
+      "bytes": 1323,
+      "peakDbFS": -30.45,
+      "rmsDbFS": -42.28,
+      "sha256": "f99da5ca22b7e18fa9240f7e4f09809b497798a6c0c0c7702f38983fb5cc6905"
+    },
+    {
+      "id": "junction",
+      "seconds": 0.32,
+      "bytes": 2156,
+      "peakDbFS": -3.3,
+      "rmsDbFS": -12.6,
+      "sha256": "7808b44de03b0dd77f37bd0e6d7dd81834e171023e39f2b1057f728ea015107e"
+    },
+    {
+      "id": "gate_close",
+      "seconds": 0.26,
+      "bytes": 1796,
+      "peakDbFS": -3.31,
+      "rmsDbFS": -13.02,
+      "sha256": "ab3dbe4b87163b474ed9558267162b4d8718429e9aee74ee33e6855669b9c732"
+    },
+    {
+      "id": "combo3",
+      "seconds": 1.65,
+      "bytes": 8756,
+      "peakDbFS": -4.02,
+      "rmsDbFS": -20.29,
+      "sha256": "4915608cda3f7721a114207d0c336fbd51fcdf8f770d3cfaed19ad938f8a7790",
+      "containsVoice": false,
+      "source": "tools/audio-v17/02_三连归家_小庆祝.wav",
+      "sourceSha256": "4aee9538e145160da2bb7897f3b2b1ba29ce13a9cb957351e246107e9ac696c1",
+      "transform": "volume=-3dB"
+    },
+    {
+      "id": "combo4",
+      "seconds": 1.8403,
+      "bytes": 9716,
+      "peakDbFS": -4.4,
+      "rmsDbFS": -20.56,
+      "sha256": "d45acd095928d150d36059bce6a5571ddcbc4691ef58591e6bc8dda3b635f8d1",
+      "containsVoice": false,
+      "source": "tools/audio-v17/02_三连归家_小庆祝.wav",
+      "sourceSha256": "4aee9538e145160da2bb7897f3b2b1ba29ce13a9cb957351e246107e9ac696c1",
+      "transform": "asetrate=46722,aresample=44100,atempo=0.8899,apad=pad_dur=0.1,volume=-3dB"
+    },
+    {
+      "id": "combo5",
+      "seconds": 2.35,
+      "bytes": 12236,
+      "peakDbFS": -3.84,
+      "rmsDbFS": -20.27,
+      "sha256": "aa33c65dcde86f06034bf1efb48ab499be002c533e9c0a838dfa172b6a732fd3",
+      "containsVoice": false,
+      "source": "tools/audio-v17/03_多连归家_热烈庆祝.wav",
+      "sourceSha256": "18746fda4506e6ba1ff2762fc4f059b6b09a035505b8293cc91390c6b34c5caf",
+      "transform": "volume=-3dB"
+    },
+    {
+      "id": "board_music",
+      "seconds": 15.35,
+      "bytes": 77276,
+      "peakDbFS": -3.9,
+      "rmsDbFS": -19.37,
+      "sha256": "d01882b7f69b6f1a9eb6c2aa109f1dc11cfbf8c6ad3bf54f9661196ff61fab65",
+      "containsVoice": false,
+      "source": "tools/audio-v17/film/board_music.wav",
+      "sourceSha256": "b8f4c4efe5463c60d9a280b3bfecabd5833bc307f91044a857c36f4315c5382a",
+      "film": "Chrysocome",
+      "artist": "Lorne Balfe",
+      "sourceStartSeconds": 5.0,
+      "sourceLengthSeconds": 15.8,
+      "loopCrossfadeSeconds": 0.45,
+      "pitchChangeSemitones": 0,
+      "decodedSeamJump": 0.008061
+    },
+    {
+      "id": "board_music_march",
+      "seconds": 15.75,
+      "bytes": 79316,
+      "peakDbFS": -4.76,
+      "rmsDbFS": -21.73,
+      "sha256": "97a31cf77cd12cafc4430a45d6d54ea40ff67db467074cf7dd85d0dce58cbe9a",
+      "containsVoice": false,
+      "source": "tools/audio-v17/film/board_music_march.wav",
+      "sourceSha256": "0a7af0a3ae1a270c51c127e192d1f1dc79a5069077cb5af770cc8dc108600ab8",
+      "film": "The Penguin March",
+      "artist": "Harry Gregson-Williams",
+      "sourceStartSeconds": 6.0,
+      "sourceLengthSeconds": 16.2,
+      "loopCrossfadeSeconds": 0.45,
+      "pitchChangeSemitones": 0,
+      "decodedSeamJump": 0.020125
+    }
+  ]
+}

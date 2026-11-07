@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-02",
+  "unit": "bytes (MB uses 1,000,000 bytes)",
+  "baselineWebBytes": null,
+  "builds": {
+    "web-mobile": {
+      "totalBytes": 2881900,
+      "textureBytes": 957834,
+      "fileCount": 46,
+      "referenceArtExcluded": true,
+      "under4000000": true
+    },
+    "wechatgame": {
+      "totalBytes": 2811010,
+      "textureBytes": 983812,
+      "fileCount": 51,
+      "referenceArtExcluded": true,
+      "under4000000": true
+    }
+  },
+  "webReductionPercent": null,
+  "originalArtUnchanged": null,
+  "wechatAppId": "wx6ac3f5090a6b99c5",
+  "wechatStatus": "Local export only; documented test AppID, no device or upload verification"
+}

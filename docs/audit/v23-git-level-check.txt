@@ -1,0 +1,5 @@
+
+> ice-island-elements@23.0.0 levels
+> tsc -p tsconfig.puzzle.json && node tools/level-catalog.mjs check
+
+All levels and complete witnesses are valid.

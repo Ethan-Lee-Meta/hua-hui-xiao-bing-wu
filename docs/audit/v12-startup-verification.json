@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "actualAtlasBytesIdentical": true,
+  "atlasSha256": "0fc671260e48918d985e208ca642a5abf97f52e559c071df8d9f1d34788dead6",
+  "realAtlasWidth": 724,
+  "realAtlasHeight": 543,
+  "errors": []
+}

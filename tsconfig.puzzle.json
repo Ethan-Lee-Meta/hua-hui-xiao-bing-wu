@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "commonjs",
+    "outDir": ".puzzle-build",
+    "strict": true,
+    "skipLibCheck": true
+  },
+  "include": [
+    "assets/scripts/PuzzleRules.ts",
+    "assets/scripts/PuzzleSolver.ts",
+    "assets/scripts/PuzzleSession.ts",
+    "assets/scripts/BoardLayout.ts",
+    "assets/scripts/Appearance.ts",
+    "assets/scripts/PenguinPersonality.ts",
+    "assets/scripts/AudioPolicy.ts",
+    "assets/scripts/IglooAppearance.ts",
+    "assets/scripts/HomeCombo.ts",
+    "assets/scripts/SceneThemes.ts",
+    "assets/scripts/CampaignProgress.ts",
+    "assets/scripts/EndlessJourney.ts",
+    "assets/scripts/HudLayout.ts",
+    "assets/scripts/RewardedAds.ts",
+    "assets/scripts/AdSettings.ts"
+  ]
+}

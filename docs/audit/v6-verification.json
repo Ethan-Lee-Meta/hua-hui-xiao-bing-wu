@@ -1,0 +1,52 @@
+{
+  "baseline": "用户附件 V5 Lean，以同一 Cocos Creator 3.8.8 重新构建微信包",
+  "wechatV5Bytes": 2807169,
+  "wechatV6Bytes": 2811010,
+  "webV6Bytes": 2881900,
+  "protectedAssetsUnchanged": true,
+  "protectedFiles": [
+    "assets/scenes/Main.scene",
+    "assets/resources/skins/arctic.json",
+    "assets/resources/elements/terrain.png",
+    "assets/resources/elements/penguins.png",
+    "assets/resources/elements/igloos.png",
+    "assets/resources/elements/accessories.png",
+    "assets/resources/island/reference-ice.png",
+    "assets/resources/island/modular-arctic.jpg",
+    "assets/resources/levels/catalog.json"
+  ],
+  "animations": {
+    "solo": 16,
+    "adjacentPair": 12,
+    "collision": 10
+  },
+  "tests": {
+    "passed": 28,
+    "failed": 0,
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "engineDeclarationSkipLibCheck": true
+  },
+  "runtime": {
+    "adjacentLevel": "challenge-02",
+    "observedSeconds": 66.565,
+    "ambientEvents": 66,
+    "pairEvents": 13,
+    "observedVariants": 24,
+    "logicalStateUnchanged": true,
+    "houseClickCycles": [
+      "1",
+      "2",
+      "0"
+    ],
+    "houseSelectionSurvivesUndoAndReload": true,
+    "placeholderLabelCount": 0,
+    "routineStopPlateHidden": true,
+    "gameErrors": 0,
+    "browserOnly404": "favicon.ico",
+    "sampledAllMotionBranches": 38
+  },
+  "wechatDeviceTested": false,
+  "published": false,
+  "wechatDeltaBytes": 3841,
+  "wechatDeltaPercent": 0.137
+}

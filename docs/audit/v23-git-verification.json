@@ -1,0 +1,72 @@
+{
+  "recordedAtUtc": "2026-11-07T10:30:50.8124759Z",
+  "clientDate": "2026-11-07",
+  "phase": "pre-commit verification",
+  "version": "23.0.0",
+  "creator": "3.8.8",
+  "node": "v24.13.0",
+  "npm": "11.6.2",
+  "git": "git version 2.52.0.windows.1",
+  "checks": {
+    "freshNpmCi": "passed",
+    "testsPassed": 113,
+    "testsFailed": 0,
+    "levelCatalogAndWitnesses": "passed",
+    "fullCreatorTypecheck": "passed"
+  },
+  "evidence": {
+    "testLog": "v23-git-tests.txt",
+    "levelLog": "v23-git-level-check.txt",
+    "earlierBrowserReport": "v23-browser-report.json",
+    "earlierWechatUpload": "v23-wechat-upload.json"
+  },
+  "sourceComparisonBeforeDocumentation": {
+    "compared": 557,
+    "onlyDifference": "docs/audit/v22-journey-generation.json",
+    "note": "Historical generated audit output; runtime/source/assets matched the verified V23 stage."
+  },
+  "scope": "Documentation, branding, verification evidence and Git metadata; no game logic or runtime asset change.",
+  "rebuiltForGit": false,
+  "rebuildReason": "Only documentation and repository metadata changed; prior V23 build/browser evidence retained, fresh source tests re-run.",
+  "remoteVisibility": "private",
+  "release": {
+    "wechatCodeUploaded": true,
+    "reviewSubmitted": false,
+    "published": false,
+    "adsEnabled": false,
+    "cloudDeployed": false,
+    "realAdPlaybackVerified": false
+  },
+  "contentAudit": {
+    "trackedFiles": 580,
+    "trackedBytes": 50328627,
+    "largestFiles": [
+      {
+        "path": "tools/audio-v17/00_纯乐器情绪总试听.wav",
+        "bytes": 9261102
+      },
+      {
+        "path": "tools/audio-v17/film/board_music_march.wav",
+        "bytes": 4286622
+      },
+      {
+        "path": "tools/audio-v17/film/board_music.wav",
+        "bytes": 4180782
+      },
+      {
+        "path": "tools/audio-v20/board_music.wav",
+        "bytes": 3528102
+      },
+      {
+        "path": "tools/audio-v20/board_music_march.wav",
+        "bytes": 3342418
+      }
+    ],
+    "unexpectedTrackedFiles": [],
+    "secretPatternMatches": [],
+    "secretScanScope": "Tracked content; known token/private-key/literal-secret patterns, not an exhaustive guarantee.",
+    "runtimeAndToolFilesCompared": 381,
+    "runtimeOrToolDifferencesFromVerifiedV23": [],
+    "missingDocumentationLinks": []
+  }
+}

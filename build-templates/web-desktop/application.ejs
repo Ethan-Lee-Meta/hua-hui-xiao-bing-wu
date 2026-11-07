@@ -1,0 +1,29 @@
+<%- include(versionCheckTemplate, { version: '1.0.0'}) %>
+let cc;
+export class Application {
+    constructor () {
+        this.settingsPath = '<%= settingsJsonPath %>';
+        this.showFPS = false;
+    }
+
+    init (engine) {
+        cc = engine;
+        cc.game.onPostBaseInitDelegate.add(this.onPostInitBase.bind(this));
+        cc.game.onPostSubsystemInitDelegate.add(this.onPostSystemInit.bind(this));
+    }
+
+    onPostInitBase () {}
+
+    onPostSystemInit () {}
+
+    start () {
+        return cc.game.init({
+            debugMode: <%= debugMode %> ? cc.DebugMode.INFO : cc.DebugMode.ERROR,
+            settingsPath: this.settingsPath,
+            overrideSettings: {
+                screen: { exactFitScreen: true },
+                profiling: { showFPS: false }
+            }
+        }).then(() => cc.game.run());
+    }
+}

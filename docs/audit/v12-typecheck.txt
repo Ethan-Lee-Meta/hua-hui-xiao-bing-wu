@@ -1,0 +1,1 @@
+TypeScript 5.8.3 / Cocos Creator 3.8.8 project check passed.

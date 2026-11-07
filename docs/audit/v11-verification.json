@@ -1,0 +1,99 @@
+{
+  "version": "11.0.0",
+  "verifiedAtUtc": "2026-11-03T07:40:48.640240+00:00",
+  "logicTests": {
+    "passed": 64,
+    "failed": 0
+  },
+  "typescript": "passed",
+  "campaign": {
+    "levels": 20,
+    "counts": [
+      36,
+      48,
+      48,
+      48,
+      56,
+      56,
+      56,
+      60,
+      60,
+      60,
+      68,
+      68,
+      68,
+      76,
+      76,
+      76,
+      84,
+      84,
+      84,
+      84
+    ],
+    "allWitnessesReplayAndUndo": "passed"
+  },
+  "protectedArtAnimationAudioFiles": 67,
+  "originalBoardArtPreserved": true,
+  "animations": {
+    "solo": 16,
+    "neighbor": 12,
+    "collision": 10
+  },
+  "realBrowser": {
+    "passed": true,
+    "actualClickWins": [
+      {
+        "id": "routing-01",
+        "penguins": 36,
+        "moves": 28,
+        "batches": 7,
+        "actualUIClicks": true,
+        "homeDirectionsCheckedEveryMove": true,
+        "won": true
+      },
+      {
+        "id": "routing-02",
+        "penguins": 48,
+        "moves": 35,
+        "batches": 12,
+        "actualUIClicks": true,
+        "homeDirectionsCheckedEveryMove": true,
+        "won": true
+      },
+      {
+        "id": "routing-20",
+        "penguins": 84,
+        "moves": 48,
+        "batches": 26,
+        "actualUIClicks": true,
+        "homeDirectionsCheckedEveryMove": true,
+        "won": true
+      }
+    ],
+    "loadMs": 3060,
+    "mobileViewport": [
+      390,
+      844
+    ],
+    "desktopViewport": [
+      1280,
+      800
+    ],
+    "errors": 0
+  },
+  "builds": {
+    "web-mobile": {
+      "cocosVersion": "3.8.8",
+      "exitCode": 36,
+      "bytes": 3478745
+    },
+    "wechatgame": {
+      "cocosVersion": "3.8.8",
+      "exitCode": 36,
+      "bytes": 3378334
+    }
+  },
+  "wechatDeviceTested": false,
+  "published": false,
+  "inlineWebRendererSettingsBytesIdentical": true
+}

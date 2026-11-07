@@ -1,0 +1,224 @@
+{
+  "passed": true,
+  "tests": 88,
+  "testsFailed": 0,
+  "engineTypecheck": "passed",
+  "artRulesLevelsAndProgressionIdenticalToV20": true,
+  "audioClipsVerifiedInBothExports": 48,
+  "rearrangedClips": 8,
+  "containsHumanVoice": true,
+  "musicGain": 0.58,
+  "celebrationMusicGain": 0.49,
+  "ordinaryActionsDuckMusic": false,
+  "measuredOutputSamples": [
+    {
+      "label": "loading-theme",
+      "peakRms": 0.08839350577491838,
+      "minRms": 0.03831917361145585,
+      "meanRms": 0.07361232600543689,
+      "peak": 0.28456342220306396
+    },
+    {
+      "label": "loading-theme-second-loop",
+      "peakRms": 0.0821847903750408,
+      "minRms": 0.012726110249343546,
+      "meanRms": 0.06321694399759138,
+      "peak": 0.29866456985473633
+    },
+    {
+      "label": "board-theme",
+      "peakRms": 0.12188168785210154,
+      "minRms": 0.06542921111266624,
+      "meanRms": 0.09580154833239996,
+      "peak": 0.30358731746673584
+    },
+    {
+      "label": "combo-three-mix",
+      "peakRms": 0.12100004988489863,
+      "minRms": 0.058235094825693966,
+      "meanRms": 0.09145009484190318,
+      "peak": 0.43762123584747314
+    },
+    {
+      "label": "same-approved-background-on-level-two",
+      "peakRms": 0.0927219214247669,
+      "minRms": 0.07720766058218373,
+      "meanRms": 0.08574699107550666,
+      "peak": 0.2904272675514221
+    },
+    {
+      "label": "board-after-full-loop",
+      "peakRms": 0.10079913182011012,
+      "minRms": 0.002114513718959138,
+      "meanRms": 0.04869788470863474,
+      "peak": 0.2599277198314667
+    },
+    {
+      "label": "muted",
+      "peakRms": 0,
+      "minRms": 0,
+      "meanRms": 0,
+      "peak": 0
+    },
+    {
+      "label": "muted-reload",
+      "peakRms": 0,
+      "minRms": 0,
+      "meanRms": 0,
+      "peak": 0
+    },
+    {
+      "label": "unmuted",
+      "peakRms": 0.07518487998390616,
+      "minRms": 0.006984979917319893,
+      "meanRms": 0.048999807288476624,
+      "peak": 0.22424492239952087
+    },
+    {
+      "label": "background-suspended",
+      "peakRms": 0,
+      "minRms": 0,
+      "meanRms": 0,
+      "peak": 0
+    },
+    {
+      "label": "foreground-resumed",
+      "peakRms": 0.09480848357859208,
+      "minRms": 0.0018727504698384727,
+      "meanRms": 0.05346393778296095,
+      "peak": 0.2196817249059677
+    },
+    {
+      "label": "saved-level-restores-approved-background",
+      "peakRms": 0.08318790141796016,
+      "minRms": 0.0178320597105483,
+      "meanRms": 0.0586545475926681,
+      "peak": 0.22862690687179565
+    }
+  ],
+  "progressionChecks": {
+    "completeHealthNoticeVisibleOnFourViewportSizes": true,
+    "newPlayersCanOnlyChooseLevelOne": true,
+    "everyEntryPointGuardsBeforeCancellingFlights": true,
+    "onlyVisualCompletionUnlocksNextAndSavesIt": true,
+    "nextButtonAndReloadContinueWithLevelTwo": true,
+    "replayingEarlierLevelsDoesNotSkipTheNextChallenge": true,
+    "sparseLegacyCompletionsCannotOpenLockedLevels": true,
+    "actualWechatSplashPaintedWithHealthNotice": true
+  },
+  "realUICampaigns": [
+    {
+      "id": "route13-01",
+      "penguins": 24,
+      "moves": 33,
+      "peakSimultaneous": 11,
+      "rapidRealUIClicks": true,
+      "victoryWaitsForFinalArrival": true,
+      "won": true
+    },
+    {
+      "id": "route13-02",
+      "penguins": 28,
+      "moves": 35,
+      "peakSimultaneous": 13,
+      "rapidRealUIClicks": true,
+      "victoryWaitsForFinalArrival": true,
+      "won": true
+    },
+    {
+      "id": "route13-20",
+      "penguins": 40,
+      "moves": 52,
+      "peakSimultaneous": 11,
+      "rapidRealUIClicks": true,
+      "victoryWaitsForFinalArrival": true,
+      "won": true
+    }
+  ],
+  "concurrency": [
+    {
+      "scenario": "independent arrivals",
+      "simultaneous": 2,
+      "earlyArrivalKeepsOtherMoving": true
+    },
+    {
+      "scenario": "road frees on click",
+      "bothVisiblyMoved": true,
+      "waitedForIgloo": false
+    },
+    {
+      "scenario": "same penguin continuation",
+      "queuedSegments": 2,
+      "finished": true
+    }
+  ],
+  "gameplayChecks": {
+    "classicDefaultAndThreeDressedPreviews": true,
+    "noIglooArrows": true,
+    "originalBoardProjection": true,
+    "snowFallsWithoutChangingBoard": true,
+    "allHouseShapesTrackOccupancyAndUndo": true,
+    "ordinaryHomesHaveNoTextBanner": true,
+    "threeHomeCelebrationAndAudio": true,
+    "outOfOrderArrivalsDoNotDecreaseCombo": true,
+    "comboRespectsMute": true,
+    "comboClearsWhenMenuOpens": true,
+    "sceneSwitchKeepsStateActorsHistoryAndUndo": true,
+    "themePreferencePersists": true,
+    "concurrentUndoCancelsStaleAnimations": true,
+    "junctionSwitchDoesNotRebuildMovingActors": true,
+    "highContrastGoldNotice": true,
+    "firstPlateGuideAndImmediateGate": true,
+    "outfitPersistsAndGuideDoesNotRepeat": true,
+    "originalSoloAndNeighborInteractions": true,
+    "mobileAndWideSnowCoverage": true
+  },
+  "audioChecks": {
+    "backgroundMixIsClearlyAudible": true,
+    "blockedPenguinPlaysCollision": true,
+    "blockedClickKeepsMusicPresent": true,
+    "blockedRepeatDoesNotStack": true,
+    "junctionClick": true,
+    "ordinaryHomeDoesNotDuckMusic": true,
+    "duckingCoversLongCelebration": true,
+    "coinHomeAndThreeVoiceComboTiers": true,
+    "musicDucksAndRecovers": true,
+    "rapidComboUpgradesUseOnePlayingVoice": true,
+    "evenLevelRestartKeepsThemeTrack": true,
+    "plateOpensWithDedicatedTone": true,
+    "gateClosesWithDedicatedTone": true,
+    "everyLevelUsesApprovedLoonboon": true,
+    "singleLoopingMusicSource": true,
+    "muteStopsMusicAndActions": true,
+    "mutePersistsIntoLoading": true,
+    "missedLoadingDoesNotReplayOverBoard": true,
+    "simulatedLifecyclePausesAndResumes": true,
+    "victoryCheerKeepsBackgroundAndDoesNotRepeat": true,
+    "replayResumesMusic": true,
+    "savedEvenLevelRestoresThemeTrack": true,
+    "measuredOutputHasHeadroom": true,
+    "loadingLoopsAndHandsOffToBoardMusic": true
+  },
+  "standardGameClient": "passed",
+  "localBuilds": {
+    "web-mobile": {
+      "totalBytes": 4162197,
+      "textureBytes": 1637338,
+      "fileCount": 154,
+      "referenceArtExcluded": true,
+      "under4000000": false,
+      "under4194304": true
+    },
+    "wechatgame": {
+      "totalBytes": 4125612,
+      "textureBytes": 1726762,
+      "fileCount": 162,
+      "referenceArtExcluded": true,
+      "under4000000": false,
+      "under4194304": true
+    }
+  },
+  "wechatAppId": "wx3fcf70bd1adb9791",
+  "v20UserFeedback": "Approved Loonboon, Angry Birds and emotional game cues; require WeChat music without first touch",
+  "v21PhysicalPhoneResult": "Pending fresh preview upload and user listening"
+}

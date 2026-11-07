@@ -1,0 +1,20 @@
+{
+  "version": "23.0.0",
+  "mode": "local-off",
+  "checks": {
+    "shippingFreeNoCloud": true,
+    "explicitConsentAndCancelNoReward": true,
+    "completeViewUnlocksOnce": true,
+    "sceneRewardAndAudioPreferences": true,
+    "adFailureFreeFallback": true,
+    "ownershipProgressAndMuteSurviveReload": true,
+    "gameplayStillResponsive": true,
+    "standardGameClient": true
+  },
+  "errors": [],
+  "persistence": {
+    "before": "[\"outfit:classic\",\"scene:ice-day\",\"outfit:scarf\",\"outfit:crown\",\"scene:camp\",\"outfit:beanie\"]",
+    "after": "[\"outfit:classic\",\"scene:ice-day\",\"outfit:scarf\",\"outfit:crown\",\"scene:camp\",\"outfit:beanie\"]"
+  },
+  "passed": true
+}

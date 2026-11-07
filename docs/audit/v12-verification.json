@@ -1,0 +1,98 @@
+{
+  "version": "12.0.0",
+  "verifiedAtUtc": "2026-11-03T08:33:38.032311+00:00",
+  "changes": {
+    "penguinAndIglooNumbersRemoved": true,
+    "visiblePhysicalMechanismsAndLinks": true,
+    "startupUsesOriginalAtlasBytes": true,
+    "automaticGroupDeparture": false
+  },
+  "tests": {
+    "passed": 65,
+    "failed": 0,
+    "typescript": "passed"
+  },
+  "levels": {
+    "count": 20,
+    "penguinCounts": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "referencePreparationRange": [
+      11,
+      31
+    ],
+    "referencePreparationIsNotClaimedOptimal": true,
+    "allWitnessesAndUndo": "passed"
+  },
+  "unchangedArtAnimationAudioFiles": 66,
+  "animations": {
+    "solo": 16,
+    "neighbor": 12,
+    "collision": 10
+  },
+  "browser": {
+    "passed": true,
+    "runs": [
+      {
+        "id": "route12-01",
+        "penguins": 16,
+        "moves": 27,
+        "batches": 0,
+        "actualUIClicks": true,
+        "homeDirectionsCheckedEveryMove": true,
+        "won": true
+      },
+      {
+        "id": "route12-02",
+        "penguins": 16,
+        "moves": 31,
+        "batches": 0,
+        "actualUIClicks": true,
+        "homeDirectionsCheckedEveryMove": true,
+        "won": true
+      },
+      {
+        "id": "route12-20",
+        "penguins": 20,
+        "moves": 50,
+        "batches": 0,
+        "actualUIClicks": true,
+        "homeDirectionsCheckedEveryMove": true,
+        "won": true
+      }
+    ],
+    "errors": 0,
+    "initialLoadMs": 2964
+  },
+  "builds": {
+    "web-mobile": {
+      "exitCode": 36,
+      "bytes": 3505215
+    },
+    "wechatgame": {
+      "exitCode": 36,
+      "bytes": 3384732
+    }
+  },
+  "wechatDeviceTested": false,
+  "published": false
+}

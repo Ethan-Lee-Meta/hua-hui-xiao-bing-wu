@@ -1,0 +1,262 @@
+TAP version 13
+# Subtest: natural contiguous follow works in all directions as one reversible action
+ok 1 - natural contiguous follow works in all directions as one reversible action
+  ---
+  duration_ms: 1.878084
+  type: 'test'
+  ...
+# Subtest: gaps and different directions break the line, rear clicks cannot trigger a group
+ok 2 - gaps and different directions break the line, rear clicks cannot trigger a group
+  ---
+  duration_ms: 0.131584
+  type: 'test'
+  ...
+# Subtest: parking, breaking ice and pushing never drag the rear line forward
+ok 3 - parking, breaking ice and pushing never drag the rear line forward
+  ---
+  duration_ms: 0.166917
+  type: 'test'
+  ...
+# Subtest: a group can arise after play or reversal without level metadata
+ok 4 - a group can arise after play or reversal without level metadata
+  ---
+  duration_ms: 0.067292
+  type: 'test'
+  ...
+# Subtest: authoring ablation can disable following without changing collision rules
+ok 5 - authoring ablation can disable following without changing collision rules
+  ---
+  duration_ms: 0.062333
+  type: 'test'
+  ...
+# Subtest: every shipping level from second onward fills at least two thirds with balanced arrows
+ok 6 - every shipping level from second onward fills at least two thirds with balanced arrows
+  ---
+  duration_ms: 0.910833
+  type: 'test'
+  ...
+# Subtest: all dense campaign witnesses stay below reception capacity, finish and fully undo
+ok 7 - all dense campaign witnesses stay below reception capacity, finish and fully undo
+  ---
+  duration_ms: 23.071
+  type: 'test'
+  ...
+# Subtest: difficulty evidence matches exact shipping layouts and includes nontrivial wrong-order branches
+ok 8 - difficulty evidence matches exact shipping layouts and includes nontrivial wrong-order branches
+  ---
+  duration_ms: 0.798417
+  type: 'test'
+  ...
+# Subtest: a blocked route never slides or consumes a reception seat
+ok 9 - a blocked route never slides or consumes a reception seat
+  ---
+  duration_ms: 1.527959
+  type: 'test'
+  ...
+# Subtest: single arrival waits; matching emblem pairs before capacity is tested
+ok 10 - single arrival waits; matching emblem pairs before capacity is tested
+  ---
+  duration_ms: 0.231667
+  type: 'test'
+  ...
+# Subtest: three different emblems fill reception and further taps are rejected until undo
+ok 11 - three different emblems fill reception and further taps are rejected until undo
+  ---
+  duration_ms: 0.290959
+  type: 'test'
+  ...
+# Subtest: undo restores both matched birds and the exact reception ordering
+ok 12 - undo restores both matched birds and the exact reception ordering
+  ---
+  duration_ms: 0.134375
+  type: 'test'
+  ...
+# Subtest: same-direction neighbors do not auto-enqueue and overflow reception
+ok 13 - same-direction neighbors do not auto-enqueue and overflow reception
+  ---
+  duration_ms: 0.061875
+  type: 'test'
+  ...
+# Subtest: all pairs must be home for completion and legacy reverse is disabled
+ok 14 - all pairs must be home for completion and legacy reverse is disabled
+  ---
+  duration_ms: 0.127875
+  type: 'test'
+  ...
+# Subtest: pair mode rejects odd home counts and legacy obstacle mechanics
+ok 15 - pair mode rejects odd home counts and legacy obstacle mechanics
+  ---
+  duration_ms: 0.22075
+  type: 'test'
+  ...
+# Subtest: only orthogonal active neighbors can interact
+ok 16 - only orthogonal active neighbors can interact
+  ---
+  duration_ms: 2.288792
+  type: 'test'
+  ...
+# Subtest: cosmetic selection is validated and stable over undo/recreation
+ok 17 - cosmetic selection is validated and stable over undo/recreation
+  ---
+  duration_ms: 0.382667
+  type: 'test'
+  ...
+# Subtest: ambient director is visible, varied, bounded and never mutates logical state
+ok 18 - ambient director is visible, varied, bounded and never mutates logical state
+  ---
+  duration_ms: 14.252792
+  type: 'test'
+  ...
+# Subtest: paused schedules do not fire, resume does not burst, and hit variants do not immediately repeat
+ok 19 - paused schedules do not fire, resume does not burst, and hit variants do not immediately repeat
+  ---
+  duration_ms: 0.687791
+  type: 'test'
+  ...
+# Subtest: all requested animation groups have distinct content ids
+ok 20 - all requested animation groups have distinct content ids
+  ---
+  duration_ms: 0.1515
+  type: 'test'
+  ...
+# Subtest: a small board visibly animates and eligible neighbors interact within six seconds
+ok 21 - a small board visibly animates and eligible neighbors interact within six seconds
+  ---
+  duration_ms: 1.004291
+  type: 'test'
+  ...
+# Subtest: larger boards never animate more than four penguins at once
+ok 22 - larger boards never animate more than four penguins at once
+  ---
+  duration_ms: 4.958875
+  type: 'test'
+  ...
+# Subtest: preparation audit minimizes non-exit turns rather than accepting a long witness
+ok 23 - preparation audit minimizes non-exit turns rather than accepting a long witness
+  ---
+  duration_ms: 1.091125
+  type: 'test'
+  ...
+# Subtest: preparation budget is explicitly inconclusive
+ok 24 - preparation budget is explicitly inconclusive
+  ---
+  duration_ms: 0.062584
+  type: 'test'
+  ...
+# Subtest: tap uses authored direction and does not mutate input
+ok 25 - tap uses authored direction and does not mutate input
+  ---
+  duration_ms: 1.794791
+  type: 'test'
+  ...
+# Subtest: penguin/rock collision parks before target; adjacent blocked tap consumes nothing
+ok 26 - penguin/rock collision parks before target; adjacent blocked tap consumes nothing
+  ---
+  duration_ms: 1.101667
+  type: 'test'
+  ...
+# Subtest: fragile ice breaks open, stops the turn, then becomes traversable; never makes a hole
+ok 27 - fragile ice breaks open, stops the turn, then becomes traversable; never makes a hole
+  ---
+  duration_ms: 0.30625
+  type: 'test'
+  ...
+# Subtest: ice durability and complete undo
+ok 28 - ice durability and complete undo
+  ---
+  duration_ms: 2.05575
+  type: 'test'
+  ...
+# Subtest: crate pushes one cell, cannot overlap a penguin, and can leave the board
+ok 29 - crate pushes one cell, cannot overlap a penguin, and can leave the board
+  ---
+  duration_ms: 0.200792
+  type: 'test'
+  ...
+# Subtest: global reversal affects only active penguins; budget and undo are exact
+ok 30 - global reversal affects only active penguins; budget and undo are exact
+  ---
+  duration_ms: 0.209459
+  type: 'test'
+  ...
+# Subtest: all catalog witnesses legally finish and undo to the exact starting state
+ok 31 - all catalog witnesses legally finish and undo to the exact starting state
+  ---
+  duration_ms: 27.162583
+  type: 'test'
+  ...
+# Subtest: parking ablation preserves ice and crate rules; cyclic core requires parking
+ok 32 - parking ablation preserves ice and crate rules; cyclic core requires parking
+  ---
+  duration_ms: 0.29175
+  type: 'test'
+  ...
+# Subtest: search budget is never reported as an impossibility proof
+ok 33 - search budget is never reported as an impossibility proof
+  ---
+  duration_ms: 0.246875
+  type: 'test'
+  ...
+# Subtest: editing/removing/reordering levels has no art dependency or count requirement
+ok 34 - editing/removing/reordering levels has no art dependency or count requirement
+  ---
+  duration_ms: 0.5195
+  type: 'test'
+  ...
+# Subtest: board dimensions project onto the same skin, with correct inverse hit cells
+ok 35 - board dimensions project onto the same skin, with correct inverse hit cells
+  ---
+  duration_ms: 1.700583
+  type: 'test'
+  ...
+# Subtest: invalid/stale author witness cannot provide an illegal hint
+ok 36 - invalid/stale author witness cannot provide an illegal hint
+  ---
+  duration_ms: 0.14925
+  type: 'test'
+  ...
+# Subtest: random actions and undo preserve occupancy and reversal budget
+ok 37 - random actions and undo preserve occupancy and reversal budget
+  ---
+  duration_ms: 47.084667
+  type: 'test'
+  ...
+# Subtest: local telemetry stays bounded without losing the identity of new events
+ok 38 - local telemetry stays bounded without losing the identity of new events
+  ---
+  duration_ms: 0.336916
+  type: 'test'
+  ...
+# Subtest: visual hint immediately identifies a legal bird on every shipping level
+ok 39 - visual hint immediately identifies a legal bird on every shipping level
+  ---
+  duration_ms: 11.962625
+  type: 'test'
+  ...
+# Subtest: two-word bit masks return real complete routes including birds 32 through 59
+ok 40 - two-word bit masks return real complete routes including birds 32 through 59
+  ---
+  duration_ms: 8.493625
+  type: 'test'
+  ...
+# Subtest: full reception gives no penguin hint; undo restores a hint
+ok 41 - full reception gives no penguin hint; undo restores a hint
+  ---
+  duration_ms: 1.00275
+  type: 'test'
+  ...
+# Subtest: search budget is unknown, never a fabricated bird or deadlock
+ok 42 - search budget is unknown, never a fabricated bird or deadlock
+  ---
+  duration_ms: 0.144083
+  type: 'test'
+  ...
+1..42
+# tests 42
+# suites 0
+# pass 42
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 184.021375

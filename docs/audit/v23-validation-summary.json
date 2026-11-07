@@ -1,0 +1,45 @@
+{
+  "version": "23.0.0",
+  "name": "滑回小冰屋",
+  "adSource": "local",
+  "adsEnabled": false,
+  "cloudDeployed": false,
+  "paidServicesCreated": false,
+  "tests": 113,
+  "typecheck": "passed",
+  "browser": {
+    "version": "23.0.0",
+    "mode": "local-off",
+    "checks": {
+      "shippingFreeNoCloud": true,
+      "explicitConsentAndCancelNoReward": true,
+      "completeViewUnlocksOnce": true,
+      "sceneRewardAndAudioPreferences": true,
+      "adFailureFreeFallback": true,
+      "ownershipProgressAndMuteSurviveReload": true,
+      "gameplayStillResponsive": true,
+      "standardGameClient": true
+    },
+    "errors": [],
+    "persistence": {
+      "before": "[\"outfit:classic\",\"scene:ice-day\",\"outfit:scarf\",\"outfit:crown\",\"scene:camp\",\"outfit:beanie\"]",
+      "after": "[\"outfit:classic\",\"scene:ice-day\",\"outfit:scarf\",\"outfit:crown\",\"scene:camp\",\"outfit:beanie\"]"
+    },
+    "passed": true
+  },
+  "builds": {
+    "web-mobile": {
+      "bytes": 4191051,
+      "files": 154,
+      "under4MiB": true
+    },
+    "wechatgame": {
+      "bytes": 4147144,
+      "files": 162,
+      "under4MiB": true
+    }
+  },
+  "appIdUnchanged": true,
+  "gameContentPreserved": true,
+  "realAdPlaybackTested": false
+}

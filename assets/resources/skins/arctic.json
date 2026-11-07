@@ -1,0 +1,10 @@
+{
+  "version":1,
+  "id":"arctic-day",
+  "name":"鍐版箹鐧藉ぉ",
+  "background":{"width":540,"height":945,"top":0},
+  "board":{"top":216,"bottom":698,"topLeft":135,"topRight":413,"bottomLeft":65,"bottomRight":476},
+  "houses":{"north":{"x":271,"y":211,"width":84},"west":{"x":48,"y":447,"width":78},"east":{"x":491,"y":447,"width":78},"south":{"x":272,"y":797,"width":102}},
+  "grid":{"shadow":[34,111,168,180],"line":[218,248,255,235],"lineWidth":1.6},
+  "penguinScale":0.75,"obstacleScale":0.88,"houseShape":0
+}

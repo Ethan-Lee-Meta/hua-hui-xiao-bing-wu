@@ -1,0 +1,35 @@
+{
+  "width": 1024,
+  "height": 768,
+  "bytes": 229941,
+  "outfits": [
+    {
+      "id": "scarf",
+      "sourceWidth": 1448,
+      "sourceHeight": 1086,
+      "poseCount": 12,
+      "normalHeight": 111.04477611940298
+    },
+    {
+      "id": "beanie",
+      "sourceWidth": 1448,
+      "sourceHeight": 1086,
+      "poseCount": 12,
+      "normalHeight": 108.7719298245614
+    },
+    {
+      "id": "ribbon",
+      "sourceWidth": 1448,
+      "sourceHeight": 1086,
+      "poseCount": 12,
+      "normalHeight": 110.05917159763312
+    },
+    {
+      "id": "earmuffs",
+      "sourceWidth": 1448,
+      "sourceHeight": 1086,
+      "poseCount": 12,
+      "normalHeight": 111.37724550898204
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "levels": 240,
+  "unique": 240,
+  "mutated": 237,
+  "maxGenerationMs": 40.98199999999997,
+  "meanGenerationMs": 12.793417083333326,
+  "fullReplayAndUndo": true,
+  "hints": true
+}

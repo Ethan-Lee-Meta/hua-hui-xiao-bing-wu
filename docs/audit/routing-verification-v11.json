@@ -1,0 +1,742 @@
+[
+  {
+    "id": "routing-01",
+    "name": "交叉守望",
+    "chapter": "交叉挑战",
+    "rows": 9,
+    "cols": 6,
+    "penguins": 36,
+    "homeCounts": [
+      {
+        "direction": "south",
+        "count": 9
+      },
+      {
+        "direction": "east",
+        "count": 9
+      },
+      {
+        "direction": "north",
+        "count": 9
+      },
+      {
+        "direction": "west",
+        "count": 9
+      }
+    ],
+    "solutionMoves": 28,
+    "switches": 2,
+    "plates": 1,
+    "batches": 7,
+    "ice": 0,
+    "allMechanismsUsed": true,
+    "directHomes": true,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed",
+    "initialHash": "7bd9dbe21ca33d411f833260a2af157bc2a61df5cb003afab14604fbd7523ab2"
+  },
+  {
+    "id": "routing-02",
+    "name": "双门借路",
+    "chapter": "普通冰场",
+    "rows": 10,
+    "cols": 7,
+    "penguins": 48,
+    "homeCounts": [
+      {
+        "direction": "south",
+        "count": 12
+      },
+      {
+        "direction": "east",
+        "count": 12
+      },
+      {
+        "direction": "north",
+        "count": 12
+      },
+      {
+        "direction": "west",
+        "count": 12
+      }
+    ],
+    "solutionMoves": 35,
+    "switches": 3,
+    "plates": 2,
+    "batches": 12,
+    "ice": 0,
+    "allMechanismsUsed": true,
+    "directHomes": true,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed",
+    "initialHash": "6747878ec9af8ad6b701e43ceb0f7e69e7fdcb0ea1beae63c121ee6af9aa4ebc"
+  },
+  {
+    "id": "routing-03",
+    "name": "向风而归",
+    "chapter": "普通冰场",
+    "rows": 10,
+    "cols": 7,
+    "penguins": 48,
+    "homeCounts": [
+      {
+        "direction": "south",
+        "count": 12
+      },
+      {
+        "direction": "east",
+        "count": 12
+      },
+      {
+        "direction": "north",
+        "count": 12
+      },
+      {
+        "direction": "west",
+        "count": 12
+      }
+    ],
+    "solutionMoves": 40,
+    "switches": 4,
+    "plates": 2,
+    "batches": 9,
+    "ice": 0,
+    "allMechanismsUsed": true,
+    "directHomes": true,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed",
+    "initialHash": "7c6287be224916c182f39637038393b78ac5a9ffe74449dc05eeac7404d957e2"
+  },
+  {
+    "id": "routing-04",
+    "name": "错峰冰湾",
+    "chapter": "普通冰场",
+    "rows": 10,
+    "cols": 7,
+    "penguins": 48,
+    "homeCounts": [
+      {
+        "direction": "south",
+        "count": 12
+      },
+      {
+        "direction": "east",
+        "count": 12
+      },
+      {
+        "direction": "north",
+        "count": 12
+      },
+      {
+        "direction": "west",
+        "count": 12
+      }
+    ],
+    "solutionMoves": 39,
+    "switches": 3,
+    "plates": 2,
+    "batches": 8,
+    "ice": 0,
+    "allMechanismsUsed": true,
+    "directHomes": true,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed",
+    "initialHash": "db2abd2933b104b5ba609715fcc3dd6014f2fe3731ab951a791eb60c8fd16176"
+  },
+  {
+    "id": "routing-05",
+    "name": "踏雪连桥",
+    "chapter": "普通冰场",
+    "rows": 11,
+    "cols": 7,
+    "penguins": 56,
+    "homeCounts": [
+      {
+        "direction": "south",
+        "count": 14
+      },
+      {
+        "direction": "east",
+        "count": 14
+      },
+      {
+        "direction": "north",
+        "count": 14
+      },
+      {
+        "direction": "west",
+        "count": 14
+      }
+    ],
+    "solutionMoves": 35,
+    "switches": 2,
+    "plates": 2,
+    "batches": 17,
+    "ice": 0,
+    "allMechanismsUsed": true,
+    "directHomes": true,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed",
+    "initialHash": "d55d871e5fb83507fd87385296525e2049f19e4210e6ba1d91216ea19d04efc2"
+  },
+  {
+    "id": "routing-06",
+    "name": "守住路口",
+    "chapter": "普通冰场",
+    "rows": 11,
+    "cols": 7,
+    "penguins": 56,
+    "homeCounts": [
+      {
+        "direction": "south",
+        "count": 14
+      },
+      {
+        "direction": "east",
+        "count": 14
+      },
+      {
+        "direction": "north",
+        "count": 14
+      },
+      {
+        "direction": "west",
+        "count": 14
+      }
+    ],
+    "solutionMoves": 41,
+    "switches": 4,
+    "plates": 2,
+    "batches": 15,
+    "ice": 1,
+    "allMechanismsUsed": true,
+    "directHomes": true,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed",
+    "initialHash": "f0df83f6064acc94d0f826c2357fe70fcff8d70e37f2de0d5dcb1c16bd342032"
+  },
+  {
+    "id": "routing-07",
+    "name": "交错冰脊",
+    "chapter": "普通冰场",
+    "rows": 11,
+    "cols": 7,
+    "penguins": 56,
+    "homeCounts": [
+      {
+        "direction": "south",
+        "count": 14
+      },
+      {
+        "direction": "east",
+        "count": 14
+      },
+      {
+        "direction": "north",
+        "count": 14
+      },
+      {
+        "direction": "west",
+        "count": 14
+      }
+    ],
+    "solutionMoves": 39,
+    "switches": 3,
+    "plates": 2,
+    "batches": 16,
+    "ice": 1,
+    "allMechanismsUsed": true,
+    "directHomes": true,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed",
+    "initialHash": "63fac9602b9f5bd30b7cab8d9363ee8e69223b96da9bc162eb6f45657100406b"
+  },
+  {
+    "id": "routing-08",
+    "name": "回旋冰港",
+    "chapter": "进阶调度",
+    "rows": 11,
+    "cols": 8,
+    "penguins": 60,
+    "homeCounts": [
+      {
+        "direction": "south",
+        "count": 15
+      },
+      {
+        "direction": "east",
+        "count": 15
+      },
+      {
+        "direction": "north",
+        "count": 15
+      },
+      {
+        "direction": "west",
+        "count": 15
+      }
+    ],
+    "solutionMoves": 42,
+    "switches": 2,
+    "plates": 2,
+    "batches": 15,
+    "ice": 0,
+    "allMechanismsUsed": true,
+    "directHomes": true,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed",
+    "initialHash": "924f8b2c64a8663475123d37d960d9329462897716d3a661fb1fef9728ee2ec8"
+  },
+  {
+    "id": "routing-09",
+    "name": "双线穿行",
+    "chapter": "进阶调度",
+    "rows": 11,
+    "cols": 8,
+    "penguins": 60,
+    "homeCounts": [
+      {
+        "direction": "south",
+        "count": 15
+      },
+      {
+        "direction": "east",
+        "count": 15
+      },
+      {
+        "direction": "north",
+        "count": 15
+      },
+      {
+        "direction": "west",
+        "count": 15
+      }
+    ],
+    "solutionMoves": 47,
+    "switches": 2,
+    "plates": 2,
+    "batches": 13,
+    "ice": 1,
+    "allMechanismsUsed": true,
+    "directHomes": true,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed",
+    "initialHash": "e6f9c048ba7ed912996e1354eef4f512818a9834644aba7d811d4dc873a8fd55"
+  },
+  {
+    "id": "routing-10",
+    "name": "换道时刻",
+    "chapter": "进阶调度",
+    "rows": 11,
+    "cols": 8,
+    "penguins": 60,
+    "homeCounts": [
+      {
+        "direction": "south",
+        "count": 15
+      },
+      {
+        "direction": "east",
+        "count": 15
+      },
+      {
+        "direction": "north",
+        "count": 15
+      },
+      {
+        "direction": "west",
+        "count": 15
+      }
+    ],
+    "solutionMoves": 45,
+    "switches": 2,
+    "plates": 2,
+    "batches": 15,
+    "ice": 1,
+    "allMechanismsUsed": true,
+    "directHomes": true,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed",
+    "initialHash": "51a3123d33719eed73bb55b96c94e2dea6efd6613821a4051e463a3d2c14a9d3"
+  },
+  {
+    "id": "routing-11",
+    "name": "三湾联动",
+    "chapter": "进阶调度",
+    "rows": 12,
+    "cols": 8,
+    "penguins": 68,
+    "homeCounts": [
+      {
+        "direction": "south",
+        "count": 17
+      },
+      {
+        "direction": "east",
+        "count": 17
+      },
+      {
+        "direction": "north",
+        "count": 17
+      },
+      {
+        "direction": "west",
+        "count": 17
+      }
+    ],
+    "solutionMoves": 42,
+    "switches": 3,
+    "plates": 3,
+    "batches": 21,
+    "ice": 0,
+    "allMechanismsUsed": true,
+    "directHomes": true,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed",
+    "initialHash": "3c5e704da4d3870e717d5a994f8605c999cc04e36423c4c1aa89c1e2cb635753"
+  },
+  {
+    "id": "routing-12",
+    "name": "留一盏灯",
+    "chapter": "进阶调度",
+    "rows": 12,
+    "cols": 8,
+    "penguins": 68,
+    "homeCounts": [
+      {
+        "direction": "south",
+        "count": 17
+      },
+      {
+        "direction": "east",
+        "count": 17
+      },
+      {
+        "direction": "north",
+        "count": 17
+      },
+      {
+        "direction": "west",
+        "count": 17
+      }
+    ],
+    "solutionMoves": 46,
+    "switches": 4,
+    "plates": 3,
+    "batches": 20,
+    "ice": 2,
+    "allMechanismsUsed": true,
+    "directHomes": true,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed",
+    "initialHash": "1fcc1bd3de759dd3a77c3115591f74a964dc6a70db2caf98558ceb614e9ff549"
+  },
+  {
+    "id": "routing-13",
+    "name": "借位过桥",
+    "chapter": "进阶调度",
+    "rows": 12,
+    "cols": 8,
+    "penguins": 68,
+    "homeCounts": [
+      {
+        "direction": "south",
+        "count": 17
+      },
+      {
+        "direction": "east",
+        "count": 17
+      },
+      {
+        "direction": "north",
+        "count": 17
+      },
+      {
+        "direction": "west",
+        "count": 17
+      }
+    ],
+    "solutionMoves": 48,
+    "switches": 5,
+    "plates": 3,
+    "batches": 20,
+    "ice": 2,
+    "allMechanismsUsed": true,
+    "directHomes": true,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed",
+    "initialHash": "86552f91b1c7367cee6ad9f497c857ac8432b366ca426d082e45c68e6d0d17d7"
+  },
+  {
+    "id": "routing-14",
+    "name": "四向回响",
+    "chapter": "进阶调度",
+    "rows": 13,
+    "cols": 8,
+    "penguins": 76,
+    "homeCounts": [
+      {
+        "direction": "south",
+        "count": 19
+      },
+      {
+        "direction": "east",
+        "count": 19
+      },
+      {
+        "direction": "north",
+        "count": 19
+      },
+      {
+        "direction": "west",
+        "count": 19
+      }
+    ],
+    "solutionMoves": 48,
+    "switches": 4,
+    "plates": 3,
+    "batches": 23,
+    "ice": 0,
+    "allMechanismsUsed": true,
+    "directHomes": true,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed",
+    "initialHash": "466576c6ebbb1a0dddb4bad9c673df33da0b3ddf872f046d1d2da85c7775eb19"
+  },
+  {
+    "id": "routing-15",
+    "name": "轮流通行",
+    "chapter": "环岛挑战",
+    "rows": 13,
+    "cols": 8,
+    "penguins": 76,
+    "homeCounts": [
+      {
+        "direction": "south",
+        "count": 19
+      },
+      {
+        "direction": "east",
+        "count": 19
+      },
+      {
+        "direction": "north",
+        "count": 19
+      },
+      {
+        "direction": "west",
+        "count": 19
+      }
+    ],
+    "solutionMoves": 49,
+    "switches": 4,
+    "plates": 3,
+    "batches": 23,
+    "ice": 2,
+    "allMechanismsUsed": true,
+    "directHomes": true,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed",
+    "initialHash": "27ceb55f4a279b79e3a88b2ba452e0675ce09efbdd58885b966adcdc8b23f043"
+  },
+  {
+    "id": "routing-16",
+    "name": "极光交汇",
+    "chapter": "环岛挑战",
+    "rows": 13,
+    "cols": 8,
+    "penguins": 76,
+    "homeCounts": [
+      {
+        "direction": "south",
+        "count": 19
+      },
+      {
+        "direction": "east",
+        "count": 19
+      },
+      {
+        "direction": "north",
+        "count": 19
+      },
+      {
+        "direction": "west",
+        "count": 19
+      }
+    ],
+    "solutionMoves": 50,
+    "switches": 5,
+    "plates": 3,
+    "batches": 23,
+    "ice": 2,
+    "allMechanismsUsed": true,
+    "directHomes": true,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed",
+    "initialHash": "69130b8d8cc33b7280e971bf17f7c9efc1558238a1456597db0a30e783eda347"
+  },
+  {
+    "id": "routing-17",
+    "name": "环岛调度",
+    "chapter": "环岛挑战",
+    "rows": 14,
+    "cols": 8,
+    "penguins": 84,
+    "homeCounts": [
+      {
+        "direction": "south",
+        "count": 21
+      },
+      {
+        "direction": "east",
+        "count": 21
+      },
+      {
+        "direction": "north",
+        "count": 21
+      },
+      {
+        "direction": "west",
+        "count": 21
+      }
+    ],
+    "solutionMoves": 47,
+    "switches": 4,
+    "plates": 3,
+    "batches": 24,
+    "ice": 0,
+    "allMechanismsUsed": true,
+    "directHomes": true,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed",
+    "initialHash": "62717a8f20c7b15215f72df123a28c275a8209bf1cb27b562651b5681a32d683"
+  },
+  {
+    "id": "routing-18",
+    "name": "雪原织路",
+    "chapter": "环岛挑战",
+    "rows": 14,
+    "cols": 8,
+    "penguins": 84,
+    "homeCounts": [
+      {
+        "direction": "south",
+        "count": 21
+      },
+      {
+        "direction": "east",
+        "count": 21
+      },
+      {
+        "direction": "north",
+        "count": 21
+      },
+      {
+        "direction": "west",
+        "count": 21
+      }
+    ],
+    "solutionMoves": 48,
+    "switches": 4,
+    "plates": 3,
+    "batches": 24,
+    "ice": 2,
+    "allMechanismsUsed": true,
+    "directHomes": true,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed",
+    "initialHash": "a4c46e1ce0fa5c8c474ac7c479af3b261a374006f593a4468edcf18485a2d1fd"
+  },
+  {
+    "id": "routing-19",
+    "name": "最后的守门员",
+    "chapter": "环岛挑战",
+    "rows": 14,
+    "cols": 8,
+    "penguins": 84,
+    "homeCounts": [
+      {
+        "direction": "south",
+        "count": 21
+      },
+      {
+        "direction": "east",
+        "count": 21
+      },
+      {
+        "direction": "north",
+        "count": 21
+      },
+      {
+        "direction": "west",
+        "count": 21
+      }
+    ],
+    "solutionMoves": 54,
+    "switches": 4,
+    "plates": 3,
+    "batches": 26,
+    "ice": 2,
+    "allMechanismsUsed": true,
+    "directHomes": true,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed",
+    "initialHash": "3003bfe35ddcadd9ef9d4345088d6ae795a378601fd5190072109ad10625a79e"
+  },
+  {
+    "id": "routing-20",
+    "name": "归归大巡游",
+    "chapter": "环岛挑战",
+    "rows": 14,
+    "cols": 8,
+    "penguins": 84,
+    "homeCounts": [
+      {
+        "direction": "south",
+        "count": 21
+      },
+      {
+        "direction": "east",
+        "count": 21
+      },
+      {
+        "direction": "north",
+        "count": 21
+      },
+      {
+        "direction": "west",
+        "count": 21
+      }
+    ],
+    "solutionMoves": 48,
+    "switches": 6,
+    "plates": 4,
+    "batches": 26,
+    "ice": 0,
+    "allMechanismsUsed": true,
+    "directHomes": true,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed",
+    "initialHash": "209de1cf2f9989b68edfc1cab38b7e4b9ac00f8a072714902230f36b31da3877"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "theme": "playground",
+    "mode": "built-in imagegen",
+    "prompt": "Use case: lighting-weather / precise-object-edit.\nAsset type: production background variant for an existing Cocos penguin ice puzzle. EDIT the attached original background, not a new composition.\nLOCK the same portrait 4:7 aspect ratio and camera, island footprint, fence, shore, stairs, dock and boat. Keep the large empty blue ice lake in EXACTLY the same position and shape. In normalized coordinates its four corners are (0.25,0.2286), (0.7648,0.2286), (0.1204,0.7386), (0.8815,0.7386). Preserve the central ice surface and edges; gameplay will be drawn on top. Keep four home positions empty: top center (0.502,0.223), left (0.089,0.473), right (0.909,0.473), bottom center (0.504,0.843).\nMake changes ONLY to the surroundings and atmospheric lighting, outside the ice lake. Match the original polished whimsical 3D mobile game illustration: soft snow, detailed pine trees, faceted ice, wooden fencing, warm lanterns. No text, UI, grid lines, arrows, characters, penguins or igloos. No props protruding into the lake, no watermark. Keep the board readable, with bright icy blue central lake. Return a single full portrait background, not a contact sheet.\nTheme: 雪地乐园, a cheerful snow playground in soft sunny daylight. Add colorful triangular festival bunting around the upper shore, small wrapped colorful parcels and a snow slide on a distant snowbank outside the lake, pastel snow-covered pines. Bright sky blue water and sparkling powder snow; keep all four home pads empty and unchanged.",
+    "reference": "assets/resources/island/modular-arctic.jpg",
+    "savedOriginal": "C:\\Users\\41513\\Documents\\Codex\\2026-11-03\\e-v10-cocos388-guiguiisland-v10-cocos388\\outputs\\V15_场景素材\\scene-playground.png",
+    "runtimeAsset": "C:\\Users\\41513\\Documents\\Codex\\2026-11-03\\e-v10-cocos388-guiguiisland-v10-cocos388\\work\\GuiguiIsland_V15_Cocos388\\assets\\resources\\scenes\\scene-playground.jpg",
+    "width": 948,
+    "height": 1659,
+    "runtimeBytes": 158492,
+    "formatEncodingOnly": true,
+    "encoding": "JPEG / qscale 7 / 4:2:0"
+  },
+  {
+    "theme": "aurora",
+    "mode": "built-in imagegen",
+    "prompt": "Use case: lighting-weather / precise-object-edit.\nAsset type: production background variant for an existing Cocos penguin ice puzzle. EDIT the attached original background, not a new composition.\nLOCK the same portrait 4:7 aspect ratio and camera, island footprint, fence, shore, stairs, dock and boat. Keep the large empty blue ice lake in EXACTLY the same position and shape. In normalized coordinates its four corners are (0.25,0.2286), (0.7648,0.2286), (0.1204,0.7386), (0.8815,0.7386). Preserve the central ice surface and edges; gameplay will be drawn on top. Keep four home positions empty: top center (0.502,0.223), left (0.089,0.473), right (0.909,0.473), bottom center (0.504,0.843).\nMake changes ONLY to the surroundings and atmospheric lighting, outside the ice lake. Match the original polished whimsical 3D mobile game illustration: soft snow, detailed pine trees, faceted ice, wooden fencing, warm lanterns. No text, UI, grid lines, arrows, characters, penguins or igloos. No props protruding into the lake, no watermark. Keep the board readable, with bright icy blue central lake. Return a single full portrait background, not a contact sheet.\nTheme: 极光之夜, enchanting polar night. Rich indigo and purple surroundings, a graceful green/cyan/violet aurora curtain across the upper distant background, a few crisp stars and reflected aurora ribbons in the sea. Warm amber lanterns and softly glowing snow edges. The large central blue lake must remain bright enough for small black-and-white penguins, and all four empty home pads stay in place.",
+    "reference": "assets/resources/island/modular-arctic.jpg",
+    "savedOriginal": "C:\\Users\\41513\\Documents\\Codex\\2026-11-03\\e-v10-cocos388-guiguiisland-v10-cocos388\\outputs\\V15_场景素材\\scene-aurora.png",
+    "runtimeAsset": "C:\\Users\\41513\\Documents\\Codex\\2026-11-03\\e-v10-cocos388-guiguiisland-v10-cocos388\\work\\GuiguiIsland_V15_Cocos388\\assets\\resources\\scenes\\scene-aurora.jpg",
+    "width": 948,
+    "height": 1659,
+    "runtimeBytes": 144179,
+    "formatEncodingOnly": true,
+    "encoding": "JPEG / qscale 7 / 4:2:0"
+  },
+  {
+    "theme": "camp",
+    "mode": "built-in imagegen",
+    "prompt": "Use case: lighting-weather / precise-object-edit.\nAsset type: production background variant for an existing Cocos penguin ice puzzle. EDIT the attached original background, not a new composition.\nLOCK the same portrait 4:7 aspect ratio and camera, island footprint, fence, shore, stairs, dock and boat. Keep the large empty blue ice lake in EXACTLY the same position and shape. In normalized coordinates its four corners are (0.25,0.2286), (0.7648,0.2286), (0.1204,0.7386), (0.8815,0.7386). Preserve the central ice surface and edges; gameplay will be drawn on top. Keep four home positions empty: top center (0.502,0.223), left (0.089,0.473), right (0.909,0.473), bottom center (0.504,0.843).\nMake changes ONLY to the surroundings and atmospheric lighting, outside the ice lake. Match the original polished whimsical 3D mobile game illustration: soft snow, detailed pine trees, faceted ice, wooden fencing, warm lanterns. No text, UI, grid lines, arrows, characters, penguins or igloos. No props protruding into the lake, no watermark. Keep the board readable, with bright icy blue central lake. Return a single full portrait background, not a contact sheet.\nTheme: 极地营地, a cozy polar campsite at golden sunset. Warm peach, lavender and amber surroundings, two or three small ochre canvas tents on OUTER snowbanks near the top left and top right, warm campsite lanterns, a small distant campfire on the shore. Preserve the dock and boat, pines, fence and exact island geometry. Keep the central lake blue and all four home pads empty; no objects intruding into the lake.",
+    "reference": "assets/resources/island/modular-arctic.jpg",
+    "savedOriginal": "C:\\Users\\41513\\Documents\\Codex\\2026-11-03\\e-v10-cocos388-guiguiisland-v10-cocos388\\outputs\\V15_场景素材\\scene-camp.png",
+    "runtimeAsset": "C:\\Users\\41513\\Documents\\Codex\\2026-11-03\\e-v10-cocos388-guiguiisland-v10-cocos388\\work\\GuiguiIsland_V15_Cocos388\\assets\\resources\\scenes\\scene-camp.jpg",
+    "width": 948,
+    "height": 1659,
+    "runtimeBytes": 146892,
+    "formatEncodingOnly": true,
+    "encoding": "JPEG / qscale 7 / 4:2:0"
+  }
+]

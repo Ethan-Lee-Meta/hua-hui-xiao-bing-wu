@@ -1,0 +1,33 @@
+library/
+local/
+temp/
+build/
+profiles/
+node_modules/
+*.log
+.DS_Store
+
+.puzzle-build/
+.test-build/
+
+# Local editor / developer-tool state and credentials
+.idea/
+.vscode/
+.playwright-mcp/
+coverage/
+project.private.config.json
+**/project.private.config.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+Thumbs.db
+Desktop.ini
+
+# Deliverables are regenerated; source assets and their .meta files stay tracked
+/outputs/
+/releases/
+*.zip

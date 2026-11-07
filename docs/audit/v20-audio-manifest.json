@@ -1,0 +1,581 @@
+{
+  "score": "Original penguin animation chase",
+  "containsVoice": false,
+  "movieRecordingIncluded": false,
+  "referencePrinciples": "User-selected playful bouncy chase; original short woodwind/pizzicato phrases with shared emotional motifs",
+  "totalBytes": 419820,
+  "clips": [
+    {
+      "id": "tap_0",
+      "seconds": 0.2,
+      "bytes": 1793,
+      "peakDbFS": -16.81,
+      "rmsDbFS": -29.75,
+      "sha256": "f163d9a0576accf9b6969c386dd600afab461a58ad8548258a44533fe9c7080c"
+    },
+    {
+      "id": "bump_0",
+      "title": "卡通受阻短顿音",
+      "seconds": 0.57,
+      "bytes": 3356,
+      "peakDbFS": -5.65,
+      "rmsDbFS": -17.56,
+      "sha256": "0290999c015fbf3ab5903f1cb3691ba8439d7f0e38a70b19071e2278687c3764",
+      "containsVoice": false,
+      "loop": false,
+      "bpm": null,
+      "source": "tools/audio-v19/bump_0.wav",
+      "midi": "tools/audio-v19/bump_0.mid",
+      "sourceSha256": "b7a5c27b20c53050976ff77c146a1e5da4edbe7b1161330137cff6f7eff8cf57",
+      "instrumentPrograms": [
+        59,
+        0,
+        57
+      ],
+      "decodedSeamJump": 9.9e-05
+    },
+    {
+      "id": "chirp_0",
+      "seconds": 0.6,
+      "bytes": 4144,
+      "peakDbFS": -21.16,
+      "rmsDbFS": -35.23,
+      "sha256": "8c8714ea7451f0ca7f41a9e8199bf7863b36d2734bf8eec52ae3cc524f962b75"
+    },
+    {
+      "id": "rustle_0",
+      "seconds": 0.7,
+      "bytes": 4771,
+      "peakDbFS": -19.77,
+      "rmsDbFS": -34.86,
+      "sha256": "6c909be4ba1b62d5acc94d16ee0f4fc2720d6d6759f65f412095d4296d5eb18b"
+    },
+    {
+      "id": "tap_1",
+      "seconds": 0.2,
+      "bytes": 1793,
+      "peakDbFS": -17.03,
+      "rmsDbFS": -29.75,
+      "sha256": "34ec530913e84ab3bd418d4b24e84a0ef65953b0a9e50a3efdaa6bd1514a1691"
+    },
+    {
+      "id": "bump_1",
+      "title": "卡通受阻短顿音",
+      "seconds": 0.57,
+      "bytes": 3356,
+      "peakDbFS": -5.59,
+      "rmsDbFS": -17.57,
+      "sha256": "0456636ab377f3963a37684fdeeeefaaaef61dc4a1f427700876e15cf291d6dc",
+      "containsVoice": false,
+      "loop": false,
+      "bpm": null,
+      "source": "tools/audio-v19/bump_1.wav",
+      "midi": "tools/audio-v19/bump_1.mid",
+      "sourceSha256": "ca8cbe04caf64d3145f53007c7735a8452f437fe07b3bcb9883d0beff0434eab",
+      "instrumentPrograms": [
+        59,
+        0,
+        57
+      ],
+      "decodedSeamJump": 0.000403
+    },
+    {
+      "id": "chirp_1",
+      "seconds": 0.6,
+      "bytes": 4144,
+      "peakDbFS": -21.01,
+      "rmsDbFS": -35.23,
+      "sha256": "9853b8a6bd4b82ef6c767067edac9edaac1e6243bf8926a1a8cee2d818e6c760"
+    },
+    {
+      "id": "rustle_1",
+      "seconds": 0.7,
+      "bytes": 4771,
+      "peakDbFS": -20.81,
+      "rmsDbFS": -35.07,
+      "sha256": "944d71c79635b752235e0d89582eedc1d03c8bbcee954ef79daff54ea202e64e"
+    },
+    {
+      "id": "tap_2",
+      "seconds": 0.2,
+      "bytes": 1793,
+      "peakDbFS": -17.49,
+      "rmsDbFS": -29.74,
+      "sha256": "b69ba06222395876c45b2e2cc2dd2d42c35a5ea0527d2fcb5ed2253b28758204"
+    },
+    {
+      "id": "bump_2",
+      "title": "卡通受阻短顿音",
+      "seconds": 0.57,
+      "bytes": 3356,
+      "peakDbFS": -5.41,
+      "rmsDbFS": -17.49,
+      "sha256": "5d7e858320445b9853d6ac8b450f5686f337738a85345587426e0b19a1517c74",
+      "containsVoice": false,
+      "loop": false,
+      "bpm": null,
+      "source": "tools/audio-v19/bump_2.wav",
+      "midi": "tools/audio-v19/bump_2.mid",
+      "sourceSha256": "97c2f6a8603aa154188ca67e4e8eac3afd4afc988644eb379917d3d29e9efd6c",
+      "instrumentPrograms": [
+        59,
+        0,
+        57
+      ],
+      "decodedSeamJump": 0.000135
+    },
+    {
+      "id": "chirp_2",
+      "seconds": 0.6,
+      "bytes": 4144,
+      "peakDbFS": -21.08,
+      "rmsDbFS": -35.22,
+      "sha256": "2eb2d949aa5916baa1f8491a9383ae08aa3d72ecc8d5f8824d91ef3067085f77"
+    },
+    {
+      "id": "rustle_2",
+      "seconds": 0.7,
+      "bytes": 4771,
+      "peakDbFS": -20.91,
+      "rmsDbFS": -34.94,
+      "sha256": "a0bbb7beeda7cf8c0fc02d530a6601c1347f4d08a359955080cfcc8cc7f295b2"
+    },
+    {
+      "id": "open",
+      "seconds": 0.32,
+      "bytes": 2577,
+      "peakDbFS": -19.24,
+      "rmsDbFS": -30.44,
+      "sha256": "eb58c45d4464ac8eff54b7c5d6bea0f1b840823b25165967608853b5ef42ae9b"
+    },
+    {
+      "id": "close",
+      "seconds": 0.295,
+      "bytes": 2420,
+      "peakDbFS": -19.41,
+      "rmsDbFS": -32.12,
+      "sha256": "67729c76c326fea7aaf7354bbb0fc48b4862a69f583cbf98e2e2f77990bc74ac"
+    },
+    {
+      "id": "ready",
+      "title": "追逐主题开场",
+      "seconds": 6.4,
+      "bytes": 26060,
+      "peakDbFS": -4.29,
+      "rmsDbFS": -16.35,
+      "sha256": "0ade80abf56f653841962222c26bec7676e75e0d458fa620a9a177f52f212c0b",
+      "containsVoice": false,
+      "loop": true,
+      "bpm": 150,
+      "source": "tools/audio-v20/ready.wav",
+      "midi": "tools/audio-v20/ready.mid",
+      "sourceSha256": "a3785d0d6c1b754aef74e06491e20a1942f8d0476e82ccf03d329eb13497b47b",
+      "instrumentPrograms": [
+        45,
+        71,
+        70,
+        43,
+        0
+      ],
+      "decodedSeamJump": 0.017475
+    },
+    {
+      "id": "level",
+      "seconds": 0.47,
+      "bytes": 2876,
+      "peakDbFS": -3.26,
+      "rmsDbFS": -14.28,
+      "sha256": "b9671e47f72868831ca19cc9ae8be414074fbc36a99f3a5f9c20b37f9b46272c"
+    },
+    {
+      "id": "depart",
+      "seconds": 0.18,
+      "bytes": 1436,
+      "peakDbFS": -3.15,
+      "rmsDbFS": -14.05,
+      "sha256": "530a2b261906bea824522f47d10114e2bfb1280a324598ad932cc9121a9f6a42"
+    },
+    {
+      "id": "ice_glide",
+      "seconds": 1.04,
+      "bytes": 6809,
+      "peakDbFS": -17.58,
+      "rmsDbFS": -31.4,
+      "sha256": "ffb76889a671941d8cb79ecf4fd05c2581e2305d8de24ef8eb4662946d04d5a3"
+    },
+    {
+      "id": "brake",
+      "seconds": 0.24,
+      "bytes": 1676,
+      "peakDbFS": -2.62,
+      "rmsDbFS": -19.15,
+      "sha256": "9c56d77df730c76087c4dd494869304f876836103e165e93b11dd8cc940d476c"
+    },
+    {
+      "id": "seat",
+      "title": "机关轻巧弹开",
+      "seconds": 0.65,
+      "bytes": 3836,
+      "peakDbFS": -4.83,
+      "rmsDbFS": -17.54,
+      "sha256": "586cbe1c895e43c83ce22580184a8b6e18f9166bbe4a9813ec71388c7a841ddf",
+      "containsVoice": false,
+      "loop": false,
+      "bpm": null,
+      "source": "tools/audio-v20/seat.wav",
+      "midi": "tools/audio-v20/seat.mid",
+      "sourceSha256": "1e8ee35c90a9c3441469865c2870659fc70be3b2f9197f33ce58ae513739865f",
+      "instrumentPrograms": [
+        45,
+        9
+      ],
+      "decodedSeamJump": 0.000382
+    },
+    {
+      "id": "pair",
+      "seconds": 0.705,
+      "bytes": 4771,
+      "peakDbFS": -10.9,
+      "rmsDbFS": -23.91,
+      "sha256": "c2caa46e349855e6522dceb22d85d696bc965c3203136dc7a559751f57ef6caa"
+    },
+    {
+      "id": "home",
+      "title": "蹦跳主题回家",
+      "seconds": 0.55,
+      "bytes": 3236,
+      "peakDbFS": -4.86,
+      "rmsDbFS": -17.46,
+      "sha256": "d78319bed74d520be8f9ab93b92751771beaa9439ea19b8c0705632b219a22aa",
+      "containsVoice": false,
+      "loop": false,
+      "bpm": null,
+      "source": "tools/audio-v20/home.wav",
+      "midi": "tools/audio-v20/home.mid",
+      "sourceSha256": "148c410c638b14add65d7f6ee8462dd1df8d86705844c6a1ed95583afce8e9d1",
+      "instrumentPrograms": [
+        45,
+        71,
+        9
+      ],
+      "decodedSeamJump": 0.000145
+    },
+    {
+      "id": "hint",
+      "seconds": 0.71,
+      "bytes": 4928,
+      "peakDbFS": -14.56,
+      "rmsDbFS": -26.96,
+      "sha256": "a3eef1ffb085fada5bd5fb7d6226837cc9ebc86066d57fbb7acad04357a315bc"
+    },
+    {
+      "id": "full",
+      "seconds": 0.58,
+      "bytes": 4144,
+      "peakDbFS": -17.71,
+      "rmsDbFS": -30.37,
+      "sha256": "f7e243560399ed4ee5e202fae136cc191c96c5ddcb5fb904f82c3efef2ed1465"
+    },
+    {
+      "id": "undo",
+      "title": "轻巧退回一步",
+      "seconds": 0.48,
+      "bytes": 2876,
+      "peakDbFS": -5.66,
+      "rmsDbFS": -17.5,
+      "sha256": "27e0c1aff379ca7a8d38bb2153594263a7e7a4bd12103cd8951c3c1383014ba7",
+      "containsVoice": false,
+      "loop": false,
+      "bpm": null,
+      "source": "tools/audio-v20/undo.wav",
+      "midi": "tools/audio-v20/undo.mid",
+      "sourceSha256": "492973ea8040a95b70acdfbd768cf6685b1c71cd1541f40a6d3b5646eb03d3ea",
+      "instrumentPrograms": [
+        45
+      ],
+      "decodedSeamJump": 0.001922
+    },
+    {
+      "id": "restart",
+      "seconds": 0.56,
+      "bytes": 3987,
+      "peakDbFS": -17.38,
+      "rmsDbFS": -29.18,
+      "sha256": "0fdcc638e1045583be04242e9f627c89e3542dd0429aae62fb715943b260ded2"
+    },
+    {
+      "id": "outfit",
+      "seconds": 0.495,
+      "bytes": 3517,
+      "peakDbFS": -16.87,
+      "rmsDbFS": -28.98,
+      "sha256": "1c6809c1a3e741685cbba93a681dfeb31a384054a6e826131ced41642f31fdcb"
+    },
+    {
+      "id": "house",
+      "seconds": 0.56,
+      "bytes": 3987,
+      "peakDbFS": -15.02,
+      "rmsDbFS": -27.22,
+      "sha256": "2150942e79bf81bebf931c0a4a7b87bf0ef305ef0392d4d601008ed3cd16a54e"
+    },
+    {
+      "id": "launch",
+      "seconds": 0.65,
+      "bytes": 4458,
+      "peakDbFS": -21.43,
+      "rmsDbFS": -35.24,
+      "sha256": "64611bab57e955d354785362c5e60c6c366920da5fd3ea37b3c92f0e1713decd"
+    },
+    {
+      "id": "spark",
+      "seconds": 0.75,
+      "bytes": 5085,
+      "peakDbFS": -19.99,
+      "rmsDbFS": -34.95,
+      "sha256": "faee84c581d6dd81477e8af6efc82c21968e21ad91a6b81d71f8bf90eba71293"
+    },
+    {
+      "id": "win",
+      "title": "企鹅追逐大团圆",
+      "seconds": 2.6,
+      "bytes": 13556,
+      "peakDbFS": -5.4,
+      "rmsDbFS": -17.5,
+      "sha256": "da8ffd1aa97ed7eb1bd988dec22ad55142e581f3c6dd80b477603e73b9752932",
+      "containsVoice": false,
+      "loop": false,
+      "bpm": null,
+      "source": "tools/audio-v20/win.wav",
+      "midi": "tools/audio-v20/win.mid",
+      "sourceSha256": "82c47ad15ecaa5dcb34a5c327c91af3d064eedb14fea1dd20d4bb164c0455982",
+      "instrumentPrograms": [
+        45,
+        71,
+        43,
+        56,
+        9,
+        0
+      ],
+      "decodedSeamJump": 0.001387
+    },
+    {
+      "id": "result",
+      "seconds": 0.37,
+      "bytes": 2396,
+      "peakDbFS": -3.33,
+      "rmsDbFS": -13.25,
+      "sha256": "0489bf12ad087b5f47b58c0684fcafb12b5147f12e9a7551dbd40c5f6e0c3493"
+    },
+    {
+      "id": "sneeze",
+      "seconds": 0.78,
+      "bytes": 5241,
+      "peakDbFS": -20.03,
+      "rmsDbFS": -36.51,
+      "sha256": "17af9ac0e80f6e284ed069de3a3a3cf87838eaefe9105aa48743d1ea8d4efd5e"
+    },
+    {
+      "id": "doze",
+      "seconds": 1.05,
+      "bytes": 6965,
+      "peakDbFS": -24.84,
+      "rmsDbFS": -38.62,
+      "sha256": "11449ed69c1e2689d46e5babb195be68797a013946ad17aab85aa0d931e1b43f"
+    },
+    {
+      "id": "hop",
+      "seconds": 0.325,
+      "bytes": 2577,
+      "peakDbFS": -18.23,
+      "rmsDbFS": -30.72,
+      "sha256": "9c622eaa2e9a112cce08148351283fd242e7d7b66cb4fc3554cf6b2c0d8af2e7"
+    },
+    {
+      "id": "cuddle",
+      "seconds": 0.76,
+      "bytes": 5241,
+      "peakDbFS": -18.45,
+      "rmsDbFS": -30.23,
+      "sha256": "fb77dbc2bd8288f3b72fd2f7f16c452b633508ba5c1bff35e66ba4191db3f06d"
+    },
+    {
+      "id": "snowball",
+      "seconds": 0.8,
+      "bytes": 5398,
+      "peakDbFS": -19.77,
+      "rmsDbFS": -36.28,
+      "sha256": "5da2dc98adb20f989273321ed049f6d52427bc0a045adf72b9f72e419814ab7a"
+    },
+    {
+      "id": "dance",
+      "seconds": 0.83,
+      "bytes": 5555,
+      "peakDbFS": -19.06,
+      "rmsDbFS": -30.42,
+      "sha256": "9703d5b7779c34c39a70c5611a1a7c15741c25ee8a32a82955ed1f2a79482f65"
+    },
+    {
+      "id": "dizzy",
+      "seconds": 0.605,
+      "bytes": 4301,
+      "peakDbFS": -18.19,
+      "rmsDbFS": -29.61,
+      "sha256": "765b5f9a6619940616cbeaf578d7fe3d2e0f23fc8551cd1cff2c203c7b83ac35"
+    },
+    {
+      "id": "grumpy",
+      "seconds": 0.45,
+      "bytes": 3360,
+      "peakDbFS": -21.8,
+      "rmsDbFS": -34.32,
+      "sha256": "b15220d73031866b60a9fa75cbd8487e57d5c4ad36a623846381ac49d369a9ef"
+    },
+    {
+      "id": "blink",
+      "seconds": 0.12,
+      "bytes": 1323,
+      "peakDbFS": -30.45,
+      "rmsDbFS": -42.28,
+      "sha256": "f99da5ca22b7e18fa9240f7e4f09809b497798a6c0c0c7702f38983fb5cc6905"
+    },
+    {
+      "id": "junction",
+      "seconds": 0.32,
+      "bytes": 2156,
+      "peakDbFS": -3.3,
+      "rmsDbFS": -12.6,
+      "sha256": "7808b44de03b0dd77f37bd0e6d7dd81834e171023e39f2b1057f728ea015107e"
+    },
+    {
+      "id": "gate_close",
+      "seconds": 0.26,
+      "bytes": 1796,
+      "peakDbFS": -3.31,
+      "rmsDbFS": -13.02,
+      "sha256": "ab3dbe4b87163b474ed9558267162b4d8718429e9aee74ee33e6855669b9c732"
+    },
+    {
+      "id": "combo3",
+      "title": "3连蹦跳庆祝",
+      "seconds": 0.95,
+      "bytes": 5276,
+      "peakDbFS": -5.21,
+      "rmsDbFS": -17.96,
+      "sha256": "6ae5b451293c95c89965eb2a2b986cec0a2015ab9051ae7dcda2bc3fea5c6d5b",
+      "containsVoice": false,
+      "loop": false,
+      "bpm": null,
+      "source": "tools/audio-v20/combo3.wav",
+      "midi": "tools/audio-v20/combo3.mid",
+      "sourceSha256": "68f142c885c5a2a2abe46305f8c1061f4b58f7962e5d59ab89d84a5d48ec06b9",
+      "instrumentPrograms": [
+        45,
+        71,
+        9,
+        0
+      ],
+      "decodedSeamJump": 0.000541
+    },
+    {
+      "id": "combo4",
+      "title": "4连蹦跳庆祝",
+      "seconds": 1.2,
+      "bytes": 6476,
+      "peakDbFS": -4.83,
+      "rmsDbFS": -17.56,
+      "sha256": "917997fe42ecd72c6e9be04aeb8aed6bb95432d084b7405c0425a8f7641c8bdf",
+      "containsVoice": false,
+      "loop": false,
+      "bpm": null,
+      "source": "tools/audio-v20/combo4.wav",
+      "midi": "tools/audio-v20/combo4.mid",
+      "sourceSha256": "d01c75d707cfa521da9cd8da872cfd093dfb9ee0a2f35b756f2a717f7130e07d",
+      "instrumentPrograms": [
+        45,
+        71,
+        73,
+        56,
+        9,
+        0
+      ],
+      "decodedSeamJump": 0.00081
+    },
+    {
+      "id": "combo5",
+      "title": "5连蹦跳庆祝",
+      "seconds": 1.62,
+      "bytes": 8636,
+      "peakDbFS": -4.98,
+      "rmsDbFS": -17.47,
+      "sha256": "7d970ec2df02a27a075d4924fddb7c1b2c30acad50b6219b494f1772e9be3e20",
+      "containsVoice": false,
+      "loop": false,
+      "bpm": null,
+      "source": "tools/audio-v20/combo5.wav",
+      "midi": "tools/audio-v20/combo5.mid",
+      "sourceSha256": "bb97c61007046dd574c6cf3ef91b6099ea4b6068b83f586045ac009280bfe579",
+      "instrumentPrograms": [
+        45,
+        71,
+        73,
+        56,
+        9,
+        0
+      ],
+      "decodedSeamJump": 0.000799
+    },
+    {
+      "id": "board_music",
+      "title": "企鹅蹦跳追逐",
+      "seconds": 26.6667,
+      "bytes": 107180,
+      "peakDbFS": -4.48,
+      "rmsDbFS": -16.37,
+      "sha256": "a1f0db8bad0c2f3b1b0ca23055cf667e012f41e68a8fc3d00b3d864a2438f55f",
+      "containsVoice": false,
+      "loop": true,
+      "bpm": 144,
+      "source": "tools/audio-v20/board_music.wav",
+      "midi": "tools/audio-v20/board_music.mid",
+      "sourceSha256": "e8ef08a111d743dd2fdfb291929e7dfa70bf5d9f50c6fe9286acc9b4d93a281d",
+      "instrumentPrograms": [
+        45,
+        71,
+        70,
+        73,
+        43,
+        13,
+        40,
+        0
+      ],
+      "decodedSeamJump": 0.015086
+    },
+    {
+      "id": "board_music_march",
+      "title": "冰面滑步追逐",
+      "seconds": 25.2632,
+      "bytes": 101516,
+      "peakDbFS": -4.8,
+      "rmsDbFS": -16.36,
+      "sha256": "7d40604ecd47563dedd4aa3122db088c0c11dda4354e3d9c592a1e3b68937866",
+      "containsVoice": false,
+      "loop": true,
+      "bpm": 152,
+      "source": "tools/audio-v20/board_music_march.wav",
+      "midi": "tools/audio-v20/board_music_march.mid",
+      "sourceSha256": "d6f88472d876d8f4af4e0410735f9ad41d4f583ad69023630b1ceed809417bd8",
+      "instrumentPrograms": [
+        45,
+        71,
+        70,
+        73,
+        43,
+        13,
+        40,
+        0
+      ],
+      "decodedSeamJump": 0.002241
+    }
+  ]
+}

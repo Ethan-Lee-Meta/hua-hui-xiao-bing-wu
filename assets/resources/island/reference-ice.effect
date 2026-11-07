@@ -1,0 +1,111 @@
+// Copyright (c) 2017-2020 Xiamen Yaji Software Co., Ltd.
+CCEffect %{
+  techniques:
+  - passes:
+    - vert: sprite-vs:vert
+      frag: sprite-fs:frag
+      depthStencilState:
+        depthTest: false
+        depthWrite: false
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_alpha
+          blendDst: one_minus_src_alpha
+          blendDstAlpha: one_minus_src_alpha
+      rasterizerState:
+        cullMode: none
+      properties:
+        shorePlate: { value: white }
+        plateRect: { value: [0, 0, 1, 1] }
+        edgeX: { value: [0, 1, 0, 1] }
+        gridSize: { value: [7, 10, 1, 1] }
+}%
+
+CCProgram sprite-vs %{
+  precision highp float;
+  #include <builtin/uniforms/cc-global>
+  #if USE_LOCAL
+    #include <builtin/uniforms/cc-local>
+  #endif
+  #if SAMPLE_FROM_RT
+    #include <common/common-define>
+  #endif
+  in vec3 a_position;
+  in vec2 a_texCoord;
+  in vec4 a_color;
+
+  out vec4 color;
+  out vec2 uv0;
+
+  vec4 vert () {
+    vec4 pos = vec4(a_position, 1);
+
+    #if USE_LOCAL
+      pos = cc_matWorld * pos;
+    #endif
+
+    #if USE_PIXEL_ALIGNMENT
+      pos = cc_matView * pos;
+      pos.xyz = floor(pos.xyz);
+      pos = cc_matProj * pos;
+    #else
+      pos = cc_matViewProj * pos;
+    #endif
+
+    uv0 = a_texCoord;
+    #if SAMPLE_FROM_RT
+      CC_HANDLE_RT_SAMPLE_FLIP(uv0);
+    #endif
+    color = a_color;
+
+    return pos;
+  }
+}%
+
+CCProgram sprite-fs %{
+  precision highp float;
+  in vec4 color;
+  in vec2 uv0;
+  #pragma builtin(local)
+  layout(set = 2, binding = 12) uniform sampler2D cc_spriteTexture;
+  uniform sampler2D shorePlate;
+  uniform IceSurface {
+    vec4 plateRect; // UV rectangle on the painted island beneath the surface.
+    vec4 edgeX;    // Top left/right and bottom left/right within the sprite.
+    vec4 gridSize; // Columns, rows, sprite width and height in design units.
+  };
+
+  vec4 frag () {
+    vec2 edges = mix(edgeX.xy, edgeX.zw, uv0.y);
+    float u = (uv0.x - edges.x) / (edges.y - edges.x);
+    if (u < 0.0 || u > 1.0) discard;
+    vec2 grid = clamp(vec2(u, uv0.y), vec2(0.0), vec2(0.99999)) * gridSize.xy;
+    vec2 cell = floor(grid);
+    float band = floor(cell.y / 5.0);
+    float sourceRow = mod(cell.y, 5.0);
+    float sourceCol = 1.0 + mod(cell.x - 1.0 + band * 2.0, 5.0);
+    if (cell.x == 0.0) sourceCol = 0.0;
+    if (cell.x == gridSize.x - 1.0) sourceCol = 6.0;
+    // The original near-left tile touches a lantern at its last few pixels.
+    if (sourceRow == 4.0 && sourceCol == 0.0) sourceCol = 4.0;
+    // Sample inside each tile's edge texels to avoid borrowing from its neighbour.
+    vec2 cellUV = (fract(grid) * vec2(111.0, 79.0) + 0.5) / vec2(112.0, 80.0);
+    vec2 atlasUV = (vec2(sourceCol, sourceRow) + cellUV) / vec2(7.0, 5.0);
+    vec4 tile = texture(cc_spriteTexture, atlasUV) * color;
+    vec2 boundary = min(vec2(u, uv0.y), 1.0 - vec2(u, uv0.y));
+    vec2 distanceToBank = boundary * vec2((edges.y - edges.x) * gridSize.z, gridSize.w);
+    tile.a *= smoothstep(0.0, 1.6, min(distanceToBank.x, distanceToBank.y));
+    // Keep the painted lanterns, fence and warm bank reflections in front of the ice.
+    // The lower shore is already present in the island plate behind this sprite.
+    if (uv0.y > 0.76) {
+      vec3 shore = texture(shorePlate, plateRect.xy + uv0 * plateRect.zw).rgb;
+      float ice = smoothstep(0.07, 0.24, shore.b - shore.r)
+                * smoothstep(0.01, 0.10, shore.g - shore.r);
+      tile.a *= mix(1.0, ice, smoothstep(0.76, 0.84, uv0.y));
+    }
+    vec2 corner = max(vec2(6.0) - distanceToBank, vec2(0.0));
+    tile.a *= 1.0 - smoothstep(5.5, 6.5, length(corner));
+    return tile;
+  }
+}%

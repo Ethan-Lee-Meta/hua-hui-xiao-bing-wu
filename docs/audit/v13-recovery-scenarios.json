@@ -1,0 +1,24 @@
+[
+  {
+    "level": "route13-02",
+    "witnessPrefix": 7,
+    "action": {
+      "type": "tap",
+      "id": "P01"
+    },
+    "status": "exhausted",
+    "recoverySteps": 1,
+    "restoredHint": "solved"
+  },
+  {
+    "level": "route13-07",
+    "witnessPrefix": 26,
+    "action": {
+      "type": "tap",
+      "id": "P01"
+    },
+    "status": "exhausted",
+    "recoverySteps": 1,
+    "restoredHint": "solved"
+  }
+]

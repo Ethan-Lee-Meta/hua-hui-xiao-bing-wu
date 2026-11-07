@@ -1,0 +1,81 @@
+{
+  "version": "10.0.0",
+  "name": "企鹅归归岛",
+  "verifiedOn": "2026-11-03",
+  "timezone": "Asia/Shanghai",
+  "audio": {
+    "clips": 41,
+    "bytes": 172574,
+    "format": "MP3 mono, 22050 Hz, 48 kbps",
+    "maxDecodedPeakDbFS": -10.39,
+    "coveredPersonalityMotions": 38,
+    "transientVoiceLimit": 3,
+    "dedicatedSlideVoices": 1,
+    "ambientMinimumIntervalSeconds": 2.8,
+    "variationFamilies": [
+      "tap",
+      "bump",
+      "chirp",
+      "rustle"
+    ],
+    "variationsPerFamily": 3,
+    "previewSeconds": 29.206,
+    "source": "Original offline mathematical synthesis, no sampled recordings"
+  },
+  "testsPassed": 49,
+  "typescriptPassed": true,
+  "levelAuditPassed": true,
+  "gameRulesLevelsArtUnchangedAgainst": "V9",
+  "builds": {
+    "web-mobile": {
+      "totalBytes": 3410573,
+      "textureBytes": 1187775,
+      "fileCount": 131,
+      "referenceArtExcluded": true,
+      "under4000000": true
+    },
+    "wechatgame": {
+      "totalBytes": 3311039,
+      "textureBytes": 1213753,
+      "fileCount": 136,
+      "referenceArtExcluded": true,
+      "under4000000": true
+    }
+  },
+  "wechatV9Bytes": 3101773,
+  "wechatDeltaBytes": 209266,
+  "browser": {
+    "all41ClipsLoaded": true,
+    "noPlaybackBeforeTouch": true,
+    "actualGestureStartsAudioSourceAndAdvancesTime": true,
+    "hintPlayedOnTargetHighlight": true,
+    "muteStopsAllVoicesImmediately": true,
+    "mutedPreferenceSurvivesReload": true,
+    "unmuteActualClickPlaysConfirmation": true,
+    "slideLoopPlayingAtVolume": 0.22,
+    "undoDuringSlideStopsLoop": true,
+    "gameHideEventStopsAll": true,
+    "gameShowDoesNotReplayOldSounds": true,
+    "tutorialCompleteAnimatedReplay": true,
+    "celebrationStartedCues": [
+      "win",
+      "launch",
+      "spark",
+      "result"
+    ],
+    "voicesSettleToZeroAfterCelebration": true,
+    "soundButtonInPortraitScreenshot": true,
+    "consoleErrors": "favicon.ico 404 only"
+  },
+  "nativeMp3Counts": {
+    "web-mobile": 41,
+    "wechatgame": 41
+  },
+  "brandingIdempotent": true,
+  "limitations": [
+    "WeChat physical-device audio, system silent-mode behavior, interruption handling, speaker sound and performance are not tested",
+    "No upload or publication",
+    "Pre-touch loading is intentionally silent; browser audio requires a user gesture",
+    "Sample preview is a representative reel, not every variant or the final in-game mix"
+  ]
+}

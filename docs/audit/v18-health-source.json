@@ -1,0 +1,18 @@
+{
+  "url": "https://developers.weixin.qq.com/minigame/product/#_3-2-6-信息标识",
+  "pageTitle": "微信小程序平台运营规范",
+  "section": "3.2.6 信息标识，第2点",
+  "checkedOn": "2026-11-06",
+  "retrieval": "Official HTTPS page, gzip decompressed; web search reader could not open it",
+  "htmlSha256": "89ac7e08f97706d0738433c787bfe326aac81003b2ad0ca8d82d05983b7e9b0c",
+  "requirement": "游戏开始前，在显著位置全文登载《健康游戏忠告》",
+  "standardAdvice": {
+    "title": "健康游戏忠告",
+    "lines": [
+      "抵制不良游戏，拒绝盗版游戏。",
+      "注意自我保护，谨防受骗上当。",
+      "适度游戏益脑，沉迷游戏伤身。",
+      "合理安排时间，享受健康生活。"
+    ]
+  }
+}

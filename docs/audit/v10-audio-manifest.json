@@ -1,0 +1,459 @@
+{
+  "source": "Original mathematical synthesis; no sampled recordings",
+  "sampleRate": 22050,
+  "channels": 1,
+  "codec": "MP3 48 kbps",
+  "totalBytes": 172574,
+  "clips": [
+    {
+      "id": "tap_0",
+      "seconds": 0.2,
+      "bytes": 1793,
+      "peakDbFS": -16.81,
+      "rmsDbFS": -29.75,
+      "sha256": "f163d9a0576accf9b6969c386dd600afab461a58ad8548258a44533fe9c7080c"
+    },
+    {
+      "id": "bump_0",
+      "seconds": 0.4201,
+      "bytes": 3204,
+      "peakDbFS": -17.07,
+      "rmsDbFS": -29.31,
+      "sha256": "114aa81dd66fb581122060991fe36aee3d19f51f74fd5309a4349b646492948e"
+    },
+    {
+      "id": "chirp_0",
+      "seconds": 0.6,
+      "bytes": 4144,
+      "peakDbFS": -21.16,
+      "rmsDbFS": -35.23,
+      "sha256": "8c8714ea7451f0ca7f41a9e8199bf7863b36d2734bf8eec52ae3cc524f962b75"
+    },
+    {
+      "id": "rustle_0",
+      "seconds": 0.7,
+      "bytes": 4771,
+      "peakDbFS": -19.77,
+      "rmsDbFS": -34.86,
+      "sha256": "6c909be4ba1b62d5acc94d16ee0f4fc2720d6d6759f65f412095d4296d5eb18b"
+    },
+    {
+      "id": "tap_1",
+      "seconds": 0.2,
+      "bytes": 1793,
+      "peakDbFS": -17.03,
+      "rmsDbFS": -29.75,
+      "sha256": "34ec530913e84ab3bd418d4b24e84a0ef65953b0a9e50a3efdaa6bd1514a1691"
+    },
+    {
+      "id": "bump_1",
+      "seconds": 0.4201,
+      "bytes": 3204,
+      "peakDbFS": -17.0,
+      "rmsDbFS": -29.36,
+      "sha256": "8857fbfaf721a2774c16ee6668c1b030f1fae05076c6be7f04667e8b03454c75"
+    },
+    {
+      "id": "chirp_1",
+      "seconds": 0.6,
+      "bytes": 4144,
+      "peakDbFS": -21.01,
+      "rmsDbFS": -35.23,
+      "sha256": "9853b8a6bd4b82ef6c767067edac9edaac1e6243bf8926a1a8cee2d818e6c760"
+    },
+    {
+      "id": "rustle_1",
+      "seconds": 0.7,
+      "bytes": 4771,
+      "peakDbFS": -20.81,
+      "rmsDbFS": -35.07,
+      "sha256": "944d71c79635b752235e0d89582eedc1d03c8bbcee954ef79daff54ea202e64e"
+    },
+    {
+      "id": "tap_2",
+      "seconds": 0.2,
+      "bytes": 1793,
+      "peakDbFS": -17.49,
+      "rmsDbFS": -29.74,
+      "sha256": "b69ba06222395876c45b2e2cc2dd2d42c35a5ea0527d2fcb5ed2253b28758204"
+    },
+    {
+      "id": "bump_2",
+      "seconds": 0.4201,
+      "bytes": 3204,
+      "peakDbFS": -16.89,
+      "rmsDbFS": -29.33,
+      "sha256": "cb19b37e515f8163f062ee55088aa5feacbf1bb35f4ef62dc25a0edfc5b0f50c"
+    },
+    {
+      "id": "chirp_2",
+      "seconds": 0.6,
+      "bytes": 4144,
+      "peakDbFS": -21.08,
+      "rmsDbFS": -35.22,
+      "sha256": "2eb2d949aa5916baa1f8491a9383ae08aa3d72ecc8d5f8824d91ef3067085f77"
+    },
+    {
+      "id": "rustle_2",
+      "seconds": 0.7,
+      "bytes": 4771,
+      "peakDbFS": -20.91,
+      "rmsDbFS": -34.94,
+      "sha256": "a0bbb7beeda7cf8c0fc02d530a6601c1347f4d08a359955080cfcc8cc7f295b2"
+    },
+    {
+      "id": "open",
+      "seconds": 0.32,
+      "bytes": 2577,
+      "peakDbFS": -19.24,
+      "rmsDbFS": -30.44,
+      "sha256": "eb58c45d4464ac8eff54b7c5d6bea0f1b840823b25165967608853b5ef42ae9b"
+    },
+    {
+      "id": "close",
+      "seconds": 0.295,
+      "bytes": 2420,
+      "peakDbFS": -19.41,
+      "rmsDbFS": -32.12,
+      "sha256": "67729c76c326fea7aaf7354bbb0fc48b4862a69f583cbf98e2e2f77990bc74ac"
+    },
+    {
+      "id": "ready",
+      "seconds": 1.13,
+      "bytes": 7436,
+      "peakDbFS": -13.89,
+      "rmsDbFS": -25.79,
+      "sha256": "a19b47058df71ce3becde66033c88010f2a068b9da5ef5af9f85d3e36418a4cf"
+    },
+    {
+      "id": "level",
+      "seconds": 0.69,
+      "bytes": 4771,
+      "peakDbFS": -15.2,
+      "rmsDbFS": -27.31,
+      "sha256": "8c5bd87eca2c8e80d558eb8b970c2497d42b64ddedd15d5b6c981b02a1bc9fa5"
+    },
+    {
+      "id": "depart",
+      "seconds": 0.275,
+      "bytes": 2263,
+      "peakDbFS": -18.25,
+      "rmsDbFS": -30.45,
+      "sha256": "1e533006ed44eb1e9ea06482ded2e67c4c430e20d51e8d1f6b27b67c52f42f7a"
+    },
+    {
+      "id": "ice_glide",
+      "seconds": 1.04,
+      "bytes": 6809,
+      "peakDbFS": -17.58,
+      "rmsDbFS": -31.4,
+      "sha256": "ffb76889a671941d8cb79ecf4fd05c2581e2305d8de24ef8eb4662946d04d5a3"
+    },
+    {
+      "id": "brake",
+      "seconds": 0.32,
+      "bytes": 2577,
+      "peakDbFS": -20.58,
+      "rmsDbFS": -33.77,
+      "sha256": "a0c490bf4759a7f96d10ebaccd42d574de954af3a0d90c8e2fe1f1917df27d6a"
+    },
+    {
+      "id": "seat",
+      "seconds": 0.345,
+      "bytes": 2734,
+      "peakDbFS": -17.18,
+      "rmsDbFS": -30.16,
+      "sha256": "4c29b0696b7a441dd50ceafa5e227749c6c4868a439b531c7fec7ac8e11615d3"
+    },
+    {
+      "id": "pair",
+      "seconds": 0.705,
+      "bytes": 4771,
+      "peakDbFS": -10.9,
+      "rmsDbFS": -23.91,
+      "sha256": "c2caa46e349855e6522dceb22d85d696bc965c3203136dc7a559751f57ef6caa"
+    },
+    {
+      "id": "home",
+      "seconds": 0.79,
+      "bytes": 5398,
+      "peakDbFS": -16.31,
+      "rmsDbFS": -27.72,
+      "sha256": "d91b26fcc9662221f0ec673df8351522408c42fc57d572f20c48059aff064a28"
+    },
+    {
+      "id": "hint",
+      "seconds": 0.71,
+      "bytes": 4928,
+      "peakDbFS": -14.56,
+      "rmsDbFS": -26.96,
+      "sha256": "a3eef1ffb085fada5bd5fb7d6226837cc9ebc86066d57fbb7acad04357a315bc"
+    },
+    {
+      "id": "full",
+      "seconds": 0.58,
+      "bytes": 4144,
+      "peakDbFS": -17.71,
+      "rmsDbFS": -30.37,
+      "sha256": "f7e243560399ed4ee5e202fae136cc191c96c5ddcb5fb904f82c3efef2ed1465"
+    },
+    {
+      "id": "undo",
+      "seconds": 0.45,
+      "bytes": 3360,
+      "peakDbFS": -17.4,
+      "rmsDbFS": -29.15,
+      "sha256": "a4b5156a135180da253908cfe639771f72530f7a2c552d6018bc3b58ceb67d08"
+    },
+    {
+      "id": "restart",
+      "seconds": 0.56,
+      "bytes": 3987,
+      "peakDbFS": -17.38,
+      "rmsDbFS": -29.18,
+      "sha256": "0fdcc638e1045583be04242e9f627c89e3542dd0429aae62fb715943b260ded2"
+    },
+    {
+      "id": "outfit",
+      "seconds": 0.495,
+      "bytes": 3517,
+      "peakDbFS": -16.87,
+      "rmsDbFS": -28.98,
+      "sha256": "1c6809c1a3e741685cbba93a681dfeb31a384054a6e826131ced41642f31fdcb"
+    },
+    {
+      "id": "house",
+      "seconds": 0.56,
+      "bytes": 3987,
+      "peakDbFS": -15.02,
+      "rmsDbFS": -27.22,
+      "sha256": "2150942e79bf81bebf931c0a4a7b87bf0ef305ef0392d4d601008ed3cd16a54e"
+    },
+    {
+      "id": "launch",
+      "seconds": 0.65,
+      "bytes": 4458,
+      "peakDbFS": -21.43,
+      "rmsDbFS": -35.24,
+      "sha256": "64611bab57e955d354785362c5e60c6c366920da5fd3ea37b3c92f0e1713decd"
+    },
+    {
+      "id": "spark",
+      "seconds": 0.75,
+      "bytes": 5085,
+      "peakDbFS": -19.99,
+      "rmsDbFS": -34.95,
+      "sha256": "faee84c581d6dd81477e8af6efc82c21968e21ad91a6b81d71f8bf90eba71293"
+    },
+    {
+      "id": "win",
+      "seconds": 1.76,
+      "bytes": 11197,
+      "peakDbFS": -10.39,
+      "rmsDbFS": -23.21,
+      "sha256": "0baa7ad66b7790f08d9ad0c62cfcca36924076bb182200dace8dfbe66a0fe594"
+    },
+    {
+      "id": "result",
+      "seconds": 0.645,
+      "bytes": 4458,
+      "peakDbFS": -18.05,
+      "rmsDbFS": -30.85,
+      "sha256": "a13cf7ef6394a3460bb9775a42e6990b70b336d13da84ca74b30147a36a8d62e"
+    },
+    {
+      "id": "sneeze",
+      "seconds": 0.78,
+      "bytes": 5241,
+      "peakDbFS": -20.03,
+      "rmsDbFS": -36.51,
+      "sha256": "17af9ac0e80f6e284ed069de3a3a3cf87838eaefe9105aa48743d1ea8d4efd5e"
+    },
+    {
+      "id": "doze",
+      "seconds": 1.05,
+      "bytes": 6965,
+      "peakDbFS": -24.84,
+      "rmsDbFS": -38.62,
+      "sha256": "11449ed69c1e2689d46e5babb195be68797a013946ad17aab85aa0d931e1b43f"
+    },
+    {
+      "id": "hop",
+      "seconds": 0.325,
+      "bytes": 2577,
+      "peakDbFS": -18.23,
+      "rmsDbFS": -30.72,
+      "sha256": "9c622eaa2e9a112cce08148351283fd242e7d7b66cb4fc3554cf6b2c0d8af2e7"
+    },
+    {
+      "id": "cuddle",
+      "seconds": 0.76,
+      "bytes": 5241,
+      "peakDbFS": -18.45,
+      "rmsDbFS": -30.23,
+      "sha256": "fb77dbc2bd8288f3b72fd2f7f16c452b633508ba5c1bff35e66ba4191db3f06d"
+    },
+    {
+      "id": "snowball",
+      "seconds": 0.8,
+      "bytes": 5398,
+      "peakDbFS": -19.77,
+      "rmsDbFS": -36.28,
+      "sha256": "5da2dc98adb20f989273321ed049f6d52427bc0a045adf72b9f72e419814ab7a"
+    },
+    {
+      "id": "dance",
+      "seconds": 0.83,
+      "bytes": 5555,
+      "peakDbFS": -19.06,
+      "rmsDbFS": -30.42,
+      "sha256": "9703d5b7779c34c39a70c5611a1a7c15741c25ee8a32a82955ed1f2a79482f65"
+    },
+    {
+      "id": "dizzy",
+      "seconds": 0.605,
+      "bytes": 4301,
+      "peakDbFS": -18.19,
+      "rmsDbFS": -29.61,
+      "sha256": "765b5f9a6619940616cbeaf578d7fe3d2e0f23fc8551cd1cff2c203c7b83ac35"
+    },
+    {
+      "id": "grumpy",
+      "seconds": 0.45,
+      "bytes": 3360,
+      "peakDbFS": -21.8,
+      "rmsDbFS": -34.32,
+      "sha256": "b15220d73031866b60a9fa75cbd8487e57d5c4ad36a623846381ac49d369a9ef"
+    },
+    {
+      "id": "blink",
+      "seconds": 0.12,
+      "bytes": 1323,
+      "peakDbFS": -30.45,
+      "rmsDbFS": -42.28,
+      "sha256": "f99da5ca22b7e18fa9240f7e4f09809b497798a6c0c0c7702f38983fb5cc6905"
+    }
+  ],
+  "previewTimings": [
+    {
+      "id": "ready",
+      "startSeconds": 0.0
+    },
+    {
+      "id": "tap_0",
+      "startSeconds": 1.45
+    },
+    {
+      "id": "open",
+      "startSeconds": 1.97
+    },
+    {
+      "id": "level",
+      "startSeconds": 2.61
+    },
+    {
+      "id": "depart",
+      "startSeconds": 3.62
+    },
+    {
+      "id": "ice_glide",
+      "startSeconds": 4.215
+    },
+    {
+      "id": "brake",
+      "startSeconds": 5.575
+    },
+    {
+      "id": "seat",
+      "startSeconds": 6.215
+    },
+    {
+      "id": "pair",
+      "startSeconds": 6.88
+    },
+    {
+      "id": "home",
+      "startSeconds": 7.905
+    },
+    {
+      "id": "hint",
+      "startSeconds": 9.015
+    },
+    {
+      "id": "bump_0",
+      "startSeconds": 10.045
+    },
+    {
+      "id": "bump_1",
+      "startSeconds": 10.785
+    },
+    {
+      "id": "full",
+      "startSeconds": 11.526
+    },
+    {
+      "id": "undo",
+      "startSeconds": 12.426
+    },
+    {
+      "id": "outfit",
+      "startSeconds": 13.196
+    },
+    {
+      "id": "house",
+      "startSeconds": 14.011
+    },
+    {
+      "id": "chirp_0",
+      "startSeconds": 14.891
+    },
+    {
+      "id": "chirp_1",
+      "startSeconds": 15.811
+    },
+    {
+      "id": "hop",
+      "startSeconds": 16.731
+    },
+    {
+      "id": "sneeze",
+      "startSeconds": 17.376
+    },
+    {
+      "id": "doze",
+      "startSeconds": 18.476
+    },
+    {
+      "id": "cuddle",
+      "startSeconds": 19.846
+    },
+    {
+      "id": "snowball",
+      "startSeconds": 20.926
+    },
+    {
+      "id": "dance",
+      "startSeconds": 22.046
+    },
+    {
+      "id": "dizzy",
+      "startSeconds": 23.196
+    },
+    {
+      "id": "launch",
+      "startSeconds": 24.121
+    },
+    {
+      "id": "spark",
+      "startSeconds": 25.091
+    },
+    {
+      "id": "win",
+      "startSeconds": 26.161
+    },
+    {
+      "id": "result",
+      "startSeconds": 28.241
+    }
+  ]
+}

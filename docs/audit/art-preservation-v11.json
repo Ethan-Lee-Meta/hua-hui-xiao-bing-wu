@@ -1,0 +1,273 @@
+{
+  "baseline": "Original V10 user project",
+  "protectedFiles": [
+    {
+      "file": "assets/resources/audio/blink.mp3",
+      "sha256": "f99da5ca22b7e18fa9240f7e4f09809b497798a6c0c0c7702f38983fb5cc6905"
+    },
+    {
+      "file": "assets/resources/audio/brake.mp3",
+      "sha256": "a0c490bf4759a7f96d10ebaccd42d574de954af3a0d90c8e2fe1f1917df27d6a"
+    },
+    {
+      "file": "assets/resources/audio/bump_0.mp3",
+      "sha256": "114aa81dd66fb581122060991fe36aee3d19f51f74fd5309a4349b646492948e"
+    },
+    {
+      "file": "assets/resources/audio/bump_1.mp3",
+      "sha256": "8857fbfaf721a2774c16ee6668c1b030f1fae05076c6be7f04667e8b03454c75"
+    },
+    {
+      "file": "assets/resources/audio/bump_2.mp3",
+      "sha256": "cb19b37e515f8163f062ee55088aa5feacbf1bb35f4ef62dc25a0edfc5b0f50c"
+    },
+    {
+      "file": "assets/resources/audio/chirp_0.mp3",
+      "sha256": "8c8714ea7451f0ca7f41a9e8199bf7863b36d2734bf8eec52ae3cc524f962b75"
+    },
+    {
+      "file": "assets/resources/audio/chirp_1.mp3",
+      "sha256": "9853b8a6bd4b82ef6c767067edac9edaac1e6243bf8926a1a8cee2d818e6c760"
+    },
+    {
+      "file": "assets/resources/audio/chirp_2.mp3",
+      "sha256": "2eb2d949aa5916baa1f8491a9383ae08aa3d72ecc8d5f8824d91ef3067085f77"
+    },
+    {
+      "file": "assets/resources/audio/close.mp3",
+      "sha256": "67729c76c326fea7aaf7354bbb0fc48b4862a69f583cbf98e2e2f77990bc74ac"
+    },
+    {
+      "file": "assets/resources/audio/cuddle.mp3",
+      "sha256": "fb77dbc2bd8288f3b72fd2f7f16c452b633508ba5c1bff35e66ba4191db3f06d"
+    },
+    {
+      "file": "assets/resources/audio/dance.mp3",
+      "sha256": "9703d5b7779c34c39a70c5611a1a7c15741c25ee8a32a82955ed1f2a79482f65"
+    },
+    {
+      "file": "assets/resources/audio/depart.mp3",
+      "sha256": "1e533006ed44eb1e9ea06482ded2e67c4c430e20d51e8d1f6b27b67c52f42f7a"
+    },
+    {
+      "file": "assets/resources/audio/dizzy.mp3",
+      "sha256": "765b5f9a6619940616cbeaf578d7fe3d2e0f23fc8551cd1cff2c203c7b83ac35"
+    },
+    {
+      "file": "assets/resources/audio/doze.mp3",
+      "sha256": "11449ed69c1e2689d46e5babb195be68797a013946ad17aab85aa0d931e1b43f"
+    },
+    {
+      "file": "assets/resources/audio/full.mp3",
+      "sha256": "f7e243560399ed4ee5e202fae136cc191c96c5ddcb5fb904f82c3efef2ed1465"
+    },
+    {
+      "file": "assets/resources/audio/grumpy.mp3",
+      "sha256": "b15220d73031866b60a9fa75cbd8487e57d5c4ad36a623846381ac49d369a9ef"
+    },
+    {
+      "file": "assets/resources/audio/hint.mp3",
+      "sha256": "a3eef1ffb085fada5bd5fb7d6226837cc9ebc86066d57fbb7acad04357a315bc"
+    },
+    {
+      "file": "assets/resources/audio/home.mp3",
+      "sha256": "d91b26fcc9662221f0ec673df8351522408c42fc57d572f20c48059aff064a28"
+    },
+    {
+      "file": "assets/resources/audio/hop.mp3",
+      "sha256": "9c622eaa2e9a112cce08148351283fd242e7d7b66cb4fc3554cf6b2c0d8af2e7"
+    },
+    {
+      "file": "assets/resources/audio/house.mp3",
+      "sha256": "2150942e79bf81bebf931c0a4a7b87bf0ef305ef0392d4d601008ed3cd16a54e"
+    },
+    {
+      "file": "assets/resources/audio/ice_glide.mp3",
+      "sha256": "ffb76889a671941d8cb79ecf4fd05c2581e2305d8de24ef8eb4662946d04d5a3"
+    },
+    {
+      "file": "assets/resources/audio/launch.mp3",
+      "sha256": "64611bab57e955d354785362c5e60c6c366920da5fd3ea37b3c92f0e1713decd"
+    },
+    {
+      "file": "assets/resources/audio/level.mp3",
+      "sha256": "8c5bd87eca2c8e80d558eb8b970c2497d42b64ddedd15d5b6c981b02a1bc9fa5"
+    },
+    {
+      "file": "assets/resources/audio/open.mp3",
+      "sha256": "eb58c45d4464ac8eff54b7c5d6bea0f1b840823b25165967608853b5ef42ae9b"
+    },
+    {
+      "file": "assets/resources/audio/outfit.mp3",
+      "sha256": "1c6809c1a3e741685cbba93a681dfeb31a384054a6e826131ced41642f31fdcb"
+    },
+    {
+      "file": "assets/resources/audio/pair.mp3",
+      "sha256": "c2caa46e349855e6522dceb22d85d696bc965c3203136dc7a559751f57ef6caa"
+    },
+    {
+      "file": "assets/resources/audio/ready.mp3",
+      "sha256": "a19b47058df71ce3becde66033c88010f2a068b9da5ef5af9f85d3e36418a4cf"
+    },
+    {
+      "file": "assets/resources/audio/restart.mp3",
+      "sha256": "0fdcc638e1045583be04242e9f627c89e3542dd0429aae62fb715943b260ded2"
+    },
+    {
+      "file": "assets/resources/audio/result.mp3",
+      "sha256": "a13cf7ef6394a3460bb9775a42e6990b70b336d13da84ca74b30147a36a8d62e"
+    },
+    {
+      "file": "assets/resources/audio/rustle_0.mp3",
+      "sha256": "6c909be4ba1b62d5acc94d16ee0f4fc2720d6d6759f65f412095d4296d5eb18b"
+    },
+    {
+      "file": "assets/resources/audio/rustle_1.mp3",
+      "sha256": "944d71c79635b752235e0d89582eedc1d03c8bbcee954ef79daff54ea202e64e"
+    },
+    {
+      "file": "assets/resources/audio/rustle_2.mp3",
+      "sha256": "a0bbb7beeda7cf8c0fc02d530a6601c1347f4d08a359955080cfcc8cc7f295b2"
+    },
+    {
+      "file": "assets/resources/audio/seat.mp3",
+      "sha256": "4c29b0696b7a441dd50ceafa5e227749c6c4868a439b531c7fec7ac8e11615d3"
+    },
+    {
+      "file": "assets/resources/audio/sneeze.mp3",
+      "sha256": "17af9ac0e80f6e284ed069de3a3a3cf87838eaefe9105aa48743d1ea8d4efd5e"
+    },
+    {
+      "file": "assets/resources/audio/snowball.mp3",
+      "sha256": "5da2dc98adb20f989273321ed049f6d52427bc0a045adf72b9f72e419814ab7a"
+    },
+    {
+      "file": "assets/resources/audio/spark.mp3",
+      "sha256": "faee84c581d6dd81477e8af6efc82c21968e21ad91a6b81d71f8bf90eba71293"
+    },
+    {
+      "file": "assets/resources/audio/tap_0.mp3",
+      "sha256": "f163d9a0576accf9b6969c386dd600afab461a58ad8548258a44533fe9c7080c"
+    },
+    {
+      "file": "assets/resources/audio/tap_1.mp3",
+      "sha256": "34ec530913e84ab3bd418d4b24e84a0ef65953b0a9e50a3efdaa6bd1514a1691"
+    },
+    {
+      "file": "assets/resources/audio/tap_2.mp3",
+      "sha256": "b69ba06222395876c45b2e2cc2dd2d42c35a5ea0527d2fcb5ed2253b28758204"
+    },
+    {
+      "file": "assets/resources/audio/undo.mp3",
+      "sha256": "a4b5156a135180da253908cfe639771f72530f7a2c552d6018bc3b58ceb67d08"
+    },
+    {
+      "file": "assets/resources/audio/win.mp3",
+      "sha256": "0baa7ad66b7790f08d9ad0c62cfcca36924076bb182200dace8dfbe66a0fe594"
+    },
+    {
+      "file": "assets/resources/elements/accessories.png",
+      "sha256": "c06d7c7ed45061323993b127f4db21bcc949819dff94bd01740ff5d647ebabda"
+    },
+    {
+      "file": "assets/resources/elements/igloos.png",
+      "sha256": "89871e7677c807a50ecb6d11eade2ffec9dbb6afa4cd02b40b8e428a568153de"
+    },
+    {
+      "file": "assets/resources/elements/outfits-integrated.png",
+      "sha256": "96e500a0557686306293923d66463b7da4728c4d04ae0fafef056cfbe1cd1406"
+    },
+    {
+      "file": "assets/resources/elements/penguins.png",
+      "sha256": "0fc671260e48918d985e208ca642a5abf97f52e559c071df8d9f1d34788dead6"
+    },
+    {
+      "file": "assets/resources/elements/terrain.png",
+      "sha256": "ca56b9757de0d554389283c221fab6f298e7250b270994d2e2c9e766f13b2313"
+    },
+    {
+      "file": "assets/resources/island/modular-arctic.jpg",
+      "sha256": "d79226906a0717d08b3f37287571e7a2898e6ecb530a2ab2865fd35e6d7eeeb3"
+    },
+    {
+      "file": "assets/resources/island/reference-ice.effect",
+      "sha256": "8ddc224b78f6e7dfeb629ac0556cdc9e49df8f70bfca82b14de8b4cc897486d8"
+    },
+    {
+      "file": "assets/resources/island/reference-ice.png",
+      "sha256": "1411512c1ac638f65d0e455321d67b2b7dfe01a16ff38c9074f1be19d2f4ff3e"
+    },
+    {
+      "file": "assets/resources/skins/arctic.json",
+      "sha256": "da63871e58c2d707592789e6103eab7b6213dcc68ccd0eb4041dc65620d76883"
+    },
+    {
+      "file": "assets/resources/skins/arctic.json.meta",
+      "sha256": "573470d4017a02ca868ce1e5126bf0921e716bfad1e656ea016c370048850df9"
+    },
+    {
+      "file": "assets/scenes/ElementGallery.scene",
+      "sha256": "23824c91f131a169d9d9c731b6f89dd7a7dabdf536ae8ea021f31348705cdc3e"
+    },
+    {
+      "file": "assets/scenes/Main.scene",
+      "sha256": "d5c8aefaf15cd2d112ca84dbcf50f4c7fc781513f6be3508b1ad2020f9c5b890"
+    },
+    {
+      "file": "assets/scripts/Appearance.ts",
+      "sha256": "4b660f34fc8d5d76d3c21e8287c3a7dbd1452c1004692e7ab8254630e2b84131"
+    },
+    {
+      "file": "assets/scripts/AudioPolicy.ts",
+      "sha256": "c3969c15096e91d762699eeeb284f6e797c04640c6120e620593a54634d6500e"
+    },
+    {
+      "file": "assets/scripts/BoardLayout.ts",
+      "sha256": "87e5d3477427ea922126d654f18dfc9f58b91576324375d2b8ad447837964bad"
+    },
+    {
+      "file": "assets/scripts/CostumeAtlasData.ts",
+      "sha256": "fd19ce63238d8f120ab3311a6f3e622b4c0c3d12907248c10bbf9d48bce97cd5"
+    },
+    {
+      "file": "assets/scripts/ElementAtlas.ts",
+      "sha256": "ee1b04c8af6d4f06efc5c28baf507ace241666f207c2e11ce4f0cb1d395fe1c7"
+    },
+    {
+      "file": "assets/scripts/GameAudio.ts",
+      "sha256": "34ac761e9eb3ca237783e305f18807afd3b752df19066f276192bc9b1ca5991b"
+    },
+    {
+      "file": "assets/scripts/IglooActor.ts",
+      "sha256": "3fcc8dad99fedf89808e5cdeffeab9cb36bfc65c961ba2021c7500b0131f088a"
+    },
+    {
+      "file": "assets/scripts/IntegratedOutfitData.ts",
+      "sha256": "b7efcf7967d53fe1d7de006b52f465c81ee30d1b18a4d0d6ed1d71a38aac40e7"
+    },
+    {
+      "file": "assets/scripts/IslandStage.ts",
+      "sha256": "afd74c1d3d58b6ef6ea940ff5ae0fd9314b853f47432989662e759bfe70d4e26"
+    },
+    {
+      "file": "assets/scripts/PenguinActor.ts",
+      "sha256": "4411c9af5da7c6ca499ab2539385e3e8f7eedb2b82f2674fc5c09c5065fb0a0b"
+    },
+    {
+      "file": "assets/scripts/PenguinPersonality.ts",
+      "sha256": "fe0d5646ed48b9edde314b2b0d002bead35d457787b9c0e289aa29d6f0882a23"
+    },
+    {
+      "file": "assets/scripts/SnowUI.ts",
+      "sha256": "c13a63eee9c52e250855e9cbd238eea81fc7c2251b7b40bb6733f9808a2120f1"
+    },
+    {
+      "file": "assets/scripts/SoundBank.ts",
+      "sha256": "13eae876c5c7039193966e9e586211ecca79691cbe3b8917115335ef7d0bfdc4"
+    },
+    {
+      "file": "assets/scripts/TerrainActor.ts",
+      "sha256": "f134f3bcfd29fcd9d7d199aa197579554315686bdc085b98d37b1141a3b45704"
+    }
+  ]
+}

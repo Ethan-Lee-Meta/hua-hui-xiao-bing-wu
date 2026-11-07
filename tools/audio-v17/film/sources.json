@@ -1,0 +1,44 @@
+{
+  "clips": [
+    {
+      "id": "board_music",
+      "title": "Chrysocome",
+      "artist": "Lorne Balfe",
+      "originalFile": "E:/下载/M800003WsRhI2XKRjq.mp3",
+      "originalSha256": "a27c14e9c8d1c8e4786433db8d6ab110c1bef4b6f634a18bc4d86b90eab6e36b",
+      "originalSeconds": 119.106372,
+      "sourceStartSeconds": 5.0,
+      "sourceLengthSeconds": 15.8,
+      "sourceWav": "board_music.wav",
+      "sourceSha256": "b8f4c4efe5463c60d9a280b3bfecabd5833bc307f91044a857c36f4315c5382a",
+      "loopCrossfadeSeconds": 0.45,
+      "pitchChangeSemitones": 0,
+      "source": "User-supplied local recording"
+    },
+    {
+      "id": "board_music_march",
+      "title": "The Penguin March",
+      "artist": "Harry Gregson-Williams",
+      "originalFile": "E:/下载/M800004HKXnU1agr9i.mp3",
+      "originalSha256": "3699516c2f36d008bf50d3332c586540aa7bdd94b1f20600aa58b19de686f753",
+      "originalSeconds": 124.441723,
+      "sourceStartSeconds": 6.0,
+      "sourceLengthSeconds": 16.2,
+      "sourceWav": "board_music_march.wav",
+      "sourceSha256": "0a7af0a3ae1a270c51c127e192d1f1dc79a5069077cb5af770cc8dc108600ab8",
+      "loopCrossfadeSeconds": 0.45,
+      "pitchChangeSemitones": 0,
+      "source": "User-supplied local recording"
+    }
+  ],
+  "excluded": [
+    {
+      "file": "E:\\下载\\M800001TCqbX1CLbFE.mp3",
+      "title": "Hit Me Up",
+      "artist": "Gia Farrell",
+      "reason": "Vocal song; differs from the previously referenced Adelieland. Excluded to honor no-human-voice preference.",
+      "sha256": "6d627ab70e072381d0054a46374a8493cbc3a8cf2d54e2888dc76a7e47f9cd31",
+      "reference": "https://www.youtube.com/watch?v=0rB3Pvx-a4E"
+    }
+  ]
+}

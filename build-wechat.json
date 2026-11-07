@@ -1,0 +1,26 @@
+{
+  "platform": "wechatgame",
+  "debug": false,
+  "name": "HuaHuiXiaoBingWu",
+  "outputName": "wechatgame",
+  "buildPath": "project://build",
+  "launchScene": "74508df8-328b-4e24-a11c-b7a2c1d0ea5d",
+  "orientation": "portrait",
+  "useSplashScreen": false,
+  "showFPS": false,
+  "packages": {
+    "wechatgame": {
+      "appid": "wx3fcf70bd1adb9791",
+      "orientation": "portrait",
+      "separateEngine": false
+    }
+  },
+  "startScene": "74508df8-328b-4e24-a11c-b7a2c1d0ea5d",
+  "scenes": [
+    {
+      "url": "db://assets/scenes/Main.scene",
+      "uuid": "74508df8-328b-4e24-a11c-b7a2c1d0ea5d"
+    }
+  ],
+  "sourceMaps": false
+}

@@ -1,0 +1,2 @@
+import test from'node:test';import assert from'node:assert/strict';import fs from'node:fs';import crypto from'node:crypto';
+test('original atlases, ice surface, penguin motions and retained sound assets remain byte-identical to V10',()=>{const manifest=JSON.parse(fs.readFileSync('docs/audit/art-preservation-v17.json'));assert.ok(manifest.protectedFiles.length>=50);for(const item of manifest.protectedFiles)assert.equal(crypto.createHash('sha256').update(fs.readFileSync(item.file)).digest('hex'),item.sha256,item.file);});

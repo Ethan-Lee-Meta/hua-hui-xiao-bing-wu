@@ -1,0 +1,95 @@
+{
+  "passed": true,
+  "tests": 71,
+  "testsFailed": 0,
+  "engineTypecheck": "passed",
+  "campaignLevelsReplayedAndUndone": 20,
+  "catalogSha256": "f669f3bf6ece4242ba1d662979d3cbe5376a10be278151e7196372265eaddf9a",
+  "protectedOriginalFiles": 64,
+  "realUICampaigns": [
+    {
+      "id": "route13-01",
+      "penguins": 24,
+      "moves": 33,
+      "peakSimultaneous": 13,
+      "rapidRealUIClicks": true,
+      "victoryWaitsForFinalArrival": true,
+      "won": true
+    },
+    {
+      "id": "route13-02",
+      "penguins": 28,
+      "moves": 35,
+      "peakSimultaneous": 13,
+      "rapidRealUIClicks": true,
+      "victoryWaitsForFinalArrival": true,
+      "won": true
+    },
+    {
+      "id": "route13-20",
+      "penguins": 40,
+      "moves": 52,
+      "peakSimultaneous": 13,
+      "rapidRealUIClicks": true,
+      "victoryWaitsForFinalArrival": true,
+      "won": true
+    }
+  ],
+  "concurrency": [
+    {
+      "scenario": "independent arrivals",
+      "simultaneous": 2,
+      "earlyArrivalKeepsOtherMoving": true
+    },
+    {
+      "scenario": "road frees on click",
+      "bothVisiblyMoved": true,
+      "waitedForIgloo": false
+    },
+    {
+      "scenario": "same penguin continuation",
+      "queuedSegments": 2,
+      "finished": true
+    }
+  ],
+  "checks": {
+    "classicDefaultAndThreeDressedPreviews": true,
+    "noIglooArrows": true,
+    "originalBoardProjection": true,
+    "snowFallsWithoutChangingBoard": true,
+    "allHouseShapesTrackOccupancyAndUndo": true,
+    "ordinaryHomesHaveNoTextBanner": true,
+    "threeHomeCelebrationAndAudio": true,
+    "outOfOrderArrivalsDoNotDecreaseCombo": true,
+    "comboRespectsMute": true,
+    "comboClearsWhenMenuOpens": true,
+    "sceneSwitchKeepsStateActorsHistoryAndUndo": true,
+    "themePreferencePersists": true,
+    "concurrentUndoCancelsStaleAnimations": true,
+    "junctionSwitchDoesNotRebuildMovingActors": true,
+    "highContrastGoldNotice": true,
+    "firstPlateGuideAndImmediateGate": true,
+    "outfitPersistsAndGuideDoesNotRepeat": true,
+    "originalSoloAndNeighborInteractions": true,
+    "mobileAndWideSnowCoverage": true
+  },
+  "standardGameClient": "passed",
+  "originalAudioClipsVerifiedInBothExports": 41,
+  "localBuilds": {
+    "web-mobile": {
+      "totalBytes": 3980909,
+      "textureBytes": 1637338,
+      "fileCount": 140,
+      "referenceArtExcluded": true,
+      "under4000000": true
+    },
+    "wechatgame": {
+      "totalBytes": 3860028,
+      "textureBytes": 1726762,
+      "fileCount": 146,
+      "referenceArtExcluded": true,
+      "under4000000": true
+    }
+  },
+  "wechatPhysicalDeviceTested": false
+}

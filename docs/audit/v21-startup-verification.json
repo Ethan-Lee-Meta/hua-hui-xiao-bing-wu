@@ -1,0 +1,8 @@
+{
+  "nativeWithoutTouch": "Passed in the GameAudio component and loading-player API fixtures",
+  "nativeBuildPlatformFlag": "WeChat export imports WECHAT from cc/env and enables playback on load",
+  "handoff": "Loading voice retained until board STARTED event",
+  "lifecycle": "Hide/show and audio interruptions tracked independently; explicit mute persists",
+  "physicalPhone": "Awaiting user scan and listening",
+  "reference": "https://github.com/wechat-miniprogram/minigame-api-typings/blob/master/test/game.test.ts"
+}

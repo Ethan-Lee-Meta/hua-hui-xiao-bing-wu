@@ -1,0 +1,28 @@
+{
+  "platform": "web-mobile",
+  "debug": false,
+  "name": "HuaHuiXiaoBingWu",
+  "outputName": "web-mobile",
+  "buildPath": "project://build",
+  "launchScene": "74508df8-328b-4e24-a11c-b7a2c1d0ea5d",
+  "orientation": "portrait",
+  "useSplashScreen": false,
+  "showFPS": false,
+  "packages": {
+    "web-mobile": {
+      "orientation": "portrait",
+      "resolution": {
+        "designWidth": 540,
+        "designHeight": 960
+      }
+    }
+  },
+  "startScene": "74508df8-328b-4e24-a11c-b7a2c1d0ea5d",
+  "scenes": [
+    {
+      "url": "db://assets/scenes/Main.scene",
+      "uuid": "74508df8-328b-4e24-a11c-b7a2c1d0ea5d"
+    }
+  ],
+  "sourceMaps": false
+}

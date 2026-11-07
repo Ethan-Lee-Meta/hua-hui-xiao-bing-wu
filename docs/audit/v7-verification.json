@@ -1,0 +1,38 @@
+{
+  "version": "7.0.0",
+  "baseline": "V6 delivered build",
+  "wechatV6Bytes": 2811010,
+  "wechatV7Bytes": 3044298,
+  "webV7Bytes": 3115188,
+  "atlasBytes": 229941,
+  "integratedOutfits": [
+    "scarf",
+    "beanie",
+    "ribbon",
+    "earmuffs"
+  ],
+  "posesPerOutfit": 12,
+  "retainedOutfits": [
+    "classic",
+    "aviator",
+    "crown"
+  ],
+  "unchangedImagesLevelsSkin": true,
+  "sceneOnlyAddsAtlasBinding": true,
+  "testsPassed": 28,
+  "typescriptCheckPassed": true,
+  "runtime": {
+    "poseTransitionsChecked": 128,
+    "allIntegratedPosesUseOneSprite": true,
+    "costumeOverlayDisabledForFourOutfits": true,
+    "clothingClicksChecked": 5,
+    "outfitSurvivesReload": true,
+    "gameplayStateUnchanged": true,
+    "browserGameErrors": 0,
+    "browserOnly404": "favicon.ico"
+  },
+  "wechatDeviceTested": false,
+  "published": false,
+  "wechatDeltaBytes": 233288,
+  "wechatDeltaPercent": 8.3
+}

@@ -1,0 +1,26 @@
+{
+  "name": "ice-island-elements",
+  "uuid": "aa3d3164-3599-4d06-8f9c-f23cb0fe833b",
+  "version": "23.0.0",
+  "private": true,
+  "description": "滑回小冰屋 — 冰雪滑行与伙伴配合的休闲益智小游戏",
+  "creator": {
+    "version": "3.8.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "typescript": "^5.8.3"
+  },
+  "scripts": {
+    "test": "tsc -p tsconfig.puzzle.json && node --test tests/*.test.mjs",
+    "rebuild-scene": "node tools/rebuild-scene.mjs && node tools/build-elements.mjs",
+    "build:web:mobile": "node tools/build-cocos.mjs web-mobile",
+    "audit:levels": "tsc -p tsconfig.puzzle.json && node tools/audit-v13-campaign.mjs",
+    "generate:levels": "tsc -p tsconfig.puzzle.json && node tools/generate-v13-campaign.mjs",
+    "levels": "tsc -p tsconfig.puzzle.json && node tools/level-catalog.mjs",
+    "audit:size": "node tools/audit-size.mjs",
+    "build:wechat": "node tools/build-cocos.mjs wechatgame",
+    "brand:builds": "node tools/brand-builds.mjs",
+    "generate:sounds": "python tools/import-audio-v21.py"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "passed": true,
+  "tests": 74,
+  "testsFailed": 0,
+  "engineTypecheck": "passed",
+  "campaignLevelsReplayedAndUndone": 20,
+  "catalogSha256": "f669f3bf6ece4242ba1d662979d3cbe5376a10be278151e7196372265eaddf9a",
+  "protectedOriginalFiles": 51,
+  "realUICampaigns": [
+    {
+      "id": "route13-01",
+      "penguins": 24,
+      "moves": 33,
+      "peakSimultaneous": 11,
+      "rapidRealUIClicks": true,
+      "victoryWaitsForFinalArrival": true,
+      "won": true
+    },
+    {
+      "id": "route13-02",
+      "penguins": 28,
+      "moves": 35,
+      "peakSimultaneous": 11,
+      "rapidRealUIClicks": true,
+      "victoryWaitsForFinalArrival": true,
+      "won": true
+    },
+    {
+      "id": "route13-20",
+      "penguins": 40,
+      "moves": 52,
+      "peakSimultaneous": 11,
+      "rapidRealUIClicks": true,
+      "victoryWaitsForFinalArrival": true,
+      "won": true
+    }
+  ],
+  "concurrency": [
+    {
+      "scenario": "independent arrivals",
+      "simultaneous": 2,
+      "earlyArrivalKeepsOtherMoving": true
+    },
+    {
+      "scenario": "road frees on click",
+      "bothVisiblyMoved": true,
+      "waitedForIgloo": false
+    },
+    {
+      "scenario": "same penguin continuation",
+      "queuedSegments": 2,
+      "finished": true
+    }
+  ],
+  "gameplayChecks": {
+    "classicDefaultAndThreeDressedPreviews": true,
+    "noIglooArrows": true,
+    "originalBoardProjection": true,
+    "snowFallsWithoutChangingBoard": true,
+    "allHouseShapesTrackOccupancyAndUndo": true,
+    "ordinaryHomesHaveNoTextBanner": true,
+    "threeHomeCelebrationAndAudio": true,
+    "outOfOrderArrivalsDoNotDecreaseCombo": true,
+    "comboRespectsMute": true,
+    "comboClearsWhenMenuOpens": true,
+    "sceneSwitchKeepsStateActorsHistoryAndUndo": true,
+    "themePreferencePersists": true,
+    "concurrentUndoCancelsStaleAnimations": true,
+    "junctionSwitchDoesNotRebuildMovingActors": true,
+    "highContrastGoldNotice": true,
+    "firstPlateGuideAndImmediateGate": true,
+    "outfitPersistsAndGuideDoesNotRepeat": true,
+    "originalSoloAndNeighborInteractions": true,
+    "mobileAndWideSnowCoverage": true
+  },
+  "audioChecks": {
+    "loadingPlaysOnceThenHandsOff": true,
+    "blockedPenguinPlaysCollision": true,
+    "junctionClick": true,
+    "shortHomeAndThreeDistinctComboTiers": true,
+    "musicDucksAndRecovers": true,
+    "plateOpensWithDedicatedTone": true,
+    "gateClosesWithDedicatedTone": true,
+    "singleLoopingMusicSource": true,
+    "muteStopsMusicAndActions": true,
+    "mutePersistsIntoLoading": true,
+    "simulatedLifecyclePausesAndResumes": true,
+    "victoryFanfareStopsBoardMusicAndDoesNotRepeat": true,
+    "replayResumesMusic": true
+  },
+  "measuredAudioOutput": [
+    {
+      "label": "loading-theme",
+      "peakRms": 0.16717448294724793,
+      "minRms": 0
+    },
+    {
+      "label": "board-theme",
+      "peakRms": 0.04698018390722412,
+      "minRms": 0.0039677353313332525
+    },
+    {
+      "label": "board-after-full-loop",
+      "peakRms": 0.08893905028030881,
+      "minRms": 0.00028320669434081703
+    },
+    {
+      "label": "muted",
+      "peakRms": 0,
+      "minRms": 0
+    },
+    {
+      "label": "muted-reload",
+      "peakRms": 0,
+      "minRms": 0
+    },
+    {
+      "label": "unmuted",
+      "peakRms": 0.14471126327548528,
+      "minRms": 0.04956225738298392
+    },
+    {
+      "label": "background-suspended",
+      "peakRms": 0,
+      "minRms": 0
+    },
+    {
+      "label": "foreground-resumed",
+      "peakRms": 0.033683127816413326,
+      "minRms": 0
+    }
+  ],
+  "standardGameClient": "passed",
+  "audioClipsVerifiedInBothExports": 47,
+  "localBuilds": {
+    "web-mobile": {
+      "totalBytes": 3989398,
+      "textureBytes": 1637338,
+      "fileCount": 152,
+      "referenceArtExcluded": true,
+      "under4000000": true
+    },
+    "wechatgame": {
+      "totalBytes": 3951774,
+      "textureBytes": 1726762,
+      "fileCount": 159,
+      "referenceArtExcluded": true,
+      "under4000000": true
+    }
+  },
+  "wechatPhysicalDeviceTested": false
+}

@@ -1,0 +1,402 @@
+{
+  "assets/scripts.meta": {
+    "bytes": 169,
+    "sha256": "17dca21b15e724e3abba97ef90c603d285415fefbe6f3bdb062e1da76056e9e5"
+  },
+  "assets/prefabs.meta": {
+    "bytes": 169,
+    "sha256": "7701953c20d31f3cd4510a5fc87d762deae8e5af3a7beb343b4fc4b1fae9cfc7"
+  },
+  "assets/resources.meta": {
+    "bytes": 169,
+    "sha256": "0a4040b4bbd9798e4cce5b4c137398a0f78a2142455276a10a83c3afad70fc88"
+  },
+  "assets/scenes.meta": {
+    "bytes": 169,
+    "sha256": "b044cd2b023851ca701036106f63cf91389ea0743046d60b6decfd30b77dc461"
+  },
+  "assets/scenes/ElementGallery.scene": {
+    "bytes": 37832,
+    "sha256": "23824c91f131a169d9d9c731b6f89dd7a7dabdf536ae8ea021f31348705cdc3e"
+  },
+  "assets/scenes/ElementGallery.scene.meta": {
+    "bytes": 181,
+    "sha256": "5622a055b98ad69e9813ad49fd7fcda3c74ad28136eb5573cc9aec45d5e41273"
+  },
+  "assets/scenes/Main.scene": {
+    "bytes": 15881,
+    "sha256": "8573d44c8975f37b9a6019914b9f76dce38628ceda0e3f1b98138de03c581218"
+  },
+  "assets/scenes/Main.scene.meta": {
+    "bytes": 181,
+    "sha256": "1e8b90c4659a02d647c41ccf6ffe0b40fc3c3ca26bfb5bb75573a7a4aa536127"
+  },
+  "assets/prefabs/Rock.prefab": {
+    "bytes": 2168,
+    "sha256": "9a3f6f5fa468295cdfa95382aa2e9753e6326ddd675df6e6fdb78592cf1ec1cc"
+  },
+  "assets/prefabs/Penguin_East.prefab": {
+    "bytes": 2319,
+    "sha256": "66cbe1da66b2dc85d0033b19ede2c80b338810546c228fe3bf63339de1748e5a"
+  },
+  "assets/prefabs/SnowFloor.prefab": {
+    "bytes": 2179,
+    "sha256": "5947bdb5e5d07a4325254f1723a4f694a9c7413bacbd054467336adb6968b0b8"
+  },
+  "assets/prefabs/SnowFloor.prefab.meta": {
+    "bytes": 217,
+    "sha256": "cafd6c41ef977485ddab4f752eb02742b66d4f83f97e481ee871961d1f67c1be"
+  },
+  "assets/prefabs/Igloo_Castle.prefab": {
+    "bytes": 2299,
+    "sha256": "98ab6d79305b237ee2d60a5893f0e504411ed11e2873d9857a0e5057f52f7791"
+  },
+  "assets/prefabs/Igloo_Tunnel.prefab": {
+    "bytes": 2299,
+    "sha256": "98e3c651617d0167058a315fc48be7d5762f4c4d695ebcccf855306f3633cde6"
+  },
+  "assets/prefabs/Crack.prefab.meta": {
+    "bytes": 213,
+    "sha256": "22b51ff15d9d9fb8fbd462da8b1133d311365752860667947d0330b081760d2a"
+  },
+  "assets/prefabs/Ice.prefab.meta": {
+    "bytes": 211,
+    "sha256": "23e0ceb7f64e653687a4a18dffa330e472d9d22b61ddcea05621f5fde4c457f6"
+  },
+  "assets/prefabs/Gloss.prefab.meta": {
+    "bytes": 213,
+    "sha256": "9630b2a2d20253faba5ed4b4ebbde288bca767319714fe8b9abc704a945caeb4"
+  },
+  "assets/prefabs/Crate.prefab.meta": {
+    "bytes": 213,
+    "sha256": "9a1ea7eb97c117c8dc8c4e58661f171f845c78b37f764c8dec33ffcbfd1e4e94"
+  },
+  "assets/prefabs/IceCube.prefab": {
+    "bytes": 2174,
+    "sha256": "4ba9e8aa0617160d0ab5f3f8233ecf320b82b0d4e664d6312ba5cd201af2dc59"
+  },
+  "assets/prefabs/Penguin_West.prefab.meta": {
+    "bytes": 220,
+    "sha256": "c9dc691adbebd273c76818a533a3e82bf3f71f4b81bc394998536b83787e70a9"
+  },
+  "assets/prefabs/SnowPile.prefab.meta": {
+    "bytes": 216,
+    "sha256": "7cf315dbb235551ddd9e1cc0e7c6355dfa089df971f3f609e1e8ba08f30541ba"
+  },
+  "assets/prefabs/Gloss.prefab": {
+    "bytes": 2171,
+    "sha256": "192e53ed320fdcd4512d26f07366e4a2e1b6df7ebdb748c0b4d066dd91a25580"
+  },
+  "assets/prefabs/Penguin_South.prefab": {
+    "bytes": 2321,
+    "sha256": "1e0fed5c50f7847b39b97fa8ff493f4fc264f8f64a64f3a59768c508c6193e7f"
+  },
+  "assets/prefabs/Igloo_Empty.prefab.meta": {
+    "bytes": 219,
+    "sha256": "8b1c49bdd8df78f95c080c5d5a8200be12993d57f636e7d9f1f729ada1e319c2"
+  },
+  "assets/prefabs/Igloo_Tunnel.prefab.meta": {
+    "bytes": 220,
+    "sha256": "be1313b2d4dd0b51e305dc05e78168d8cff41c81fed2dd05a63053ca06d727f3"
+  },
+  "assets/prefabs/Penguin_East.prefab.meta": {
+    "bytes": 220,
+    "sha256": "b68e726ef0cc8aba4e7a85c6a783df4b67a7f99258a24132706e8755b817fa9e"
+  },
+  "assets/prefabs/Ice.prefab": {
+    "bytes": 2167,
+    "sha256": "f00f605852d3e2d83bbf3ae31f581ec7ae22289df3f07a66f4c29f5c6a26ab7b"
+  },
+  "assets/prefabs/Igloo_Crowded.prefab.meta": {
+    "bytes": 221,
+    "sha256": "edb30255c5a778438289ce19c9e14ff6002d286c2df0f57533bc612680bb5e05"
+  },
+  "assets/prefabs/Igloo_Crowded.prefab": {
+    "bytes": 2301,
+    "sha256": "c3567df9699e65281015369910acd7f81b8e65fdf824a320bfbf71f949845547"
+  },
+  "assets/prefabs/Penguin_Scarf.prefab": {
+    "bytes": 2320,
+    "sha256": "005f28544130afd5919d1bfec1134148a14146faecf0048247e363b8fd8edee2"
+  },
+  "assets/prefabs/Rock.prefab.meta": {
+    "bytes": 212,
+    "sha256": "abc217a397a775df99e07098614825a318d53f0e726fe4a38d48f8e3976ee264"
+  },
+  "assets/prefabs/Igloo_Lit.prefab": {
+    "bytes": 2293,
+    "sha256": "2d06b76b15074916c86ea6aa64fdab52e90b4668a0e163a32641b604da185ae6"
+  },
+  "assets/prefabs/Penguin_Scarf.prefab.meta": {
+    "bytes": 221,
+    "sha256": "c96a5e4df758d5f45c27667f90cb401281e9800cd421680c083cd63272c114a6"
+  },
+  "assets/prefabs/SnowPile.prefab": {
+    "bytes": 2176,
+    "sha256": "71b7e7704ca58918bf8a648f1d206950a996bfa672ef1d2c4f4da31b87ed90c1"
+  },
+  "assets/prefabs/Igloo_Peek.prefab": {
+    "bytes": 2295,
+    "sha256": "5cc371a71996201b8ef1e692f47a53d7cf0a31faa5b02415c0ecb462fdc76eb6"
+  },
+  "assets/prefabs/Crate.prefab": {
+    "bytes": 2170,
+    "sha256": "245db6d52b86626752a75f9c272c7be30e47d11fb8fe97b63d666fafd552b094"
+  },
+  "assets/prefabs/Igloo_Empty.prefab": {
+    "bytes": 2297,
+    "sha256": "57be40b4f8382baba5b89d6bb7be77b4277c7929b270caf01c48b4b272bf8889"
+  },
+  "assets/prefabs/Penguin_West.prefab": {
+    "bytes": 2319,
+    "sha256": "8cc3de0d0084fb0b1d3fde9d1e3993fb3317b3be8fee93915db6792abb1edcea"
+  },
+  "assets/prefabs/Igloo_Lit.prefab.meta": {
+    "bytes": 217,
+    "sha256": "539e47398df0f69eebd39a0ec91439ffd511bef92a0b1f291dd07dc355a467ce"
+  },
+  "assets/prefabs/IceCube.prefab.meta": {
+    "bytes": 215,
+    "sha256": "494daba38e43cb05bdd6e6327537f3273e4f541958a2c967834e2135d5ce25a3"
+  },
+  "assets/prefabs/Igloo_Castle.prefab.meta": {
+    "bytes": 220,
+    "sha256": "976b6baef83665076604553ef2587666f0c364c0cbedfc86ce4911840c317136"
+  },
+  "assets/prefabs/Igloo_Peek.prefab.meta": {
+    "bytes": 218,
+    "sha256": "044756ddfc8654cb7c34f111fc280e76132a8cb9532f6ee9b2180395e9ed56f4"
+  },
+  "assets/prefabs/Penguin_North.prefab.meta": {
+    "bytes": 221,
+    "sha256": "a3456175827c48cb98d5d3adb460c0a9f9247dfc8240348f63e1eb87ea8ecc50"
+  },
+  "assets/prefabs/Crack.prefab": {
+    "bytes": 2171,
+    "sha256": "10e403f80d76fac7b2fdf21fd09c0c87d92f287af44a842c5a299b3be7943a17"
+  },
+  "assets/prefabs/Penguin_South.prefab.meta": {
+    "bytes": 221,
+    "sha256": "cfbe907427068ef6e9c1081edd3928c799c1613c7a558e7dc30bc57eeb16dbb2"
+  },
+  "assets/prefabs/Penguin_North.prefab": {
+    "bytes": 2321,
+    "sha256": "042d3c1b79e4d43496833f4f9e38ac20bf545bf1b7c3946843360733263d8002"
+  },
+  "assets/resources/levels.meta": {
+    "bytes": 169,
+    "sha256": "45c997db7933b9df7a2c5693e681c3f2c6ca7599aa309ff64d6646828709b6ab"
+  },
+  "assets/resources/skins.meta": {
+    "bytes": 169,
+    "sha256": "e3f1bf30c74802ce6cfb36295aa75969a693368e27d0e9617ca23778fd2a566e"
+  },
+  "assets/resources/island.meta": {
+    "bytes": 169,
+    "sha256": "b76f87c93cb37b866f539652cfe00c2cb9ca1f4ef9bb4d8b2682af213300cb65"
+  },
+  "assets/resources/elements.meta": {
+    "bytes": 169,
+    "sha256": "cf7a6572893f518f00c35a2b81c6ccd73cc6748056fc0d0f0405b319baeff6ad"
+  },
+  "assets/resources/skins/arctic.json": {
+    "bytes": 528,
+    "sha256": "da63871e58c2d707592789e6103eab7b6213dcc68ccd0eb4041dc65620d76883"
+  },
+  "assets/resources/skins/arctic.json.meta": {
+    "bytes": 179,
+    "sha256": "573470d4017a02ca868ce1e5126bf0921e716bfad1e656ea016c370048850df9"
+  },
+  "assets/resources/elements/terrain.png.meta": {
+    "bytes": 3130,
+    "sha256": "8a763733dc955d19b274ec264b982d76b48545105ba732a6a1bda0284067d79b"
+  },
+  "assets/resources/elements/terrain.png": {
+    "bytes": 70206,
+    "sha256": "ca56b9757de0d554389283c221fab6f298e7250b270994d2e2c9e766f13b2313"
+  },
+  "assets/resources/elements/penguins.png": {
+    "bytes": 63446,
+    "sha256": "0fc671260e48918d985e208ca642a5abf97f52e559c071df8d9f1d34788dead6"
+  },
+  "assets/resources/elements/igloos-rects.json": {
+    "bytes": 533,
+    "sha256": "baae8ee4e5e12b13d3669ab05f3f5bc6b764f8beb472b5a39c3fd051a479f1bb"
+  },
+  "assets/resources/elements/terrain-rects.json": {
+    "bytes": 687,
+    "sha256": "de3c47c6cd4aa7c7a2dfc5f3f3950f879fd473def0f2ccb9a3b44adec963adff"
+  },
+  "assets/resources/elements/accessories.png.meta": {
+    "bytes": 3126,
+    "sha256": "1e1f1d742bfba08b4bf311fdaf35044f8135ca535afa724368da92f63413e33e"
+  },
+  "assets/resources/elements/terrain-rects.json.meta": {
+    "bytes": 179,
+    "sha256": "8da38b2362f460fddd1baffcdc957055ee8c4c39be59c594803114cb069065eb"
+  },
+  "assets/resources/elements/igloos.png.meta": {
+    "bytes": 3116,
+    "sha256": "9643e0936e132a8b2f5af56114a7673a46bd52f60728bb22f6a1098e46acc0bb"
+  },
+  "assets/resources/elements/penguins-rects.json.meta": {
+    "bytes": 179,
+    "sha256": "5c2d97d7f8457a1f9474bbddd9e28fcc48e2092d3a398e8ef434d4c90520212f"
+  },
+  "assets/resources/elements/igloos-rects.json.meta": {
+    "bytes": 179,
+    "sha256": "964cc3323af0c3dc73323704a4d6e9591bea5dc65a4e2ee386d225ea377798a3"
+  },
+  "assets/resources/elements/igloos.png": {
+    "bytes": 61574,
+    "sha256": "89871e7677c807a50ecb6d11eade2ffec9dbb6afa4cd02b40b8e428a568153de"
+  },
+  "assets/resources/elements/penguins-rects.json": {
+    "bytes": 988,
+    "sha256": "35b3c93871d5428c5f2857c488472114edc557a0c1e448b3044ad6d8487adb0a"
+  },
+  "assets/resources/elements/penguins.png.meta": {
+    "bytes": 3132,
+    "sha256": "fac4e7d8fe38bafde371ba4b03e0a6588efaa57fe5a57b523bde16cb4a0e692c"
+  },
+  "assets/resources/elements/accessories.png": {
+    "bytes": 92791,
+    "sha256": "c06d7c7ed45061323993b127f4db21bcc949819dff94bd01740ff5d647ebabda"
+  },
+  "assets/resources/island/modular-arctic.jpg.meta": {
+    "bytes": 3149,
+    "sha256": "0b02c2cbba37a5fad7b5f58dec20c1b4da39dcc96dba001013163828b462c802"
+  },
+  "assets/resources/island/reference-ice.effect": {
+    "bytes": 3731,
+    "sha256": "8ddc224b78f6e7dfeb629ac0556cdc9e49df8f70bfca82b14de8b4cc897486d8"
+  },
+  "assets/resources/island/reference-ice.png.meta": {
+    "bytes": 3298,
+    "sha256": "dcd19c79635151180a7cce1c1141c94e995fe69369bc49fe8def63f92fd06122"
+  },
+  "assets/resources/island/reference-ice.png": {
+    "bytes": 281451,
+    "sha256": "1411512c1ac638f65d0e455321d67b2b7dfe01a16ff38c9074f1be19d2f4ff3e"
+  },
+  "assets/resources/island/modular-arctic.jpg": {
+    "bytes": 388366,
+    "sha256": "d79226906a0717d08b3f37287571e7a2898e6ecb530a2ab2865fd35e6d7eeeb3"
+  },
+  "assets/resources/island/reference-ice.effect.meta": {
+    "bytes": 236,
+    "sha256": "9f767448896e499e529e6825675e36a53ccef2f383c1769830d97c11f092b3b9"
+  },
+  "assets/resources/levels/catalog.json.meta": {
+    "bytes": 179,
+    "sha256": "99a3c6d8de0bcf9853a68b91442792755a47d642dd98e56e9d05d14017da7382"
+  },
+  "assets/resources/levels/catalog.json": {
+    "bytes": 73241,
+    "sha256": "8933e1df3ac26b22bbfc0495596fb0be566c35c5af43d087cc2fdb03d78d5fce"
+  },
+  "assets/scripts/Appearance.ts": {
+    "bytes": 980,
+    "sha256": "4b660f34fc8d5d76d3c21e8287c3a7dbd1452c1004692e7ab8254630e2b84131"
+  },
+  "assets/scripts/CostumeAtlasData.ts": {
+    "bytes": 614,
+    "sha256": "69f201e9e562ad585807d06ce40cd2cb49d1feec9993acbefa9325fe55bcfadd"
+  },
+  "assets/scripts/IglooActor.ts.meta": {
+    "bytes": 171,
+    "sha256": "a9abc758cf50f98e7194649fad84476b736d044356e427bf94338062b47047e4"
+  },
+  "assets/scripts/PenguinActor.ts": {
+    "bytes": 10258,
+    "sha256": "66d63269acf74533a3ff083ec299807bc3f75d73846868d16fcdb79e4dbf507c"
+  },
+  "assets/scripts/PuzzleSolver.ts": {
+    "bytes": 1298,
+    "sha256": "b76821c0358af388936ba003d11ad54ec04abc071ae38e3efe0f51a93c2e8a8c"
+  },
+  "assets/scripts/PuzzleSession.ts": {
+    "bytes": 2001,
+    "sha256": "bb31d7b49d82da93ec7b5942f6f62989421f001d745fa858ca9b1bfef017c421"
+  },
+  "assets/scripts/PuzzleSolver.ts.meta": {
+    "bytes": 171,
+    "sha256": "7bd78e2271250dad2f51b2ceb1097f9270d92d181819890b3f5438e60824f828"
+  },
+  "assets/scripts/ElementAtlas.ts": {
+    "bytes": 2658,
+    "sha256": "ee1b04c8af6d4f06efc5c28baf507ace241666f207c2e11ce4f0cb1d395fe1c7"
+  },
+  "assets/scripts/PenguinPersonality.ts": {
+    "bytes": 3327,
+    "sha256": "59c139625246893d6bcfd42be8b7b31df4f28480a73d8eed72c4294d258ccd6b"
+  },
+  "assets/scripts/IslandStage.ts": {
+    "bytes": 4669,
+    "sha256": "957f62b7be87d1b2daf78e0e54a499dc5701fd2360da9c8695c33ccc0b1e5c08"
+  },
+  "assets/scripts/PenguinActor.ts.meta": {
+    "bytes": 171,
+    "sha256": "5beb1d31bf01082d85c59036371dcb94e521f94a0a302140f8311f9dd1edee90"
+  },
+  "assets/scripts/CostumeAtlasData.ts.meta": {
+    "bytes": 171,
+    "sha256": "4796c2bd1570648407fef2b469af4cd12fb190109f1dfcced69bbb9eda07f716"
+  },
+  "assets/scripts/PuzzleRules.ts.meta": {
+    "bytes": 171,
+    "sha256": "83f9adcf4e92e38aff8b52ffef04da5ee916dc3689dce4266c1cc52f322a6d34"
+  },
+  "assets/scripts/ElementAtlas.ts.meta": {
+    "bytes": 171,
+    "sha256": "5c40cfd19184d0beda96205a0865ca38baf6c2e347ec181f87f66d7d9833d3cf"
+  },
+  "assets/scripts/IslandPlayground.ts.meta": {
+    "bytes": 171,
+    "sha256": "c65776845004a77e42d173e02c56201723d4716d88611c99fba80c1884c33b11"
+  },
+  "assets/scripts/IglooActor.ts": {
+    "bytes": 3013,
+    "sha256": "3fcc8dad99fedf89808e5cdeffeab9cb36bfc65c961ba2021c7500b0131f088a"
+  },
+  "assets/scripts/IslandPlayground.ts": {
+    "bytes": 22173,
+    "sha256": "8282616f01beaa1a49e8c72c6f433aa68f1b3ab612848f49e70321b60f644566"
+  },
+  "assets/scripts/PuzzleSession.ts.meta": {
+    "bytes": 171,
+    "sha256": "77f9037f7add7ea2e71119050fe426f84ae6e769656b00dc3403619ccacdff40"
+  },
+  "assets/scripts/PenguinPersonality.ts.meta": {
+    "bytes": 171,
+    "sha256": "d41aad046827901b6a768e4e3b3b1b94d5f5d5d399de34f4f0881ec465f2cf59"
+  },
+  "assets/scripts/BoardLayout.ts.meta": {
+    "bytes": 171,
+    "sha256": "441f2993ab5b2126254e5f84148bd9a877435c414c07229a68e0297729505d1e"
+  },
+  "assets/scripts/IslandStage.ts.meta": {
+    "bytes": 171,
+    "sha256": "6978817c85562f44eb3137555dc174bd7a999b442360256e69342377b0024d4e"
+  },
+  "assets/scripts/Appearance.ts.meta": {
+    "bytes": 171,
+    "sha256": "0e48c3c6eb72e5445b8c0d46ce82c73c308451316cd1cd0d16e9db87f1791257"
+  },
+  "assets/scripts/TerrainActor.ts.meta": {
+    "bytes": 171,
+    "sha256": "9538bb93b7f7e5a7354e39e0ea71fe9179ba4dd5d4541bcea127b2e1b80d92da"
+  },
+  "assets/scripts/BoardLayout.ts": {
+    "bytes": 2012,
+    "sha256": "87e5d3477427ea922126d654f18dfc9f58b91576324375d2b8ad447837964bad"
+  },
+  "assets/scripts/TerrainActor.ts": {
+    "bytes": 1164,
+    "sha256": "f134f3bcfd29fcd9d7d199aa197579554315686bdc085b98d37b1141a3b45704"
+  },
+  "assets/scripts/PuzzleRules.ts": {
+    "bytes": 8253,
+    "sha256": "483869c9d34760619ccd38483935f2a10d33b95b3f7a2d5e334aa87cc3149992"
+  }
+}

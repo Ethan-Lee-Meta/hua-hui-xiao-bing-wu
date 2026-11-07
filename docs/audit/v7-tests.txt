@@ -1,0 +1,178 @@
+TAP version 13
+# Subtest: natural contiguous follow works in all directions as one reversible action
+ok 1 - natural contiguous follow works in all directions as one reversible action
+  ---
+  duration_ms: 1.903417
+  type: 'test'
+  ...
+# Subtest: gaps and different directions break the line, rear clicks cannot trigger a group
+ok 2 - gaps and different directions break the line, rear clicks cannot trigger a group
+  ---
+  duration_ms: 0.173292
+  type: 'test'
+  ...
+# Subtest: parking, breaking ice and pushing never drag the rear line forward
+ok 3 - parking, breaking ice and pushing never drag the rear line forward
+  ---
+  duration_ms: 0.169708
+  type: 'test'
+  ...
+# Subtest: a group can arise after play or reversal without level metadata
+ok 4 - a group can arise after play or reversal without level metadata
+  ---
+  duration_ms: 0.067167
+  type: 'test'
+  ...
+# Subtest: authoring ablation can disable following without changing collision rules
+ok 5 - authoring ablation can disable following without changing collision rules
+  ---
+  duration_ms: 0.0615
+  type: 'test'
+  ...
+# Subtest: only orthogonal active neighbors can interact
+ok 6 - only orthogonal active neighbors can interact
+  ---
+  duration_ms: 1.192709
+  type: 'test'
+  ...
+# Subtest: cosmetic selection is validated and stable over undo/recreation
+ok 7 - cosmetic selection is validated and stable over undo/recreation
+  ---
+  duration_ms: 0.511834
+  type: 'test'
+  ...
+# Subtest: ambient director is visible, varied, bounded and never mutates logical state
+ok 8 - ambient director is visible, varied, bounded and never mutates logical state
+  ---
+  duration_ms: 10.254542
+  type: 'test'
+  ...
+# Subtest: paused schedules do not fire, resume does not burst, and hit variants do not immediately repeat
+ok 9 - paused schedules do not fire, resume does not burst, and hit variants do not immediately repeat
+  ---
+  duration_ms: 0.917042
+  type: 'test'
+  ...
+# Subtest: all requested animation groups have distinct content ids
+ok 10 - all requested animation groups have distinct content ids
+  ---
+  duration_ms: 0.175375
+  type: 'test'
+  ...
+# Subtest: a small board visibly animates and eligible neighbors interact within six seconds
+ok 11 - a small board visibly animates and eligible neighbors interact within six seconds
+  ---
+  duration_ms: 0.357417
+  type: 'test'
+  ...
+# Subtest: larger boards never animate more than four penguins at once
+ok 12 - larger boards never animate more than four penguins at once
+  ---
+  duration_ms: 5.522958
+  type: 'test'
+  ...
+# Subtest: preparation audit minimizes non-exit turns rather than accepting a long witness
+ok 13 - preparation audit minimizes non-exit turns rather than accepting a long witness
+  ---
+  duration_ms: 1.1335
+  type: 'test'
+  ...
+# Subtest: preparation budget is explicitly inconclusive
+ok 14 - preparation budget is explicitly inconclusive
+  ---
+  duration_ms: 0.064125
+  type: 'test'
+  ...
+# Subtest: tap uses authored direction and does not mutate input
+ok 15 - tap uses authored direction and does not mutate input
+  ---
+  duration_ms: 0.934875
+  type: 'test'
+  ...
+# Subtest: penguin/rock collision parks before target; adjacent blocked tap consumes nothing
+ok 16 - penguin/rock collision parks before target; adjacent blocked tap consumes nothing
+  ---
+  duration_ms: 0.335125
+  type: 'test'
+  ...
+# Subtest: fragile ice breaks open, stops the turn, then becomes traversable; never makes a hole
+ok 17 - fragile ice breaks open, stops the turn, then becomes traversable; never makes a hole
+  ---
+  duration_ms: 0.105208
+  type: 'test'
+  ...
+# Subtest: ice durability and complete undo
+ok 18 - ice durability and complete undo
+  ---
+  duration_ms: 0.73775
+  type: 'test'
+  ...
+# Subtest: crate pushes one cell, cannot overlap a penguin, and can leave the board
+ok 19 - crate pushes one cell, cannot overlap a penguin, and can leave the board
+  ---
+  duration_ms: 0.107208
+  type: 'test'
+  ...
+# Subtest: global reversal affects only active penguins; budget and undo are exact
+ok 20 - global reversal affects only active penguins; budget and undo are exact
+  ---
+  duration_ms: 0.198125
+  type: 'test'
+  ...
+# Subtest: all catalog witnesses legally finish and undo to the exact starting state
+ok 21 - all catalog witnesses legally finish and undo to the exact starting state
+  ---
+  duration_ms: 7.536792
+  type: 'test'
+  ...
+# Subtest: parking ablation preserves ice and crate rules; cyclic core requires parking
+ok 22 - parking ablation preserves ice and crate rules; cyclic core requires parking
+  ---
+  duration_ms: 0.36175
+  type: 'test'
+  ...
+# Subtest: search budget is never reported as an impossibility proof
+ok 23 - search budget is never reported as an impossibility proof
+  ---
+  duration_ms: 0.234167
+  type: 'test'
+  ...
+# Subtest: editing/removing/reordering levels has no art dependency or count requirement
+ok 24 - editing/removing/reordering levels has no art dependency or count requirement
+  ---
+  duration_ms: 0.534792
+  type: 'test'
+  ...
+# Subtest: board dimensions project onto the same skin, with correct inverse hit cells
+ok 25 - board dimensions project onto the same skin, with correct inverse hit cells
+  ---
+  duration_ms: 1.870209
+  type: 'test'
+  ...
+# Subtest: invalid/stale author witness cannot provide an illegal hint
+ok 26 - invalid/stale author witness cannot provide an illegal hint
+  ---
+  duration_ms: 0.122625
+  type: 'test'
+  ...
+# Subtest: random actions and undo preserve occupancy and reversal budget
+ok 27 - random actions and undo preserve occupancy and reversal budget
+  ---
+  duration_ms: 16.521125
+  type: 'test'
+  ...
+# Subtest: local telemetry stays bounded without losing the identity of new events
+ok 28 - local telemetry stays bounded without losing the identity of new events
+  ---
+  duration_ms: 0.283958
+  type: 'test'
+  ...
+1..28
+# tests 28
+# suites 0
+# pass 28
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 122.141041

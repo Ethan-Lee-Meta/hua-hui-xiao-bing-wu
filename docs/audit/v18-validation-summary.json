@@ -1,0 +1,190 @@
+{
+  "passed": true,
+  "tests": 82,
+  "testsFailed": 0,
+  "engineTypecheck": "passed",
+  "campaignLevelsReplayedAndUndone": 20,
+  "artAndAudioIdenticalToV17": true,
+  "audioClipsVerifiedInBothExports": 48,
+  "progressionChecks": {
+    "completeHealthNoticeVisibleOnFourViewportSizes": true,
+    "newPlayersCanOnlyChooseLevelOne": true,
+    "everyEntryPointGuardsBeforeCancellingFlights": true,
+    "onlyVisualCompletionUnlocksNextAndSavesIt": true,
+    "nextButtonAndReloadContinueWithLevelTwo": true,
+    "replayingEarlierLevelsDoesNotSkipTheNextChallenge": true,
+    "sparseLegacyCompletionsCannotOpenLockedLevels": true,
+    "actualWechatSplashPaintedWithHealthNotice": true
+  },
+  "healthNoticeLayouts": [
+    {
+      "x": 25.59375,
+      "y": 363.90625,
+      "width": 268.796875,
+      "height": 130.1875,
+      "viewportWidth": 320,
+      "viewportHeight": 568,
+      "scrollWidth": 267,
+      "clientWidth": 267
+    },
+    {
+      "x": 31.203125,
+      "y": 565.40625,
+      "width": 327.59375,
+      "height": 149.1875,
+      "viewportWidth": 390,
+      "viewportHeight": 844,
+      "scrollWidth": 326,
+      "clientWidth": 326
+    },
+    {
+      "x": 60,
+      "y": 630.90625,
+      "width": 420,
+      "height": 149.1875,
+      "viewportWidth": 540,
+      "viewportHeight": 960,
+      "scrollWidth": 418,
+      "clientWidth": 418
+    },
+    {
+      "x": 430,
+      "y": 510.90625,
+      "width": 420,
+      "height": 149.1875,
+      "viewportWidth": 1280,
+      "viewportHeight": 720,
+      "scrollWidth": 418,
+      "clientWidth": 418
+    }
+  ],
+  "officialHealthSource": {
+    "url": "https://developers.weixin.qq.com/minigame/product/#_3-2-6-信息标识",
+    "pageTitle": "微信小程序平台运营规范",
+    "section": "3.2.6 信息标识，第2点",
+    "checkedOn": "2026-11-06",
+    "retrieval": "Official HTTPS page, gzip decompressed; web search reader could not open it",
+    "htmlSha256": "89ac7e08f97706d0738433c787bfe326aac81003b2ad0ca8d82d05983b7e9b0c",
+    "requirement": "游戏开始前，在显著位置全文登载《健康游戏忠告》",
+    "standardAdvice": {
+      "title": "健康游戏忠告",
+      "lines": [
+        "抵制不良游戏，拒绝盗版游戏。",
+        "注意自我保护，谨防受骗上当。",
+        "适度游戏益脑，沉迷游戏伤身。",
+        "合理安排时间，享受健康生活。"
+      ]
+    }
+  },
+  "realUICampaigns": [
+    {
+      "id": "route13-01",
+      "penguins": 24,
+      "moves": 33,
+      "peakSimultaneous": 19,
+      "rapidRealUIClicks": true,
+      "victoryWaitsForFinalArrival": true,
+      "won": true
+    },
+    {
+      "id": "route13-02",
+      "penguins": 28,
+      "moves": 35,
+      "peakSimultaneous": 15,
+      "rapidRealUIClicks": true,
+      "victoryWaitsForFinalArrival": true,
+      "won": true
+    },
+    {
+      "id": "route13-20",
+      "penguins": 40,
+      "moves": 52,
+      "peakSimultaneous": 14,
+      "rapidRealUIClicks": true,
+      "victoryWaitsForFinalArrival": true,
+      "won": true
+    }
+  ],
+  "concurrency": [
+    {
+      "scenario": "independent arrivals",
+      "simultaneous": 2,
+      "earlyArrivalKeepsOtherMoving": true
+    },
+    {
+      "scenario": "road frees on click",
+      "bothVisiblyMoved": true,
+      "waitedForIgloo": false
+    },
+    {
+      "scenario": "same penguin continuation",
+      "queuedSegments": 2,
+      "finished": true
+    }
+  ],
+  "gameplayChecks": {
+    "classicDefaultAndThreeDressedPreviews": true,
+    "noIglooArrows": true,
+    "originalBoardProjection": true,
+    "snowFallsWithoutChangingBoard": true,
+    "allHouseShapesTrackOccupancyAndUndo": true,
+    "ordinaryHomesHaveNoTextBanner": true,
+    "threeHomeCelebrationAndAudio": true,
+    "outOfOrderArrivalsDoNotDecreaseCombo": true,
+    "comboRespectsMute": true,
+    "comboClearsWhenMenuOpens": true,
+    "sceneSwitchKeepsStateActorsHistoryAndUndo": true,
+    "themePreferencePersists": true,
+    "concurrentUndoCancelsStaleAnimations": true,
+    "junctionSwitchDoesNotRebuildMovingActors": true,
+    "highContrastGoldNotice": true,
+    "firstPlateGuideAndImmediateGate": true,
+    "outfitPersistsAndGuideDoesNotRepeat": true,
+    "originalSoloAndNeighborInteractions": true,
+    "mobileAndWideSnowCoverage": true
+  },
+  "audioChecks": {
+    "loadingLoopsThenClosesBeforeBoardMusic": true,
+    "blockedPenguinPlaysCollision": true,
+    "blockedRepeatDoesNotStack": true,
+    "junctionClick": true,
+    "duckingCoversLongCelebration": true,
+    "instrumentalHomeAndThreeDistinctComboTiers": true,
+    "musicDucksAndRecovers": true,
+    "rapidComboUpgradesUseOnePlayingVoice": true,
+    "evenLevelRestartKeepsFilmTrack": true,
+    "plateOpensWithDedicatedTone": true,
+    "gateClosesWithDedicatedTone": true,
+    "oddEvenLevelsSelectTheTwoFilmLoops": true,
+    "singleLoopingMusicSource": true,
+    "muteStopsMusicAndActions": true,
+    "mutePersistsIntoLoading": true,
+    "missedLoadingDoesNotReplayOverBoard": true,
+    "simulatedLifecyclePausesAndResumes": true,
+    "victoryFanfareStopsBoardMusicAndDoesNotRepeat": true,
+    "replayResumesMusic": true,
+    "savedEvenLevelRestoresFilmTrack": true
+  },
+  "standardGameClient": "passed",
+  "returningPlayerRegressionFixture": "Valid saved prefix of 19 completed levels; fresh and sparse accounts separately verified",
+  "localBuilds": {
+    "web-mobile": {
+      "totalBytes": 4163575,
+      "textureBytes": 1637338,
+      "fileCount": 154,
+      "referenceArtExcluded": true,
+      "under4000000": false,
+      "under4194304": true
+    },
+    "wechatgame": {
+      "totalBytes": 4125301,
+      "textureBytes": 1726762,
+      "fileCount": 162,
+      "referenceArtExcluded": true,
+      "under4000000": false,
+      "under4194304": true
+    }
+  },
+  "wechatPhysicalDeviceTested": false,
+  "wechatExportedStartupCanvasTested": true
+}

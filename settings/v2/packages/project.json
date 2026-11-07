@@ -1,0 +1,17 @@
+{
+  "__version__": "1.0.6",
+  "general": {
+    "orientation": "portrait",
+    "designResolution": {
+      "width": 540,
+      "height": 960,
+      "fitWidth": true,
+      "fitHeight": true
+    }
+  },
+  "fbx": {
+    "legacyFbxImporter": {
+      "visible": true
+    }
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "route12-01",
+    "scope": "central core after peripheral exits",
+    "status": "budget",
+    "visited": 24658
+  },
+  {
+    "id": "route12-02",
+    "scope": "central core after peripheral exits",
+    "status": "budget",
+    "visited": 28337
+  },
+  {
+    "id": "route12-20",
+    "scope": "central core after peripheral exits",
+    "status": "budget",
+    "visited": 15193
+  }
+]

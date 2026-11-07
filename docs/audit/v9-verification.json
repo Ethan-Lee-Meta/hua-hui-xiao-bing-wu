@@ -1,0 +1,71 @@
+{
+  "version": "9.0.0",
+  "name": "企鹅归归岛",
+  "verifiedOn": "2026-11-03",
+  "timezone": "Asia/Shanghai",
+  "testsPassed": 42,
+  "typescriptPassed": true,
+  "unchangedAgainstV8": [
+    "assets/resources/elements/terrain.png",
+    "assets/resources/elements/penguins.png",
+    "assets/resources/elements/igloos.png",
+    "assets/resources/elements/outfits-integrated.png",
+    "assets/resources/elements/accessories.png",
+    "assets/resources/island/reference-ice.png",
+    "assets/resources/island/modular-arctic.jpg",
+    "assets/resources/levels/catalog.json",
+    "assets/resources/skins/arctic.json",
+    "assets/scenes/Main.scene"
+  ],
+  "levels": 20,
+  "newRasterTextures": 0,
+  "builds": {
+    "web-mobile": {
+      "finished": true,
+      "totalBytes": 3191942
+    },
+    "wechatgame": {
+      "finished": true,
+      "totalBytes": 3101773
+    }
+  },
+  "browserChecks": {
+    "portraitSizes": [
+      [
+        390,
+        844
+      ],
+      [
+        375,
+        667
+      ]
+    ],
+    "noLoadErrorOnFinalReload": true,
+    "actualHintButtonHighlightsP12OnLevel02": true,
+    "hintStatusTextEmpty": true,
+    "fullReceptionHintDoesNotInventTarget": true,
+    "fullReceptionUndoRestoresTwoWaiting": true,
+    "restartConfirmationActualClicks": true,
+    "cancelRestartPreservesState": true,
+    "confirmRestartResetsState": true,
+    "tutorialAnimatedWin": true,
+    "winDoesNotAutomaticallyAdvance": true,
+    "actualNextButtonAdvancesExactlyOneLevel": true,
+    "finalLevelAnimatedWin60Moves": true,
+    "lastLevelButtonReturnsToMenu": true,
+    "slowStartupVisibleAndCompletes": true,
+    "failedStartupShowsRetryAndRecovers": true
+  },
+  "wechatStartupSmoke": {
+    "environment": "Desktop browser WebGL with wx.createCanvas shim",
+    "webglError": 0,
+    "deviceTested": false
+  },
+  "limitations": [
+    "WeChat device performance and startup compatibility still require developer-tool and physical-device testing",
+    "No upload or publication",
+    "No new human difficulty test; V8 levels and rules unchanged",
+    "Hint search is bounded: unknown results pulse hint button, not a fabricated penguin target"
+  ],
+  "brandingIdempotentAcrossAllBuildFiles": true
+}

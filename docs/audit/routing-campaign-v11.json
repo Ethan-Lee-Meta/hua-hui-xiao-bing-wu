@@ -1,0 +1,398 @@
+[
+  {
+    "id": "routing-01",
+    "name": "交叉守望",
+    "rows": 9,
+    "cols": 6,
+    "penguins": 36,
+    "mechanisms": 3,
+    "moves": 28,
+    "nonExit": 3,
+    "switches": 2,
+    "batches": 7,
+    "maxBatch": 4,
+    "reasons": {
+      "exit": 25,
+      "plate": 1,
+      "switch": 2
+    },
+    "attempt": 0
+  },
+  {
+    "id": "routing-02",
+    "name": "双门借路",
+    "rows": 10,
+    "cols": 7,
+    "penguins": 48,
+    "mechanisms": 6,
+    "moves": 35,
+    "nonExit": 5,
+    "switches": 3,
+    "batches": 12,
+    "maxBatch": 4,
+    "reasons": {
+      "exit": 30,
+      "plate": 2,
+      "switch": 3
+    },
+    "attempt": 0
+  },
+  {
+    "id": "routing-03",
+    "name": "向风而归",
+    "rows": 10,
+    "cols": 7,
+    "penguins": 48,
+    "mechanisms": 6,
+    "moves": 40,
+    "nonExit": 6,
+    "switches": 4,
+    "batches": 9,
+    "maxBatch": 4,
+    "reasons": {
+      "exit": 34,
+      "plate": 2,
+      "switch": 4
+    },
+    "attempt": 0
+  },
+  {
+    "id": "routing-04",
+    "name": "错峰冰湾",
+    "rows": 10,
+    "cols": 7,
+    "penguins": 48,
+    "mechanisms": 6,
+    "moves": 39,
+    "nonExit": 5,
+    "switches": 3,
+    "batches": 8,
+    "maxBatch": 3,
+    "reasons": {
+      "exit": 34,
+      "plate": 2,
+      "switch": 3
+    },
+    "attempt": 0
+  },
+  {
+    "id": "routing-05",
+    "name": "踏雪连桥",
+    "rows": 11,
+    "cols": 7,
+    "penguins": 56,
+    "mechanisms": 6,
+    "moves": 35,
+    "nonExit": 4,
+    "switches": 2,
+    "batches": 17,
+    "maxBatch": 4,
+    "reasons": {
+      "exit": 31,
+      "plate": 2,
+      "switch": 2
+    },
+    "attempt": 0
+  },
+  {
+    "id": "routing-06",
+    "name": "守住路口",
+    "rows": 11,
+    "cols": 7,
+    "penguins": 56,
+    "mechanisms": 6,
+    "moves": 41,
+    "nonExit": 7,
+    "switches": 4,
+    "batches": 15,
+    "maxBatch": 4,
+    "reasons": {
+      "exit": 34,
+      "plate": 2,
+      "switch": 4,
+      "break": 1
+    },
+    "attempt": 0
+  },
+  {
+    "id": "routing-07",
+    "name": "交错冰脊",
+    "rows": 11,
+    "cols": 7,
+    "penguins": 56,
+    "mechanisms": 6,
+    "moves": 39,
+    "nonExit": 6,
+    "switches": 3,
+    "batches": 16,
+    "maxBatch": 4,
+    "reasons": {
+      "exit": 33,
+      "plate": 2,
+      "switch": 3,
+      "break": 1
+    },
+    "attempt": 0
+  },
+  {
+    "id": "routing-08",
+    "name": "回旋冰港",
+    "rows": 11,
+    "cols": 8,
+    "penguins": 60,
+    "mechanisms": 6,
+    "moves": 42,
+    "nonExit": 4,
+    "switches": 2,
+    "batches": 15,
+    "maxBatch": 4,
+    "reasons": {
+      "exit": 38,
+      "plate": 2,
+      "switch": 2
+    },
+    "attempt": 0
+  },
+  {
+    "id": "routing-09",
+    "name": "双线穿行",
+    "rows": 11,
+    "cols": 8,
+    "penguins": 60,
+    "mechanisms": 6,
+    "moves": 47,
+    "nonExit": 5,
+    "switches": 2,
+    "batches": 13,
+    "maxBatch": 5,
+    "reasons": {
+      "exit": 42,
+      "plate": 2,
+      "switch": 2,
+      "break": 1
+    },
+    "attempt": 0
+  },
+  {
+    "id": "routing-10",
+    "name": "换道时刻",
+    "rows": 11,
+    "cols": 8,
+    "penguins": 60,
+    "mechanisms": 6,
+    "moves": 45,
+    "nonExit": 5,
+    "switches": 2,
+    "batches": 15,
+    "maxBatch": 4,
+    "reasons": {
+      "exit": 40,
+      "plate": 2,
+      "switch": 2,
+      "break": 1
+    },
+    "attempt": 0
+  },
+  {
+    "id": "routing-11",
+    "name": "三湾联动",
+    "rows": 12,
+    "cols": 8,
+    "penguins": 68,
+    "mechanisms": 9,
+    "moves": 42,
+    "nonExit": 6,
+    "switches": 3,
+    "batches": 21,
+    "maxBatch": 5,
+    "reasons": {
+      "exit": 36,
+      "plate": 3,
+      "switch": 3
+    },
+    "attempt": 0
+  },
+  {
+    "id": "routing-12",
+    "name": "留一盏灯",
+    "rows": 12,
+    "cols": 8,
+    "penguins": 68,
+    "mechanisms": 9,
+    "moves": 46,
+    "nonExit": 9,
+    "switches": 4,
+    "batches": 20,
+    "maxBatch": 5,
+    "reasons": {
+      "exit": 37,
+      "plate": 3,
+      "switch": 4,
+      "chip": 1,
+      "break": 1
+    },
+    "attempt": 0
+  },
+  {
+    "id": "routing-13",
+    "name": "借位过桥",
+    "rows": 12,
+    "cols": 8,
+    "penguins": 68,
+    "mechanisms": 9,
+    "moves": 48,
+    "nonExit": 10,
+    "switches": 5,
+    "batches": 20,
+    "maxBatch": 4,
+    "reasons": {
+      "exit": 38,
+      "plate": 3,
+      "switch": 5,
+      "chip": 1,
+      "break": 1
+    },
+    "attempt": 0
+  },
+  {
+    "id": "routing-14",
+    "name": "四向回响",
+    "rows": 13,
+    "cols": 8,
+    "penguins": 76,
+    "mechanisms": 9,
+    "moves": 48,
+    "nonExit": 7,
+    "switches": 4,
+    "batches": 23,
+    "maxBatch": 5,
+    "reasons": {
+      "exit": 41,
+      "plate": 3,
+      "switch": 4
+    },
+    "attempt": 0
+  },
+  {
+    "id": "routing-15",
+    "name": "轮流通行",
+    "rows": 13,
+    "cols": 8,
+    "penguins": 76,
+    "mechanisms": 9,
+    "moves": 49,
+    "nonExit": 9,
+    "switches": 4,
+    "batches": 23,
+    "maxBatch": 6,
+    "reasons": {
+      "exit": 40,
+      "plate": 3,
+      "switch": 4,
+      "chip": 1,
+      "break": 1
+    },
+    "attempt": 1
+  },
+  {
+    "id": "routing-16",
+    "name": "极光交汇",
+    "rows": 13,
+    "cols": 8,
+    "penguins": 76,
+    "mechanisms": 9,
+    "moves": 50,
+    "nonExit": 10,
+    "switches": 5,
+    "batches": 23,
+    "maxBatch": 6,
+    "reasons": {
+      "exit": 40,
+      "plate": 3,
+      "switch": 5,
+      "chip": 1,
+      "break": 1
+    },
+    "attempt": 0
+  },
+  {
+    "id": "routing-17",
+    "name": "环岛调度",
+    "rows": 14,
+    "cols": 8,
+    "penguins": 84,
+    "mechanisms": 9,
+    "moves": 47,
+    "nonExit": 7,
+    "switches": 4,
+    "batches": 24,
+    "maxBatch": 6,
+    "reasons": {
+      "exit": 40,
+      "plate": 3,
+      "switch": 4
+    },
+    "attempt": 29
+  },
+  {
+    "id": "routing-18",
+    "name": "雪原织路",
+    "rows": 14,
+    "cols": 8,
+    "penguins": 84,
+    "mechanisms": 9,
+    "moves": 48,
+    "nonExit": 9,
+    "switches": 4,
+    "batches": 24,
+    "maxBatch": 5,
+    "reasons": {
+      "exit": 39,
+      "plate": 3,
+      "switch": 4,
+      "chip": 1,
+      "break": 1
+    },
+    "attempt": 37
+  },
+  {
+    "id": "routing-19",
+    "name": "最后的守门员",
+    "rows": 14,
+    "cols": 8,
+    "penguins": 84,
+    "mechanisms": 9,
+    "moves": 54,
+    "nonExit": 9,
+    "switches": 4,
+    "batches": 26,
+    "maxBatch": 5,
+    "reasons": {
+      "exit": 45,
+      "plate": 3,
+      "switch": 4,
+      "chip": 1,
+      "break": 1
+    },
+    "attempt": 0
+  },
+  {
+    "id": "routing-20",
+    "name": "归归大巡游",
+    "rows": 14,
+    "cols": 8,
+    "penguins": 84,
+    "mechanisms": 12,
+    "moves": 48,
+    "nonExit": 10,
+    "switches": 6,
+    "batches": 26,
+    "maxBatch": 4,
+    "reasons": {
+      "exit": 38,
+      "plate": 4,
+      "switch": 6
+    },
+    "attempt": 8
+  }
+]

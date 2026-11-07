@@ -1,0 +1,331 @@
+[
+  {
+    "id": "rescue-01",
+    "cells": 48,
+    "penguins": 12,
+    "density": 0.25,
+    "replay": "passed",
+    "undo": "passed",
+    "modelCrossCheck": "passed",
+    "provenNonImmediateOrderTraps": []
+  },
+  {
+    "id": "rescue-02",
+    "cells": 48,
+    "penguins": 32,
+    "density": 0.6666666666666666,
+    "replay": "passed",
+    "undo": "passed",
+    "modelCrossCheck": "passed",
+    "provenNonImmediateOrderTraps": [
+      {
+        "step": 0,
+        "id": "P07",
+        "visited": 16
+      }
+    ]
+  },
+  {
+    "id": "rescue-03",
+    "cells": 48,
+    "penguins": 32,
+    "density": 0.6666666666666666,
+    "replay": "passed",
+    "undo": "passed",
+    "modelCrossCheck": "passed",
+    "provenNonImmediateOrderTraps": [
+      {
+        "step": 10,
+        "id": "P09",
+        "visited": 7
+      }
+    ]
+  },
+  {
+    "id": "rescue-04",
+    "cells": 48,
+    "penguins": 32,
+    "density": 0.6666666666666666,
+    "replay": "passed",
+    "undo": "passed",
+    "modelCrossCheck": "passed",
+    "provenNonImmediateOrderTraps": [
+      {
+        "step": 0,
+        "id": "P28",
+        "visited": 3
+      }
+    ]
+  },
+  {
+    "id": "rescue-05",
+    "cells": 54,
+    "penguins": 36,
+    "density": 0.6666666666666666,
+    "replay": "passed",
+    "undo": "passed",
+    "modelCrossCheck": "passed",
+    "provenNonImmediateOrderTraps": [
+      {
+        "step": 0,
+        "id": "P11",
+        "visited": 7
+      }
+    ]
+  },
+  {
+    "id": "rescue-06",
+    "cells": 54,
+    "penguins": 36,
+    "density": 0.6666666666666666,
+    "replay": "passed",
+    "undo": "passed",
+    "modelCrossCheck": "passed",
+    "provenNonImmediateOrderTraps": [
+      {
+        "step": 0,
+        "id": "P05",
+        "visited": 3
+      }
+    ]
+  },
+  {
+    "id": "rescue-07",
+    "cells": 54,
+    "penguins": 36,
+    "density": 0.6666666666666666,
+    "replay": "passed",
+    "undo": "passed",
+    "modelCrossCheck": "passed",
+    "provenNonImmediateOrderTraps": [
+      {
+        "step": 4,
+        "id": "P06",
+        "visited": 9
+      }
+    ]
+  },
+  {
+    "id": "rescue-08",
+    "cells": 60,
+    "penguins": 40,
+    "density": 0.6666666666666666,
+    "replay": "passed",
+    "undo": "passed",
+    "modelCrossCheck": "passed",
+    "provenNonImmediateOrderTraps": [
+      {
+        "step": 6,
+        "id": "P09",
+        "visited": 4
+      }
+    ]
+  },
+  {
+    "id": "rescue-09",
+    "cells": 60,
+    "penguins": 40,
+    "density": 0.6666666666666666,
+    "replay": "passed",
+    "undo": "passed",
+    "modelCrossCheck": "passed",
+    "provenNonImmediateOrderTraps": [
+      {
+        "step": 0,
+        "id": "P36",
+        "visited": 12
+      }
+    ]
+  },
+  {
+    "id": "rescue-10",
+    "cells": 60,
+    "penguins": 40,
+    "density": 0.6666666666666666,
+    "replay": "passed",
+    "undo": "passed",
+    "modelCrossCheck": "passed",
+    "provenNonImmediateOrderTraps": [
+      {
+        "step": 10,
+        "id": "P30",
+        "visited": 52
+      },
+      {
+        "step": 12,
+        "id": "P30",
+        "visited": 26
+      }
+    ]
+  },
+  {
+    "id": "rescue-11",
+    "cells": 70,
+    "penguins": 48,
+    "density": 0.6857142857142857,
+    "replay": "passed",
+    "undo": "passed",
+    "modelCrossCheck": "passed",
+    "provenNonImmediateOrderTraps": [
+      {
+        "step": 6,
+        "id": "P31",
+        "visited": 36
+      }
+    ]
+  },
+  {
+    "id": "rescue-12",
+    "cells": 70,
+    "penguins": 48,
+    "density": 0.6857142857142857,
+    "replay": "passed",
+    "undo": "passed",
+    "modelCrossCheck": "passed",
+    "provenNonImmediateOrderTraps": [
+      {
+        "step": 0,
+        "id": "P23",
+        "visited": 12
+      }
+    ]
+  },
+  {
+    "id": "rescue-13",
+    "cells": 70,
+    "penguins": 48,
+    "density": 0.6857142857142857,
+    "replay": "passed",
+    "undo": "passed",
+    "modelCrossCheck": "passed",
+    "provenNonImmediateOrderTraps": [
+      {
+        "step": 0,
+        "id": "P16",
+        "visited": 34
+      }
+    ]
+  },
+  {
+    "id": "rescue-14",
+    "cells": 77,
+    "penguins": 52,
+    "density": 0.6753246753246753,
+    "replay": "passed",
+    "undo": "passed",
+    "modelCrossCheck": "passed",
+    "provenNonImmediateOrderTraps": [
+      {
+        "step": 0,
+        "id": "P31",
+        "visited": 8
+      }
+    ]
+  },
+  {
+    "id": "rescue-15",
+    "cells": 77,
+    "penguins": 52,
+    "density": 0.6753246753246753,
+    "replay": "passed",
+    "undo": "passed",
+    "modelCrossCheck": "passed",
+    "provenNonImmediateOrderTraps": [
+      {
+        "step": 0,
+        "id": "P48",
+        "visited": 17
+      }
+    ]
+  },
+  {
+    "id": "rescue-16",
+    "cells": 77,
+    "penguins": 52,
+    "density": 0.6753246753246753,
+    "replay": "passed",
+    "undo": "passed",
+    "modelCrossCheck": "passed",
+    "provenNonImmediateOrderTraps": [
+      {
+        "step": 12,
+        "id": "P39",
+        "visited": 85
+      }
+    ]
+  },
+  {
+    "id": "rescue-17",
+    "cells": 88,
+    "penguins": 60,
+    "density": 0.6818181818181818,
+    "replay": "passed",
+    "undo": "passed",
+    "modelCrossCheck": "passed",
+    "provenNonImmediateOrderTraps": [
+      {
+        "step": 0,
+        "id": "P25",
+        "visited": 3
+      }
+    ]
+  },
+  {
+    "id": "rescue-18",
+    "cells": 88,
+    "penguins": 60,
+    "density": 0.6818181818181818,
+    "replay": "passed",
+    "undo": "passed",
+    "modelCrossCheck": "passed",
+    "provenNonImmediateOrderTraps": [
+      {
+        "step": 8,
+        "id": "P51",
+        "visited": 94
+      }
+    ]
+  },
+  {
+    "id": "rescue-19",
+    "cells": 88,
+    "penguins": 60,
+    "density": 0.6818181818181818,
+    "replay": "passed",
+    "undo": "passed",
+    "modelCrossCheck": "passed",
+    "provenNonImmediateOrderTraps": [
+      {
+        "step": 0,
+        "id": "P04",
+        "visited": 15
+      }
+    ]
+  },
+  {
+    "id": "rescue-20",
+    "cells": 88,
+    "penguins": 60,
+    "density": 0.6818181818181818,
+    "replay": "passed",
+    "undo": "passed",
+    "modelCrossCheck": "passed",
+    "provenNonImmediateOrderTraps": [
+      {
+        "step": 0,
+        "id": "P28",
+        "visited": 4
+      },
+      {
+        "step": 2,
+        "id": "P24",
+        "visited": 19
+      },
+      {
+        "step": 4,
+        "id": "P24",
+        "visited": 12
+      }
+    ]
+  }
+]

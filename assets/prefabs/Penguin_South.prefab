@@ -1,0 +1,123 @@
+[
+  {
+    "__type__": "cc.Prefab",
+    "_name": "Penguin_South",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "_native": "",
+    "data": {
+      "__id__": 1
+    },
+    "optimizationPolicy": 0,
+    "persistent": false,
+    "asyncLoadAssets": false
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "Penguin_South",
+    "_objFlags": 0,
+    "_parent": null,
+    "_children": [],
+    "_active": true,
+    "_components": [
+      {
+        "__id__": 2
+      },
+      {
+        "__id__": 3
+      }
+    ],
+    "_prefab": {
+      "__id__": 4
+    },
+    "_lpos": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "_lrot": {
+      "__type__": "cc.Quat",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+    },
+    "_lscale": {
+      "__type__": "cc.Vec3",
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "_mobility": 0,
+    "_layer": 33554432,
+    "_euler": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "_id": "261e7509-81ff-4ec6-aaf4-37ea31e6a982"
+  },
+  {
+    "__type__": "cc.UITransform",
+    "_name": "",
+    "_objFlags": 0,
+    "node": {
+      "__id__": 1
+    },
+    "_enabled": true,
+    "__prefab": null,
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 70,
+      "height": 70
+    },
+    "_anchorPoint": {
+      "__type__": "cc.Vec2",
+      "x": 0.5,
+      "y": 0
+    },
+    "_id": "25a9f463-0416-4790-a4ba-57f6065a20c6"
+  },
+  {
+    "__type__": "55501MtL1tG2a+idlOoiLjb",
+    "_name": "",
+    "_objFlags": 0,
+    "node": {
+      "__id__": 1
+    },
+    "_enabled": true,
+    "__prefab": null,
+    "atlas": {
+      "__uuid__": "ffd4405f-6199-4d22-a37c-de55eceeebba@6c48a",
+      "__expectedType__": "cc.Texture2D"
+    },
+    "costumeAtlas": {
+      "__uuid__": "c9e78e3d-724b-46b7-add2-00482ac2e258@6c48a",
+      "__expectedType__": "cc.Texture2D"
+    },
+    "directionIndex": 0,
+    "displayWidth": 42,
+    "scarf": false,
+    "_id": "2aa5bd38-f6f5-4201-a58f-5659ba9230b6",
+    "integratedAtlas": {
+      "__uuid__": "18886b00-3155-44f4-a4e4-466b2937cdb8@6c48a",
+      "__expectedType__": "cc.Texture2D"
+    }
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "root": {
+      "__id__": 1
+    },
+    "asset": {
+      "__uuid__": "d0b91f3f-ebb7-4615-ab42-0561a4677228",
+      "__expectedType__": "cc.Prefab"
+    },
+    "fileId": "59a098b3-a72b-4ecc-a064-b32830c09cf3",
+    "instance": null,
+    "targetOverrides": null,
+    "nestedPrefabInstanceRoots": null
+  }
+]

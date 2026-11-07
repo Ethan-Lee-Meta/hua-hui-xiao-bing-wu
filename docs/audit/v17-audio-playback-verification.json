@@ -1,0 +1,113 @@
+{
+  "checks": {
+    "loadingLoopsThenClosesBeforeBoardMusic": true,
+    "blockedPenguinPlaysCollision": true,
+    "blockedRepeatDoesNotStack": true,
+    "junctionClick": true,
+    "duckingCoversLongCelebration": true,
+    "instrumentalHomeAndThreeDistinctComboTiers": true,
+    "musicDucksAndRecovers": true,
+    "rapidComboUpgradesUseOnePlayingVoice": true,
+    "evenLevelRestartKeepsFilmTrack": true,
+    "plateOpensWithDedicatedTone": true,
+    "gateClosesWithDedicatedTone": true,
+    "oddEvenLevelsSelectTheTwoFilmLoops": true,
+    "singleLoopingMusicSource": true,
+    "muteStopsMusicAndActions": true,
+    "mutePersistsIntoLoading": true,
+    "missedLoadingDoesNotReplayOverBoard": true,
+    "simulatedLifecyclePausesAndResumes": true,
+    "victoryFanfareStopsBoardMusicAndDoesNotRepeat": true,
+    "replayResumesMusic": true,
+    "savedEvenLevelRestoresFilmTrack": true
+  },
+  "samples": [
+    {
+      "label": "loading-theme",
+      "peakRms": 0.11562036786085385,
+      "minRms": 0.01754181551159065
+    },
+    {
+      "label": "loading-theme-second-loop",
+      "peakRms": 0.10173888196716255,
+      "minRms": 0.018149016370736116
+    },
+    {
+      "label": "board-theme",
+      "peakRms": 0.034439956809894874,
+      "minRms": 0.012654677801147327
+    },
+    {
+      "label": "penguin-march-film-loop",
+      "peakRms": 0.05320269556054791,
+      "minRms": 0.0075111268425675365
+    },
+    {
+      "label": "board-after-full-loop",
+      "peakRms": 0.04880171429804952,
+      "minRms": 0.020044374049062022
+    },
+    {
+      "label": "muted",
+      "peakRms": 0,
+      "minRms": 0
+    },
+    {
+      "label": "muted-reload",
+      "peakRms": 0,
+      "minRms": 0
+    },
+    {
+      "label": "unmuted",
+      "peakRms": 0.03493663874430096,
+      "minRms": 0.013353685658521753
+    },
+    {
+      "label": "background-suspended",
+      "peakRms": 0,
+      "minRms": 0
+    },
+    {
+      "label": "foreground-resumed",
+      "peakRms": 0.011557814719080173,
+      "minRms": 0
+    },
+    {
+      "label": "saved-even-level-film-track",
+      "peakRms": 0.0319634717528173,
+      "minRms": 0.005872143520442115
+    }
+  ],
+  "errors": [],
+  "events": [
+    {
+      "event": "loaded",
+      "time": 1087
+    },
+    {
+      "event": "music-play",
+      "clip": "board_music_march",
+      "time": 1547
+    },
+    {
+      "event": "request",
+      "clip": "tap_1",
+      "time": 1547
+    },
+    {
+      "event": "unmuted",
+      "time": 1547
+    },
+    {
+      "event": "music-started",
+      "clip": "board_music_march",
+      "time": 1547
+    },
+    {
+      "event": "started",
+      "clip": "tap_1",
+      "time": 1548
+    }
+  ],
+  "passed": true
+}

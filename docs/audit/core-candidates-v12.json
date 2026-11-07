@@ -1,0 +1,4478 @@
+[
+  {
+    "base": "challenge-01",
+    "variant": 0,
+    "prep": 8,
+    "level": {
+      "id": "challenge-01",
+      "name": "双环错位",
+      "chapter": "错位与借路",
+      "cols": 7,
+      "rows": 10,
+      "reversals": 0,
+      "penguins": [
+        {
+          "id": "A",
+          "row": 3,
+          "col": 1,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "B",
+          "row": 3,
+          "col": 3,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "C",
+          "row": 5,
+          "col": 3,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "D",
+          "row": 5,
+          "col": 1,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "E",
+          "row": 4,
+          "col": 2,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "F",
+          "row": 4,
+          "col": 4,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "G",
+          "row": 6,
+          "col": 4,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "H",
+          "row": 6,
+          "col": 2,
+          "direction": "east",
+          "den": "east"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "O0",
+          "row": 5,
+          "col": 0,
+          "kind": "crate"
+        },
+        {
+          "id": "O1",
+          "row": 7,
+          "col": 2,
+          "kind": "crate"
+        },
+        {
+          "id": "O2",
+          "row": 4,
+          "col": 1,
+          "kind": "ice",
+          "hp": 1
+        }
+      ],
+      "hints": [
+        "先留出交叉路口的停靠位，箱子推到哪里比推几次更重要。",
+        "可先留意第 4 行、第 2 列的企鹅：它可以先移动到停靠点。"
+      ],
+      "structure": [
+        "四向均衡",
+        "交错停靠",
+        "推箱开路"
+      ],
+      "witness": [
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        }
+      ],
+      "core": {
+        "penguins": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "obstacles": [
+          "O0",
+          "O1",
+          "O2"
+        ]
+      },
+      "mode": "ice-routing",
+      "mechanisms": []
+    }
+  },
+  {
+    "base": "challenge-02",
+    "variant": 1,
+    "prep": 12,
+    "level": {
+      "id": "challenge-02",
+      "name": "先走还是先转",
+      "chapter": "错位与借路",
+      "cols": 7,
+      "rows": 10,
+      "reversals": 0,
+      "penguins": [
+        {
+          "id": "A",
+          "row": 1,
+          "col": 2,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "B",
+          "row": 1,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "C",
+          "row": 4,
+          "col": 5,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "D",
+          "row": 4,
+          "col": 2,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "E",
+          "row": 3,
+          "col": 2,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "F",
+          "row": 3,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "G",
+          "row": 5,
+          "col": 5,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "H",
+          "row": 5,
+          "col": 2,
+          "direction": "east",
+          "den": "east"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "W0",
+          "row": 9,
+          "col": 5,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W1",
+          "row": 5,
+          "col": 0,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W2",
+          "row": 1,
+          "col": 0,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W3",
+          "row": 3,
+          "col": 0,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "O4",
+          "row": 4,
+          "col": 4,
+          "kind": "crate"
+        },
+        {
+          "id": "O5",
+          "row": 2,
+          "col": 5,
+          "kind": "ice",
+          "hp": 1
+        },
+        {
+          "id": "O6",
+          "row": 2,
+          "col": 2,
+          "kind": "ice",
+          "hp": 1
+        }
+      ],
+      "hints": [
+        "先观察反转后会被石头挡住的伙伴，再决定离场顺序。",
+        "可先留意第 2 行、第 6 列的企鹅：它可以先移动到停靠点。"
+      ],
+      "structure": [
+        "四向均衡",
+        "交错停靠",
+        "反转前后顺序"
+      ],
+      "witness": [
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        }
+      ],
+      "core": {
+        "penguins": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "obstacles": [
+          "W0",
+          "W1",
+          "W2",
+          "W3",
+          "O4",
+          "O5",
+          "O6"
+        ]
+      },
+      "mode": "ice-routing",
+      "mechanisms": []
+    }
+  },
+  {
+    "base": "challenge-03",
+    "variant": 0,
+    "prep": 9,
+    "level": {
+      "id": "challenge-03",
+      "name": "箱子不是出口",
+      "chapter": "错位与借路",
+      "cols": 7,
+      "rows": 10,
+      "reversals": 0,
+      "penguins": [
+        {
+          "id": "A",
+          "row": 1,
+          "col": 3,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "B",
+          "row": 1,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "C",
+          "row": 3,
+          "col": 5,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "D",
+          "row": 3,
+          "col": 3,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "E",
+          "row": 2,
+          "col": 1,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "F",
+          "row": 2,
+          "col": 4,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "G",
+          "row": 7,
+          "col": 4,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "H",
+          "row": 7,
+          "col": 1,
+          "direction": "east",
+          "den": "east"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "O0",
+          "row": 3,
+          "col": 6,
+          "kind": "crate"
+        },
+        {
+          "id": "O1",
+          "row": 3,
+          "col": 4,
+          "kind": "crate"
+        },
+        {
+          "id": "O2",
+          "row": 2,
+          "col": 3,
+          "kind": "ice",
+          "hp": 1
+        }
+      ],
+      "hints": [
+        "先留出交叉路口的停靠位，箱子推到哪里比推几次更重要。",
+        "可先留意第 2 行、第 4 列的企鹅：它面前的冰块可以打开通道。"
+      ],
+      "structure": [
+        "四向均衡",
+        "交错停靠",
+        "推箱开路"
+      ],
+      "witness": [
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        }
+      ],
+      "core": {
+        "penguins": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "obstacles": [
+          "O0",
+          "O1",
+          "O2"
+        ]
+      },
+      "mode": "ice-routing",
+      "mechanisms": []
+    }
+  },
+  {
+    "base": "challenge-04",
+    "variant": 1,
+    "prep": 16,
+    "level": {
+      "id": "challenge-04",
+      "name": "借一个停靠点",
+      "chapter": "错位与借路",
+      "cols": 7,
+      "rows": 10,
+      "reversals": 0,
+      "penguins": [
+        {
+          "id": "A",
+          "row": 1,
+          "col": 3,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "B",
+          "row": 1,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "C",
+          "row": 4,
+          "col": 5,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "D",
+          "row": 4,
+          "col": 3,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "E",
+          "row": 3,
+          "col": 1,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "F",
+          "row": 3,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "G",
+          "row": 5,
+          "col": 5,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "H",
+          "row": 5,
+          "col": 1,
+          "direction": "east",
+          "den": "east"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "W0",
+          "row": 4,
+          "col": 0,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W1",
+          "row": 3,
+          "col": 6,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W2",
+          "row": 9,
+          "col": 1,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W3",
+          "row": 5,
+          "col": 6,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "O4",
+          "row": 3,
+          "col": 3,
+          "kind": "crate"
+        },
+        {
+          "id": "O5",
+          "row": 2,
+          "col": 3,
+          "kind": "ice",
+          "hp": 1
+        },
+        {
+          "id": "O6",
+          "row": 5,
+          "col": 2,
+          "kind": "ice",
+          "hp": 1
+        }
+      ],
+      "hints": [
+        "先观察反转后会被石头挡住的伙伴，再决定离场顺序。",
+        "可先留意第 2 行、第 4 列的企鹅：它面前的冰块可以打开通道。"
+      ],
+      "structure": [
+        "四向均衡",
+        "交错停靠",
+        "反转前后顺序"
+      ],
+      "witness": [
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        }
+      ],
+      "core": {
+        "penguins": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "obstacles": [
+          "W0",
+          "W1",
+          "W2",
+          "W3",
+          "O4",
+          "O5",
+          "O6"
+        ]
+      },
+      "mode": "ice-routing",
+      "mechanisms": []
+    }
+  },
+  {
+    "base": "challenge-05",
+    "variant": 1,
+    "prep": 12,
+    "level": {
+      "id": "challenge-05",
+      "name": "冰墙两侧",
+      "chapter": "错位与借路",
+      "cols": 7,
+      "rows": 10,
+      "reversals": 0,
+      "penguins": [
+        {
+          "id": "A",
+          "row": 2,
+          "col": 2,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "B",
+          "row": 2,
+          "col": 4,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "C",
+          "row": 6,
+          "col": 4,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "D",
+          "row": 6,
+          "col": 2,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "E",
+          "row": 2,
+          "col": 1,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "F",
+          "row": 2,
+          "col": 5,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "G",
+          "row": 5,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "H",
+          "row": 5,
+          "col": 1,
+          "direction": "north",
+          "den": "north"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "W0",
+          "row": 9,
+          "col": 1,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W1",
+          "row": 2,
+          "col": 0,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W2",
+          "row": 9,
+          "col": 5,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W3",
+          "row": 9,
+          "col": 4,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "O4",
+          "row": 6,
+          "col": 3,
+          "kind": "crate"
+        },
+        {
+          "id": "O5",
+          "row": 3,
+          "col": 1,
+          "kind": "ice",
+          "hp": 1
+        },
+        {
+          "id": "O6",
+          "row": 2,
+          "col": 3,
+          "kind": "ice",
+          "hp": 1
+        }
+      ],
+      "hints": [
+        "先观察反转后会被石头挡住的伙伴，再决定离场顺序。",
+        "可先留意第 3 行、第 3 列的企鹅：它面前的冰块可以打开通道。"
+      ],
+      "structure": [
+        "四向均衡",
+        "交错停靠",
+        "反转前后顺序"
+      ],
+      "witness": [
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        }
+      ],
+      "core": {
+        "penguins": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "obstacles": [
+          "W0",
+          "W1",
+          "W2",
+          "W3",
+          "O4",
+          "O5",
+          "O6"
+        ]
+      },
+      "mode": "ice-routing",
+      "mechanisms": []
+    }
+  },
+  {
+    "base": "challenge-06",
+    "variant": 0,
+    "prep": 9,
+    "level": {
+      "id": "challenge-06",
+      "name": "交叉口留白",
+      "chapter": "错位与借路",
+      "cols": 7,
+      "rows": 10,
+      "reversals": 0,
+      "penguins": [
+        {
+          "id": "A",
+          "row": 2,
+          "col": 2,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "B",
+          "row": 2,
+          "col": 4,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "C",
+          "row": 7,
+          "col": 4,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "D",
+          "row": 7,
+          "col": 2,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "E",
+          "row": 5,
+          "col": 3,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "F",
+          "row": 5,
+          "col": 5,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "G",
+          "row": 8,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "H",
+          "row": 8,
+          "col": 3,
+          "direction": "north",
+          "den": "north"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "O0",
+          "row": 5,
+          "col": 4,
+          "kind": "crate"
+        },
+        {
+          "id": "O1",
+          "row": 8,
+          "col": 4,
+          "kind": "crate"
+        },
+        {
+          "id": "O2",
+          "row": 8,
+          "col": 2,
+          "kind": "ice",
+          "hp": 1
+        }
+      ],
+      "hints": [
+        "先留出交叉路口的停靠位，箱子推到哪里比推几次更重要。",
+        "可先留意第 3 行、第 3 列的企鹅：它可以先移动到停靠点。"
+      ],
+      "structure": [
+        "四向均衡",
+        "交错停靠",
+        "推箱开路"
+      ],
+      "witness": [
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        }
+      ],
+      "core": {
+        "penguins": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "obstacles": [
+          "O0",
+          "O1",
+          "O2"
+        ]
+      },
+      "mode": "ice-routing",
+      "mechanisms": []
+    }
+  },
+  {
+    "base": "challenge-07",
+    "variant": 1,
+    "prep": 12,
+    "level": {
+      "id": "challenge-07",
+      "name": "暂时别回家",
+      "chapter": "转身的代价",
+      "cols": 7,
+      "rows": 10,
+      "reversals": 0,
+      "penguins": [
+        {
+          "id": "A",
+          "row": 3,
+          "col": 1,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "B",
+          "row": 3,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "C",
+          "row": 7,
+          "col": 5,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "D",
+          "row": 7,
+          "col": 1,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "E",
+          "row": 1,
+          "col": 3,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "F",
+          "row": 1,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "G",
+          "row": 8,
+          "col": 5,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "H",
+          "row": 8,
+          "col": 3,
+          "direction": "east",
+          "den": "east"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "W0",
+          "row": 7,
+          "col": 0,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W1",
+          "row": 0,
+          "col": 3,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W2",
+          "row": 1,
+          "col": 0,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W3",
+          "row": 0,
+          "col": 5,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "O4",
+          "row": 8,
+          "col": 4,
+          "kind": "crate"
+        },
+        {
+          "id": "O5",
+          "row": 7,
+          "col": 2,
+          "kind": "ice",
+          "hp": 1
+        },
+        {
+          "id": "O6",
+          "row": 3,
+          "col": 4,
+          "kind": "ice",
+          "hp": 1
+        }
+      ],
+      "hints": [
+        "先观察反转后会被石头挡住的伙伴，再决定离场顺序。",
+        "可先留意第 8 行、第 6 列的企鹅：它可以先移动到停靠点。"
+      ],
+      "structure": [
+        "四向均衡",
+        "交错停靠",
+        "反转前后顺序"
+      ],
+      "witness": [
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        }
+      ],
+      "core": {
+        "penguins": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "obstacles": [
+          "W0",
+          "W1",
+          "W2",
+          "W3",
+          "O4",
+          "O5",
+          "O6"
+        ]
+      },
+      "mode": "ice-routing",
+      "mechanisms": []
+    }
+  },
+  {
+    "base": "challenge-08",
+    "variant": 1,
+    "prep": 12,
+    "level": {
+      "id": "challenge-08",
+      "name": "打开回程路",
+      "chapter": "转身的代价",
+      "cols": 7,
+      "rows": 10,
+      "reversals": 0,
+      "penguins": [
+        {
+          "id": "A",
+          "row": 3,
+          "col": 1,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "B",
+          "row": 3,
+          "col": 4,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "C",
+          "row": 5,
+          "col": 4,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "D",
+          "row": 5,
+          "col": 1,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "E",
+          "row": 4,
+          "col": 3,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "F",
+          "row": 4,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "G",
+          "row": 8,
+          "col": 5,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "H",
+          "row": 8,
+          "col": 3,
+          "direction": "east",
+          "den": "east"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "W0",
+          "row": 9,
+          "col": 5,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W1",
+          "row": 5,
+          "col": 0,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W2",
+          "row": 4,
+          "col": 0,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W3",
+          "row": 9,
+          "col": 1,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "O4",
+          "row": 5,
+          "col": 3,
+          "kind": "crate"
+        },
+        {
+          "id": "O5",
+          "row": 6,
+          "col": 1,
+          "kind": "ice",
+          "hp": 1
+        },
+        {
+          "id": "O6",
+          "row": 3,
+          "col": 3,
+          "kind": "ice",
+          "hp": 1
+        }
+      ],
+      "hints": [
+        "先观察反转后会被石头挡住的伙伴，再决定离场顺序。",
+        "可先留意第 4 行、第 2 列的企鹅：它可以先移动到停靠点。"
+      ],
+      "structure": [
+        "四向均衡",
+        "交错停靠",
+        "反转前后顺序"
+      ],
+      "witness": [
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        }
+      ],
+      "core": {
+        "penguins": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "obstacles": [
+          "W0",
+          "W1",
+          "W2",
+          "W3",
+          "O4",
+          "O5",
+          "O6"
+        ]
+      },
+      "mode": "ice-routing",
+      "mechanisms": []
+    }
+  },
+  {
+    "base": "challenge-09",
+    "variant": 1,
+    "prep": 13,
+    "level": {
+      "id": "challenge-09",
+      "name": "前后两盘棋",
+      "chapter": "转身的代价",
+      "cols": 7,
+      "rows": 10,
+      "reversals": 0,
+      "penguins": [
+        {
+          "id": "A",
+          "row": 4,
+          "col": 3,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "B",
+          "row": 4,
+          "col": 5,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "C",
+          "row": 8,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "D",
+          "row": 8,
+          "col": 3,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "E",
+          "row": 3,
+          "col": 3,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "F",
+          "row": 3,
+          "col": 5,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "G",
+          "row": 5,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "H",
+          "row": 5,
+          "col": 3,
+          "direction": "north",
+          "den": "north"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "W0",
+          "row": 9,
+          "col": 3,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W1",
+          "row": 4,
+          "col": 0,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W2",
+          "row": 5,
+          "col": 0,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W3",
+          "row": 8,
+          "col": 0,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "O4",
+          "row": 3,
+          "col": 4,
+          "kind": "crate"
+        },
+        {
+          "id": "O5",
+          "row": 4,
+          "col": 4,
+          "kind": "ice",
+          "hp": 1
+        },
+        {
+          "id": "O6",
+          "row": 6,
+          "col": 5,
+          "kind": "ice",
+          "hp": 1
+        }
+      ],
+      "hints": [
+        "先观察反转后会被石头挡住的伙伴，再决定离场顺序。",
+        "可先留意第 5 行、第 4 列的企鹅：它面前的冰块可以打开通道。"
+      ],
+      "structure": [
+        "四向均衡",
+        "交错停靠",
+        "反转前后顺序"
+      ],
+      "witness": [
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        }
+      ],
+      "core": {
+        "penguins": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "obstacles": [
+          "W0",
+          "W1",
+          "W2",
+          "W3",
+          "O4",
+          "O5",
+          "O6"
+        ]
+      },
+      "mode": "ice-routing",
+      "mechanisms": []
+    }
+  },
+  {
+    "base": "challenge-10",
+    "variant": 1,
+    "prep": 13,
+    "level": {
+      "id": "challenge-10",
+      "name": "最后的转身",
+      "chapter": "转身的代价",
+      "cols": 7,
+      "rows": 10,
+      "reversals": 0,
+      "penguins": [
+        {
+          "id": "A",
+          "row": 2,
+          "col": 3,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "B",
+          "row": 2,
+          "col": 5,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "C",
+          "row": 7,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "D",
+          "row": 7,
+          "col": 3,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "E",
+          "row": 1,
+          "col": 2,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "F",
+          "row": 1,
+          "col": 4,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "G",
+          "row": 4,
+          "col": 4,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "H",
+          "row": 4,
+          "col": 2,
+          "direction": "north",
+          "den": "north"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "W0",
+          "row": 0,
+          "col": 5,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W1",
+          "row": 9,
+          "col": 2,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W2",
+          "row": 4,
+          "col": 0,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W3",
+          "row": 2,
+          "col": 6,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "O4",
+          "row": 7,
+          "col": 4,
+          "kind": "crate"
+        },
+        {
+          "id": "O5",
+          "row": 2,
+          "col": 2,
+          "kind": "ice",
+          "hp": 1
+        },
+        {
+          "id": "O6",
+          "row": 3,
+          "col": 5,
+          "kind": "ice",
+          "hp": 1
+        }
+      ],
+      "hints": [
+        "先观察反转后会被石头挡住的伙伴，再决定离场顺序。",
+        "可先留意第 3 行、第 4 列的企鹅：它可以先移动到停靠点。"
+      ],
+      "structure": [
+        "四向均衡",
+        "交错停靠",
+        "反转前后顺序"
+      ],
+      "witness": [
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        }
+      ],
+      "core": {
+        "penguins": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "obstacles": [
+          "W0",
+          "W1",
+          "W2",
+          "W3",
+          "O4",
+          "O5",
+          "O6"
+        ]
+      },
+      "mode": "ice-routing",
+      "mechanisms": []
+    }
+  },
+  {
+    "base": "challenge-12",
+    "variant": 1,
+    "prep": 17,
+    "level": {
+      "id": "challenge-12",
+      "name": "错一步的距离",
+      "chapter": "转身的代价",
+      "cols": 8,
+      "rows": 11,
+      "reversals": 0,
+      "penguins": [
+        {
+          "id": "A",
+          "row": 4,
+          "col": 2,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "B",
+          "row": 4,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "C",
+          "row": 7,
+          "col": 5,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "D",
+          "row": 7,
+          "col": 2,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "E",
+          "row": 6,
+          "col": 2,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "F",
+          "row": 6,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "G",
+          "row": 9,
+          "col": 5,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "H",
+          "row": 9,
+          "col": 2,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "I",
+          "row": 2,
+          "col": 3,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "J",
+          "row": 2,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "K",
+          "row": 5,
+          "col": 5,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "L",
+          "row": 5,
+          "col": 3,
+          "direction": "east",
+          "den": "east"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "W0",
+          "row": 7,
+          "col": 0,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W1",
+          "row": 2,
+          "col": 7,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W2",
+          "row": 0,
+          "col": 5,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W3",
+          "row": 4,
+          "col": 0,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "O4",
+          "row": 9,
+          "col": 4,
+          "kind": "crate"
+        },
+        {
+          "id": "O5",
+          "row": 7,
+          "col": 4,
+          "kind": "ice",
+          "hp": 1
+        },
+        {
+          "id": "O6",
+          "row": 4,
+          "col": 3,
+          "kind": "ice",
+          "hp": 1
+        }
+      ],
+      "hints": [
+        "先观察反转后会被石头挡住的伙伴，再决定离场顺序。",
+        "可先留意第 8 行、第 3 列的企鹅：它面前的冰块可以打开通道。"
+      ],
+      "structure": [
+        "四向均衡",
+        "交错停靠",
+        "反转前后顺序"
+      ],
+      "witness": [
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "I"
+        },
+        {
+          "type": "tap",
+          "id": "J"
+        },
+        {
+          "type": "tap",
+          "id": "K"
+        },
+        {
+          "type": "tap",
+          "id": "L"
+        },
+        {
+          "type": "tap",
+          "id": "I"
+        },
+        {
+          "type": "tap",
+          "id": "K"
+        },
+        {
+          "type": "tap",
+          "id": "K"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        }
+      ],
+      "core": {
+        "penguins": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L"
+        ],
+        "obstacles": [
+          "W0",
+          "W1",
+          "W2",
+          "W3",
+          "O4",
+          "O5",
+          "O6"
+        ]
+      },
+      "mode": "ice-routing",
+      "mechanisms": []
+    }
+  },
+  {
+    "base": "challenge-13",
+    "variant": 1,
+    "prep": 11,
+    "level": {
+      "id": "challenge-13",
+      "name": "穿过中间那条路",
+      "chapter": "转身的代价",
+      "cols": 8,
+      "rows": 11,
+      "reversals": 0,
+      "penguins": [
+        {
+          "id": "A",
+          "row": 6,
+          "col": 1,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "B",
+          "row": 6,
+          "col": 4,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "C",
+          "row": 8,
+          "col": 4,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "D",
+          "row": 8,
+          "col": 1,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "E",
+          "row": 5,
+          "col": 1,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "F",
+          "row": 5,
+          "col": 5,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "G",
+          "row": 9,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "H",
+          "row": 9,
+          "col": 1,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "I",
+          "row": 3,
+          "col": 3,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "J",
+          "row": 3,
+          "col": 6,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "K",
+          "row": 7,
+          "col": 6,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "L",
+          "row": 7,
+          "col": 3,
+          "direction": "north",
+          "den": "north"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "W0",
+          "row": 10,
+          "col": 1,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W1",
+          "row": 6,
+          "col": 0,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W2",
+          "row": 0,
+          "col": 3,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W3",
+          "row": 10,
+          "col": 4,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "O4",
+          "row": 3,
+          "col": 4,
+          "kind": "crate"
+        },
+        {
+          "id": "O5",
+          "row": 5,
+          "col": 3,
+          "kind": "ice",
+          "hp": 1
+        },
+        {
+          "id": "O6",
+          "row": 6,
+          "col": 2,
+          "kind": "ice",
+          "hp": 1
+        }
+      ],
+      "hints": [
+        "先观察反转后会被石头挡住的伙伴，再决定离场顺序。",
+        "可先留意第 7 行、第 2 列的企鹅：它面前的冰块可以打开通道。"
+      ],
+      "structure": [
+        "四向均衡",
+        "交错停靠",
+        "反转前后顺序"
+      ],
+      "witness": [
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "I"
+        },
+        {
+          "type": "tap",
+          "id": "L"
+        },
+        {
+          "type": "tap",
+          "id": "K"
+        },
+        {
+          "type": "tap",
+          "id": "J"
+        },
+        {
+          "type": "tap",
+          "id": "L"
+        },
+        {
+          "type": "tap",
+          "id": "L"
+        },
+        {
+          "type": "tap",
+          "id": "I"
+        },
+        {
+          "type": "tap",
+          "id": "I"
+        },
+        {
+          "type": "tap",
+          "id": "I"
+        },
+        {
+          "type": "tap",
+          "id": "I"
+        }
+      ],
+      "core": {
+        "penguins": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L"
+        ],
+        "obstacles": [
+          "W0",
+          "W1",
+          "W2",
+          "W3",
+          "O4",
+          "O5",
+          "O6"
+        ]
+      },
+      "mode": "ice-routing",
+      "mechanisms": []
+    }
+  },
+  {
+    "base": "challenge-15",
+    "variant": 1,
+    "prep": 11,
+    "level": {
+      "id": "challenge-15",
+      "name": "换位之后",
+      "chapter": "冰海推演",
+      "cols": 7,
+      "rows": 10,
+      "reversals": 0,
+      "penguins": [
+        {
+          "id": "A",
+          "row": 3,
+          "col": 3,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "B",
+          "row": 3,
+          "col": 5,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "C",
+          "row": 8,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "D",
+          "row": 8,
+          "col": 3,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "E",
+          "row": 2,
+          "col": 1,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "F",
+          "row": 2,
+          "col": 4,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "G",
+          "row": 5,
+          "col": 4,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "H",
+          "row": 5,
+          "col": 1,
+          "direction": "east",
+          "den": "east"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "W0",
+          "row": 2,
+          "col": 6,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W1",
+          "row": 0,
+          "col": 5,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W2",
+          "row": 3,
+          "col": 6,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W3",
+          "row": 9,
+          "col": 1,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "O4",
+          "row": 2,
+          "col": 2,
+          "kind": "crate"
+        },
+        {
+          "id": "O5",
+          "row": 5,
+          "col": 2,
+          "kind": "ice",
+          "hp": 1
+        },
+        {
+          "id": "O6",
+          "row": 3,
+          "col": 1,
+          "kind": "ice",
+          "hp": 1
+        }
+      ],
+      "hints": [
+        "先观察反转后会被石头挡住的伙伴，再决定离场顺序。",
+        "可先留意第 4 行、第 4 列的企鹅：它可以先移动到停靠点。"
+      ],
+      "structure": [
+        "四向均衡",
+        "交错停靠",
+        "反转前后顺序"
+      ],
+      "witness": [
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        }
+      ],
+      "core": {
+        "penguins": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "obstacles": [
+          "W0",
+          "W1",
+          "W2",
+          "W3",
+          "O4",
+          "O5",
+          "O6"
+        ]
+      },
+      "mode": "ice-routing",
+      "mechanisms": []
+    }
+  },
+  {
+    "base": "challenge-16",
+    "variant": 1,
+    "prep": 14,
+    "level": {
+      "id": "challenge-16",
+      "name": "两道冰锁",
+      "chapter": "冰海推演",
+      "cols": 7,
+      "rows": 10,
+      "reversals": 0,
+      "penguins": [
+        {
+          "id": "A",
+          "row": 4,
+          "col": 3,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "B",
+          "row": 4,
+          "col": 5,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "C",
+          "row": 7,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "D",
+          "row": 7,
+          "col": 3,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "E",
+          "row": 4,
+          "col": 2,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "F",
+          "row": 4,
+          "col": 4,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "G",
+          "row": 6,
+          "col": 4,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "H",
+          "row": 6,
+          "col": 2,
+          "direction": "north",
+          "den": "north"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "W0",
+          "row": 9,
+          "col": 2,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W1",
+          "row": 7,
+          "col": 6,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W2",
+          "row": 6,
+          "col": 0,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W3",
+          "row": 9,
+          "col": 5,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "O4",
+          "row": 7,
+          "col": 4,
+          "kind": "crate"
+        },
+        {
+          "id": "O5",
+          "row": 4,
+          "col": 6,
+          "kind": "ice",
+          "hp": 1
+        },
+        {
+          "id": "O6",
+          "row": 6,
+          "col": 3,
+          "kind": "ice",
+          "hp": 1
+        }
+      ],
+      "hints": [
+        "先观察反转后会被石头挡住的伙伴，再决定离场顺序。",
+        "可先留意第 5 行、第 6 列的企鹅：它可以先移动到停靠点。"
+      ],
+      "structure": [
+        "四向均衡",
+        "交错停靠",
+        "反转前后顺序"
+      ],
+      "witness": [
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        }
+      ],
+      "core": {
+        "penguins": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "obstacles": [
+          "W0",
+          "W1",
+          "W2",
+          "W3",
+          "O4",
+          "O5",
+          "O6"
+        ]
+      },
+      "mode": "ice-routing",
+      "mechanisms": []
+    }
+  },
+  {
+    "base": "challenge-17",
+    "variant": 1,
+    "prep": 17,
+    "level": {
+      "id": "challenge-17",
+      "name": "让路有先后",
+      "chapter": "冰海推演",
+      "cols": 8,
+      "rows": 11,
+      "reversals": 0,
+      "penguins": [
+        {
+          "id": "A",
+          "row": 6,
+          "col": 2,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "B",
+          "row": 6,
+          "col": 5,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "C",
+          "row": 9,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "D",
+          "row": 9,
+          "col": 2,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "E",
+          "row": 1,
+          "col": 3,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "F",
+          "row": 1,
+          "col": 6,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "G",
+          "row": 9,
+          "col": 6,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "H",
+          "row": 9,
+          "col": 3,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "I",
+          "row": 4,
+          "col": 1,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "J",
+          "row": 4,
+          "col": 3,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "K",
+          "row": 8,
+          "col": 3,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "L",
+          "row": 8,
+          "col": 1,
+          "direction": "east",
+          "den": "east"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "W0",
+          "row": 9,
+          "col": 7,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W1",
+          "row": 6,
+          "col": 0,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W2",
+          "row": 0,
+          "col": 3,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W3",
+          "row": 1,
+          "col": 7,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "O4",
+          "row": 6,
+          "col": 3,
+          "kind": "crate"
+        },
+        {
+          "id": "O5",
+          "row": 4,
+          "col": 0,
+          "kind": "ice",
+          "hp": 1
+        },
+        {
+          "id": "O6",
+          "row": 5,
+          "col": 1,
+          "kind": "ice",
+          "hp": 1
+        }
+      ],
+      "hints": [
+        "先观察反转后会被石头挡住的伙伴，再决定离场顺序。",
+        "可先留意第 10 行、第 6 列的企鹅：它可以先移动到停靠点。"
+      ],
+      "structure": [
+        "四向均衡",
+        "交错停靠",
+        "反转前后顺序"
+      ],
+      "witness": [
+        {
+          "type": "tap",
+          "id": "I"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "I"
+        },
+        {
+          "type": "tap",
+          "id": "J"
+        },
+        {
+          "type": "tap",
+          "id": "J"
+        },
+        {
+          "type": "tap",
+          "id": "K"
+        },
+        {
+          "type": "tap",
+          "id": "L"
+        },
+        {
+          "type": "tap",
+          "id": "I"
+        },
+        {
+          "type": "tap",
+          "id": "K"
+        },
+        {
+          "type": "tap",
+          "id": "K"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        }
+      ],
+      "core": {
+        "penguins": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L"
+        ],
+        "obstacles": [
+          "W0",
+          "W1",
+          "W2",
+          "W3",
+          "O4",
+          "O5",
+          "O6"
+        ]
+      },
+      "mode": "ice-routing",
+      "mechanisms": []
+    }
+  },
+  {
+    "base": "challenge-18",
+    "variant": 1,
+    "prep": 19,
+    "level": {
+      "id": "challenge-18",
+      "name": "反向迷局",
+      "chapter": "冰海推演",
+      "cols": 8,
+      "rows": 11,
+      "reversals": 0,
+      "penguins": [
+        {
+          "id": "A",
+          "row": 1,
+          "col": 3,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "B",
+          "row": 1,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "C",
+          "row": 3,
+          "col": 5,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "D",
+          "row": 3,
+          "col": 3,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "E",
+          "row": 5,
+          "col": 3,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "F",
+          "row": 5,
+          "col": 6,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "G",
+          "row": 7,
+          "col": 6,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "H",
+          "row": 7,
+          "col": 3,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "I",
+          "row": 1,
+          "col": 4,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "J",
+          "row": 1,
+          "col": 6,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "K",
+          "row": 6,
+          "col": 6,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "L",
+          "row": 6,
+          "col": 4,
+          "direction": "east",
+          "den": "east"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "W0",
+          "row": 1,
+          "col": 7,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W1",
+          "row": 3,
+          "col": 0,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W2",
+          "row": 10,
+          "col": 3,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "W3",
+          "row": 0,
+          "col": 6,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "O4",
+          "row": 4,
+          "col": 3,
+          "kind": "crate"
+        },
+        {
+          "id": "O5",
+          "row": 0,
+          "col": 5,
+          "kind": "ice",
+          "hp": 1
+        },
+        {
+          "id": "O6",
+          "row": 2,
+          "col": 5,
+          "kind": "ice",
+          "hp": 1
+        }
+      ],
+      "hints": [
+        "先观察反转后会被石头挡住的伙伴，再决定离场顺序。",
+        "可先留意第 4 行、第 6 列的企鹅：它面前的冰块可以打开通道。"
+      ],
+      "structure": [
+        "四向均衡",
+        "交错停靠",
+        "反转前后顺序"
+      ],
+      "witness": [
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "I"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "J"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "K"
+        },
+        {
+          "type": "tap",
+          "id": "L"
+        },
+        {
+          "type": "tap",
+          "id": "I"
+        },
+        {
+          "type": "tap",
+          "id": "K"
+        },
+        {
+          "type": "tap",
+          "id": "K"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        }
+      ],
+      "core": {
+        "penguins": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L"
+        ],
+        "obstacles": [
+          "W0",
+          "W1",
+          "W2",
+          "W3",
+          "O4",
+          "O5",
+          "O6"
+        ]
+      },
+      "mode": "ice-routing",
+      "mechanisms": []
+    }
+  },
+  {
+    "base": "challenge-19",
+    "variant": 0,
+    "prep": 10,
+    "level": {
+      "id": "challenge-19",
+      "name": "三环推演",
+      "chapter": "冰海推演",
+      "cols": 8,
+      "rows": 10,
+      "reversals": 0,
+      "penguins": [
+        {
+          "id": "A",
+          "row": 2,
+          "col": 3,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "B",
+          "row": 2,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "C",
+          "row": 4,
+          "col": 5,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "D",
+          "row": 4,
+          "col": 3,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "E",
+          "row": 5,
+          "col": 4,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "F",
+          "row": 5,
+          "col": 6,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "G",
+          "row": 7,
+          "col": 6,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "H",
+          "row": 7,
+          "col": 4,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "I",
+          "row": 1,
+          "col": 1,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "J",
+          "row": 1,
+          "col": 4,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "K",
+          "row": 6,
+          "col": 4,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "L",
+          "row": 6,
+          "col": 1,
+          "direction": "east",
+          "den": "east"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "O0",
+          "row": 1,
+          "col": 5,
+          "kind": "crate"
+        },
+        {
+          "id": "O1",
+          "row": 8,
+          "col": 6,
+          "kind": "crate"
+        },
+        {
+          "id": "O2",
+          "row": 1,
+          "col": 3,
+          "kind": "ice",
+          "hp": 1
+        },
+        {
+          "id": "O3",
+          "row": 2,
+          "col": 1,
+          "kind": "crate"
+        },
+        {
+          "id": "O4",
+          "row": 3,
+          "col": 4,
+          "kind": "ice",
+          "hp": 1
+        }
+      ],
+      "hints": [
+        "先留出交叉路口的停靠位，箱子推到哪里比推几次更重要。",
+        "可先留意第 3 行、第 4 列的企鹅：它可以先移动到停靠点。"
+      ],
+      "structure": [
+        "四向均衡",
+        "交错停靠",
+        "推箱开路"
+      ],
+      "witness": [
+        {
+          "type": "tap",
+          "id": "J"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "K"
+        },
+        {
+          "type": "tap",
+          "id": "L"
+        },
+        {
+          "type": "tap",
+          "id": "I"
+        },
+        {
+          "type": "tap",
+          "id": "J"
+        },
+        {
+          "type": "tap",
+          "id": "K"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        }
+      ],
+      "core": {
+        "penguins": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L"
+        ],
+        "obstacles": [
+          "O0",
+          "O1",
+          "O2",
+          "O3",
+          "O4"
+        ]
+      },
+      "mode": "ice-routing",
+      "mechanisms": []
+    }
+  },
+  {
+    "base": "challenge-20",
+    "variant": 1,
+    "prep": 24,
+    "level": {
+      "id": "challenge-20",
+      "name": "冰海终局",
+      "chapter": "冰海推演",
+      "cols": 8,
+      "rows": 11,
+      "reversals": 0,
+      "penguins": [
+        {
+          "id": "A",
+          "row": 1,
+          "col": 3,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "B",
+          "row": 1,
+          "col": 6,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "C",
+          "row": 8,
+          "col": 6,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "D",
+          "row": 8,
+          "col": 3,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "E",
+          "row": 5,
+          "col": 3,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "F",
+          "row": 5,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "G",
+          "row": 7,
+          "col": 5,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "H",
+          "row": 7,
+          "col": 3,
+          "direction": "east",
+          "den": "east"
+        },
+        {
+          "id": "I",
+          "row": 6,
+          "col": 2,
+          "direction": "south",
+          "den": "south"
+        },
+        {
+          "id": "J",
+          "row": 6,
+          "col": 5,
+          "direction": "west",
+          "den": "west"
+        },
+        {
+          "id": "K",
+          "row": 8,
+          "col": 5,
+          "direction": "north",
+          "den": "north"
+        },
+        {
+          "id": "L",
+          "row": 8,
+          "col": 2,
+          "direction": "east",
+          "den": "east"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "O0",
+          "row": 8,
+          "col": 4,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "O1",
+          "row": 5,
+          "col": 6,
+          "kind": "ice",
+          "hp": 2
+        },
+        {
+          "id": "O2",
+          "row": 6,
+          "col": 3,
+          "kind": "crate"
+        },
+        {
+          "id": "O3",
+          "row": 6,
+          "col": 4,
+          "kind": "crate"
+        },
+        {
+          "id": "O4",
+          "row": 5,
+          "col": 4,
+          "kind": "ice",
+          "hp": 1
+        }
+      ],
+      "hints": [
+        "先观察反转后会被石头挡住的伙伴，再决定离场顺序。",
+        "可先留意第 6 行、第 6 列的企鹅：它面前的冰块可以打开通道。"
+      ],
+      "structure": [
+        "四向均衡",
+        "交错停靠",
+        "反转前后顺序"
+      ],
+      "witness": [
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "B"
+        },
+        {
+          "type": "tap",
+          "id": "C"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "F"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "E"
+        },
+        {
+          "type": "tap",
+          "id": "A"
+        },
+        {
+          "type": "tap",
+          "id": "I"
+        },
+        {
+          "type": "tap",
+          "id": "J"
+        },
+        {
+          "type": "tap",
+          "id": "G"
+        },
+        {
+          "type": "tap",
+          "id": "H"
+        },
+        {
+          "type": "tap",
+          "id": "K"
+        },
+        {
+          "type": "tap",
+          "id": "D"
+        },
+        {
+          "type": "tap",
+          "id": "L"
+        },
+        {
+          "type": "tap",
+          "id": "I"
+        },
+        {
+          "type": "tap",
+          "id": "J"
+        },
+        {
+          "type": "tap",
+          "id": "J"
+        },
+        {
+          "type": "tap",
+          "id": "J"
+        },
+        {
+          "type": "tap",
+          "id": "J"
+        },
+        {
+          "type": "tap",
+          "id": "J"
+        }
+      ],
+      "core": {
+        "penguins": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L"
+        ],
+        "obstacles": [
+          "O0",
+          "O1",
+          "O2",
+          "O3",
+          "O4"
+        ]
+      },
+      "mode": "ice-routing",
+      "mechanisms": []
+    }
+  }
+]

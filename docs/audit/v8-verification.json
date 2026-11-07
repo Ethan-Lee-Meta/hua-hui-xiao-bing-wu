@@ -1,0 +1,68 @@
+{
+  "version": "8.0.0",
+  "verifiedOn": "2026-11-03",
+  "timezone": "Asia/Shanghai",
+  "mode": "pair-rescue",
+  "levels": 20,
+  "densityFromLevel2": {
+    "minimum": 0.6666666666666666,
+    "maximum": 0.6857142857142857,
+    "penguinsRange": [
+      32,
+      60
+    ]
+  },
+  "testsPassed": 38,
+  "typecheckPassed": true,
+  "allWitnessesReplayed": true,
+  "allWitnessesFullyUndone": true,
+  "independentModelCrosschecked": true,
+  "nonImmediateWrongOrderBranchesProvenFromLevel2": true,
+  "unchangedAgainstV7": [
+    "all 7 runtime images",
+    "assets/scenes/Main.scene",
+    "assets/resources/skins/arctic.json"
+  ],
+  "builds": {
+    "web-mobile": {
+      "exitCode": 36,
+      "finishedInLog": true,
+      "bytes": 3174610
+    },
+    "wechatgame": {
+      "exitCode": 36,
+      "finishedInLog": true,
+      "bytes": 3103720
+    }
+  },
+  "wechatV7Bytes": 3044298,
+  "wechatDeltaBytes": 59422,
+  "browser": {
+    "portraitSizes": [
+      [
+        540,
+        960
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "level02CompleteAnimatedReplay": true,
+    "undoAfterVictory": true,
+    "fullReceptionActualClickAndUndo": true,
+    "level20Actors": 60,
+    "finalBuildTutorialCompletionSurvivesReload": true,
+    "finalReloadLoadError": false,
+    "finalReloadPageErrors": [],
+    "outfitActualClickUpdatesBoardAndQueue": true,
+    "outfitDoesNotChangePuzzleState": true,
+    "iglooActualClickCyclesShape": true,
+    "iglooDoesNotChangePuzzleState": true
+  },
+  "limitations": [
+    "No human difficulty study; simulation results are not player win rates",
+    "No WeChat device test, upload or publication",
+    "Only completed level IDs and current level ID persist, not mid-level board state"
+  ]
+}

@@ -1,0 +1,527 @@
+{
+  "score": "User-approved familiar game references",
+  "containsVoice": true,
+  "movieRecordingIncluded": false,
+  "previewOnly": true,
+  "totalBytes": 426780,
+  "clips": [
+    {
+      "id": "tap_0",
+      "seconds": 0.2,
+      "bytes": 1793,
+      "peakDbFS": -16.81,
+      "rmsDbFS": -29.75,
+      "sha256": "f163d9a0576accf9b6969c386dd600afab461a58ad8548258a44533fe9c7080c"
+    },
+    {
+      "id": "bump_0",
+      "title": "卡通受阻短顿音",
+      "seconds": 0.57,
+      "bytes": 3356,
+      "peakDbFS": -5.65,
+      "rmsDbFS": -17.56,
+      "sha256": "0290999c015fbf3ab5903f1cb3691ba8439d7f0e38a70b19071e2278687c3764",
+      "containsVoice": false,
+      "loop": false,
+      "bpm": null,
+      "source": "tools/audio-v19/bump_0.wav",
+      "midi": "tools/audio-v19/bump_0.mid",
+      "sourceSha256": "b7a5c27b20c53050976ff77c146a1e5da4edbe7b1161330137cff6f7eff8cf57",
+      "instrumentPrograms": [
+        59,
+        0,
+        57
+      ],
+      "decodedSeamJump": 9.9e-05
+    },
+    {
+      "id": "chirp_0",
+      "seconds": 0.6,
+      "bytes": 4144,
+      "peakDbFS": -21.16,
+      "rmsDbFS": -35.23,
+      "sha256": "8c8714ea7451f0ca7f41a9e8199bf7863b36d2734bf8eec52ae3cc524f962b75"
+    },
+    {
+      "id": "rustle_0",
+      "seconds": 0.7,
+      "bytes": 4771,
+      "peakDbFS": -19.77,
+      "rmsDbFS": -34.86,
+      "sha256": "6c909be4ba1b62d5acc94d16ee0f4fc2720d6d6759f65f412095d4296d5eb18b"
+    },
+    {
+      "id": "tap_1",
+      "seconds": 0.2,
+      "bytes": 1793,
+      "peakDbFS": -17.03,
+      "rmsDbFS": -29.75,
+      "sha256": "34ec530913e84ab3bd418d4b24e84a0ef65953b0a9e50a3efdaa6bd1514a1691"
+    },
+    {
+      "id": "bump_1",
+      "title": "卡通受阻短顿音",
+      "seconds": 0.57,
+      "bytes": 3356,
+      "peakDbFS": -5.59,
+      "rmsDbFS": -17.57,
+      "sha256": "0456636ab377f3963a37684fdeeeefaaaef61dc4a1f427700876e15cf291d6dc",
+      "containsVoice": false,
+      "loop": false,
+      "bpm": null,
+      "source": "tools/audio-v19/bump_1.wav",
+      "midi": "tools/audio-v19/bump_1.mid",
+      "sourceSha256": "ca8cbe04caf64d3145f53007c7735a8452f437fe07b3bcb9883d0beff0434eab",
+      "instrumentPrograms": [
+        59,
+        0,
+        57
+      ],
+      "decodedSeamJump": 0.000403
+    },
+    {
+      "id": "chirp_1",
+      "seconds": 0.6,
+      "bytes": 4144,
+      "peakDbFS": -21.01,
+      "rmsDbFS": -35.23,
+      "sha256": "9853b8a6bd4b82ef6c767067edac9edaac1e6243bf8926a1a8cee2d818e6c760"
+    },
+    {
+      "id": "rustle_1",
+      "seconds": 0.7,
+      "bytes": 4771,
+      "peakDbFS": -20.81,
+      "rmsDbFS": -35.07,
+      "sha256": "944d71c79635b752235e0d89582eedc1d03c8bbcee954ef79daff54ea202e64e"
+    },
+    {
+      "id": "tap_2",
+      "seconds": 0.2,
+      "bytes": 1793,
+      "peakDbFS": -17.49,
+      "rmsDbFS": -29.74,
+      "sha256": "b69ba06222395876c45b2e2cc2dd2d42c35a5ea0527d2fcb5ed2253b28758204"
+    },
+    {
+      "id": "bump_2",
+      "title": "卡通受阻短顿音",
+      "seconds": 0.57,
+      "bytes": 3356,
+      "peakDbFS": -5.41,
+      "rmsDbFS": -17.49,
+      "sha256": "5d7e858320445b9853d6ac8b450f5686f337738a85345587426e0b19a1517c74",
+      "containsVoice": false,
+      "loop": false,
+      "bpm": null,
+      "source": "tools/audio-v19/bump_2.wav",
+      "midi": "tools/audio-v19/bump_2.mid",
+      "sourceSha256": "97c2f6a8603aa154188ca67e4e8eac3afd4afc988644eb379917d3d29e9efd6c",
+      "instrumentPrograms": [
+        59,
+        0,
+        57
+      ],
+      "decodedSeamJump": 0.000135
+    },
+    {
+      "id": "chirp_2",
+      "seconds": 0.6,
+      "bytes": 4144,
+      "peakDbFS": -21.08,
+      "rmsDbFS": -35.22,
+      "sha256": "2eb2d949aa5916baa1f8491a9383ae08aa3d72ecc8d5f8824d91ef3067085f77"
+    },
+    {
+      "id": "rustle_2",
+      "seconds": 0.7,
+      "bytes": 4771,
+      "peakDbFS": -20.91,
+      "rmsDbFS": -34.94,
+      "sha256": "a0bbb7beeda7cf8c0fc02d530a6601c1347f4d08a359955080cfcc8cc7f295b2"
+    },
+    {
+      "id": "open",
+      "seconds": 0.32,
+      "bytes": 2577,
+      "peakDbFS": -19.24,
+      "rmsDbFS": -30.44,
+      "sha256": "eb58c45d4464ac8eff54b7c5d6bea0f1b840823b25165967608853b5ef42ae9b"
+    },
+    {
+      "id": "close",
+      "seconds": 0.295,
+      "bytes": 2420,
+      "peakDbFS": -19.41,
+      "rmsDbFS": -32.12,
+      "sha256": "67729c76c326fea7aaf7354bbb0fc48b4862a69f583cbf98e2e2f77990bc74ac"
+    },
+    {
+      "seconds": 11.84,
+      "bytes": 71660,
+      "peakDbFS": -5.28,
+      "rmsDbFS": -16.98,
+      "sha256": "dcc4c26f56b5f4ebf91d42e5d90964e40728ccb2017a71fd8e5e081b7df4cfbe",
+      "source": "tools/audio-v21/references/B.m4a",
+      "sourceSha256": "abecc42b28335b2aa729df977d4d3e08a47e08e766a5972967a777e182f6d24e",
+      "sourceStartSeconds": 0.0006,
+      "containsVoice": false,
+      "loop": true,
+      "decodedSeamJump": 0.002805,
+      "id": "ready",
+      "title": "Angry Birds Theme — 加载",
+      "sourcePage": "https://music.apple.com/us/album/angry-birds-theme/1530256320?i=1530256626&uo=4",
+      "sourceType": "原声专辑的平台公开试听"
+    },
+    {
+      "id": "level",
+      "seconds": 0.47,
+      "bytes": 2876,
+      "peakDbFS": -3.26,
+      "rmsDbFS": -14.28,
+      "sha256": "b9671e47f72868831ca19cc9ae8be414074fbc36a99f3a5f9c20b37f9b46272c"
+    },
+    {
+      "id": "depart",
+      "seconds": 0.18,
+      "bytes": 1436,
+      "peakDbFS": -3.15,
+      "rmsDbFS": -14.05,
+      "sha256": "530a2b261906bea824522f47d10114e2bfb1280a324598ad932cc9121a9f6a42"
+    },
+    {
+      "id": "ice_glide",
+      "seconds": 1.04,
+      "bytes": 6809,
+      "peakDbFS": -17.58,
+      "rmsDbFS": -31.4,
+      "sha256": "ffb76889a671941d8cb79ecf4fd05c2581e2305d8de24ef8eb4662946d04d5a3"
+    },
+    {
+      "id": "brake",
+      "seconds": 0.24,
+      "bytes": 1676,
+      "peakDbFS": -2.62,
+      "rmsDbFS": -19.15,
+      "sha256": "9c56d77df730c76087c4dd494869304f876836103e165e93b11dd8cc940d476c"
+    },
+    {
+      "id": "seat",
+      "title": "机关轻巧弹开",
+      "seconds": 0.65,
+      "bytes": 3836,
+      "peakDbFS": -4.83,
+      "rmsDbFS": -17.54,
+      "sha256": "586cbe1c895e43c83ce22580184a8b6e18f9166bbe4a9813ec71388c7a841ddf",
+      "containsVoice": false,
+      "loop": false,
+      "bpm": null,
+      "source": "tools/audio-v20/seat.wav",
+      "midi": "tools/audio-v20/seat.mid",
+      "sourceSha256": "1e8ee35c90a9c3441469865c2870659fc70be3b2f9197f33ce58ae513739865f",
+      "instrumentPrograms": [
+        45,
+        9
+      ],
+      "decodedSeamJump": 0.000382
+    },
+    {
+      "id": "pair",
+      "seconds": 0.705,
+      "bytes": 4771,
+      "peakDbFS": -10.9,
+      "rmsDbFS": -23.91,
+      "sha256": "c2caa46e349855e6522dceb22d85d696bc965c3203136dc7a559751f57ef6caa"
+    },
+    {
+      "seconds": 1.0,
+      "bytes": 5516,
+      "peakDbFS": -5.58,
+      "rmsDbFS": -19.18,
+      "sha256": "52f61e69c19886bf9d077f7ef5e07716ab87c45ad776da21c6bf979b0a64e079",
+      "source": "tools/audio-v21/references/01.mp3",
+      "sourceSha256": "0b9baf1920f9a03d8159dd6efb828c2b27171e81751c4dc2a9610fb2302805fd",
+      "sourceStartSeconds": 0.3192,
+      "containsVoice": false,
+      "loop": false,
+      "decodedSeamJump": 6e-06,
+      "id": "home",
+      "title": "马里奥金币 — 普通回家",
+      "sourcePage": "https://www.myinstants.com/en/instant/mario-coin/",
+      "sourceType": "公开音效板的用户上传参考片段"
+    },
+    {
+      "id": "hint",
+      "seconds": 0.71,
+      "bytes": 4928,
+      "peakDbFS": -14.56,
+      "rmsDbFS": -26.96,
+      "sha256": "a3eef1ffb085fada5bd5fb7d6226837cc9ebc86066d57fbb7acad04357a315bc"
+    },
+    {
+      "id": "full",
+      "seconds": 0.58,
+      "bytes": 4144,
+      "peakDbFS": -17.71,
+      "rmsDbFS": -30.37,
+      "sha256": "f7e243560399ed4ee5e202fae136cc191c96c5ddcb5fb904f82c3efef2ed1465"
+    },
+    {
+      "id": "undo",
+      "title": "轻巧退回一步",
+      "seconds": 0.48,
+      "bytes": 2876,
+      "peakDbFS": -5.66,
+      "rmsDbFS": -17.5,
+      "sha256": "27e0c1aff379ca7a8d38bb2153594263a7e7a4bd12103cd8951c3c1383014ba7",
+      "containsVoice": false,
+      "loop": false,
+      "bpm": null,
+      "source": "tools/audio-v20/undo.wav",
+      "midi": "tools/audio-v20/undo.mid",
+      "sourceSha256": "492973ea8040a95b70acdfbd768cf6685b1c71cd1541f40a6d3b5646eb03d3ea",
+      "instrumentPrograms": [
+        45
+      ],
+      "decodedSeamJump": 0.001922
+    },
+    {
+      "id": "restart",
+      "seconds": 0.56,
+      "bytes": 3987,
+      "peakDbFS": -17.38,
+      "rmsDbFS": -29.18,
+      "sha256": "0fdcc638e1045583be04242e9f627c89e3542dd0429aae62fb715943b260ded2"
+    },
+    {
+      "id": "outfit",
+      "seconds": 0.495,
+      "bytes": 3517,
+      "peakDbFS": -16.87,
+      "rmsDbFS": -28.98,
+      "sha256": "1c6809c1a3e741685cbba93a681dfeb31a384054a6e826131ced41642f31fdcb"
+    },
+    {
+      "id": "house",
+      "seconds": 0.56,
+      "bytes": 3987,
+      "peakDbFS": -15.02,
+      "rmsDbFS": -27.22,
+      "sha256": "2150942e79bf81bebf931c0a4a7b87bf0ef305ef0392d4d601008ed3cd16a54e"
+    },
+    {
+      "id": "launch",
+      "seconds": 0.65,
+      "bytes": 4458,
+      "peakDbFS": -21.43,
+      "rmsDbFS": -35.24,
+      "sha256": "64611bab57e955d354785362c5e60c6c366920da5fd3ea37b3c92f0e1713decd"
+    },
+    {
+      "id": "spark",
+      "seconds": 0.75,
+      "bytes": 5085,
+      "peakDbFS": -19.99,
+      "rmsDbFS": -34.95,
+      "sha256": "faee84c581d6dd81477e8af6efc82c21968e21ad91a6b81d71f8bf90eba71293"
+    },
+    {
+      "seconds": 4.0,
+      "bytes": 20516,
+      "peakDbFS": -5.26,
+      "rmsDbFS": -20.26,
+      "sha256": "aeb8ffafbc60704036a42d08263e84957b58f3ff936d4e655c20498fb1b00cd4",
+      "source": "tools/audio-v21/references/06.mp3",
+      "sourceSha256": "3029aafb117205e93b3a59b57a167b79ab0e58a062e6dd97170893fb7e97eb0b",
+      "sourceStartSeconds": 0.0935,
+      "containsVoice": true,
+      "loop": false,
+      "decodedSeamJump": 0.000147,
+      "id": "win",
+      "title": "Yay — 过关欢呼",
+      "sourcePage": "https://www.myinstants.com/en/instant/yaaaaaaaay/",
+      "sourceType": "公开音效板的用户上传参考片段"
+    },
+    {
+      "id": "result",
+      "seconds": 0.37,
+      "bytes": 2396,
+      "peakDbFS": -3.33,
+      "rmsDbFS": -13.25,
+      "sha256": "0489bf12ad087b5f47b58c0684fcafb12b5147f12e9a7551dbd40c5f6e0c3493"
+    },
+    {
+      "id": "sneeze",
+      "seconds": 0.78,
+      "bytes": 5241,
+      "peakDbFS": -20.03,
+      "rmsDbFS": -36.51,
+      "sha256": "17af9ac0e80f6e284ed069de3a3a3cf87838eaefe9105aa48743d1ea8d4efd5e"
+    },
+    {
+      "id": "doze",
+      "seconds": 1.05,
+      "bytes": 6965,
+      "peakDbFS": -24.84,
+      "rmsDbFS": -38.62,
+      "sha256": "11449ed69c1e2689d46e5babb195be68797a013946ad17aab85aa0d931e1b43f"
+    },
+    {
+      "id": "hop",
+      "seconds": 0.325,
+      "bytes": 2577,
+      "peakDbFS": -18.23,
+      "rmsDbFS": -30.72,
+      "sha256": "9c622eaa2e9a112cce08148351283fd242e7d7b66cb4fc3554cf6b2c0d8af2e7"
+    },
+    {
+      "id": "cuddle",
+      "seconds": 0.76,
+      "bytes": 5241,
+      "peakDbFS": -18.45,
+      "rmsDbFS": -30.23,
+      "sha256": "fb77dbc2bd8288f3b72fd2f7f16c452b633508ba5c1bff35e66ba4191db3f06d"
+    },
+    {
+      "id": "snowball",
+      "seconds": 0.8,
+      "bytes": 5398,
+      "peakDbFS": -19.77,
+      "rmsDbFS": -36.28,
+      "sha256": "5da2dc98adb20f989273321ed049f6d52427bc0a045adf72b9f72e419814ab7a"
+    },
+    {
+      "id": "dance",
+      "seconds": 0.83,
+      "bytes": 5555,
+      "peakDbFS": -19.06,
+      "rmsDbFS": -30.42,
+      "sha256": "9703d5b7779c34c39a70c5611a1a7c15741c25ee8a32a82955ed1f2a79482f65"
+    },
+    {
+      "id": "dizzy",
+      "seconds": 0.605,
+      "bytes": 4301,
+      "peakDbFS": -18.19,
+      "rmsDbFS": -29.61,
+      "sha256": "765b5f9a6619940616cbeaf578d7fe3d2e0f23fc8551cd1cff2c203c7b83ac35"
+    },
+    {
+      "id": "grumpy",
+      "seconds": 0.45,
+      "bytes": 3360,
+      "peakDbFS": -21.8,
+      "rmsDbFS": -34.32,
+      "sha256": "b15220d73031866b60a9fa75cbd8487e57d5c4ad36a623846381ac49d369a9ef"
+    },
+    {
+      "id": "blink",
+      "seconds": 0.12,
+      "bytes": 1323,
+      "peakDbFS": -30.45,
+      "rmsDbFS": -42.28,
+      "sha256": "f99da5ca22b7e18fa9240f7e4f09809b497798a6c0c0c7702f38983fb5cc6905"
+    },
+    {
+      "id": "junction",
+      "seconds": 0.32,
+      "bytes": 2156,
+      "peakDbFS": -3.3,
+      "rmsDbFS": -12.6,
+      "sha256": "7808b44de03b0dd77f37bd0e6d7dd81834e171023e39f2b1057f728ea015107e"
+    },
+    {
+      "id": "gate_close",
+      "seconds": 0.26,
+      "bytes": 1796,
+      "peakDbFS": -3.31,
+      "rmsDbFS": -13.02,
+      "sha256": "ab3dbe4b87163b474ed9558267162b4d8718429e9aee74ee33e6855669b9c732"
+    },
+    {
+      "seconds": 1.0922,
+      "bytes": 5996,
+      "peakDbFS": -4.89,
+      "rmsDbFS": -21.01,
+      "sha256": "2e861eb43d8abfa00a3411c4eabfd8edcc0239811f9c625aa9f91e303e79535f",
+      "source": "tools/audio-v21/references/02.mp3",
+      "sourceSha256": "a433827475f2108c272b29acd23ae87a36fc81bd37fc026f7e595a9643e91389",
+      "sourceStartSeconds": 0.0835,
+      "containsVoice": true,
+      "loop": false,
+      "decodedSeamJump": 0.0,
+      "id": "combo3",
+      "title": "Sweet — 三连回家",
+      "sourcePage": "https://www.myinstants.com/en/instant/sweet-candy-crush/",
+      "sourceType": "公开音效板的用户上传参考片段"
+    },
+    {
+      "seconds": 1.367,
+      "bytes": 7316,
+      "peakDbFS": -5.29,
+      "rmsDbFS": -18.86,
+      "sha256": "aef4af5d5b9d9283ad726692b69bd37042050d8811a0d602d5786d2c1199c48b",
+      "source": "tools/audio-v21/references/03.mp3",
+      "sourceSha256": "4ffb4a49206135f6757953993c7ec25b99691f75660758bc467aed18fe0faa58",
+      "sourceStartSeconds": 0.0,
+      "containsVoice": true,
+      "loop": false,
+      "decodedSeamJump": 0.009669,
+      "id": "combo4",
+      "title": "Tasty — 四连回家",
+      "sourcePage": "https://www.myinstants.com/en/instant/tasty-candy-crush-31976/",
+      "sourceType": "公开音效板的用户上传参考片段"
+    },
+    {
+      "seconds": 1.3337,
+      "bytes": 7196,
+      "peakDbFS": -6.0,
+      "rmsDbFS": -17.9,
+      "sha256": "f7e5470468c7a3b2dcc8a7d396c073c03814d3cafe378e0c9e055b1094580248",
+      "source": "tools/audio-v21/references/04.mp3",
+      "sourceSha256": "b79d7a8998986d95a33ef57a15804af3f067be6d02c1929ce0c8eaf38bdd37d2",
+      "sourceStartSeconds": 0.1565,
+      "containsVoice": true,
+      "loop": false,
+      "decodedSeamJump": 0.000174,
+      "id": "combo5",
+      "title": "Divine — 五连及以上",
+      "sourcePage": "https://www.myinstants.com/en/instant/divine-candy-crush-85166/",
+      "sourceType": "公开音效板的用户上传参考片段"
+    },
+    {
+      "seconds": 23.84,
+      "bytes": 143660,
+      "peakDbFS": -5.51,
+      "rmsDbFS": -16.85,
+      "sha256": "634714dd5daf62115efba08d712aeb371e55df2ea24ebe51ad0308cd4c431a17",
+      "source": "tools/audio-v21/references/A.m4a",
+      "sourceSha256": "1c6d92addf0a6c949dad306e6493f9eced3ebd37e9797c7ed315c4ed33bb8a13",
+      "sourceStartSeconds": 0.0,
+      "containsVoice": false,
+      "loop": true,
+      "decodedSeamJump": 0.002081,
+      "id": "board_music",
+      "title": "Loonboon — 棋盘常驻背景",
+      "sourcePage": "https://music.apple.com/us/album/loonboon/1489505171?i=1489505177&uo=4",
+      "sourceType": "原作者录音的平台公开试听"
+    },
+    {
+      "seconds": 3.2903,
+      "bytes": 17036,
+      "peakDbFS": -5.66,
+      "rmsDbFS": -19.46,
+      "sha256": "7bca532fbfbd47fbb184784312be0081d2c736e06afec8f9bdccf0fdff47b594",
+      "source": "tools/audio-v21/references/05.mp3",
+      "sourceSha256": "9fcf29d267bb09288eb368d20b27cb8885e4713cf0beef46e856bb0c02614fd2",
+      "sourceStartSeconds": 0.118,
+      "containsVoice": false,
+      "loop": false,
+      "decodedSeamJump": 1.4e-05,
+      "id": "blocked",
+      "title": "Sad Trombone — 受阻",
+      "sourcePage": "https://www.myinstants.com/en/instant/sad-trombone/",
+      "sourceType": "公开音效板的用户上传参考片段"
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+[
+  {
+    "id": "A",
+    "kind": "music",
+    "title": "植物大战僵尸 · Loonboon",
+    "artist": "Laura Shigihara",
+    "source_type": "原作者录音的平台公开试听",
+    "source_page": "https://music.apple.com/us/album/loonboon/1489505171?i=1489505177&uo=4",
+    "description_page": "https://laurashigihara.bandcamp.com/track/loonboon",
+    "media_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/8b/c0/848bc0cc-2c25-6ec0-eaa4-eb81d37bde66/mzaf_4668963367629825876.plus.aac.p.m4a",
+    "local_source": "C:\\Users\\41513\\Documents\\Codex\\2026-11-03\\e-v10-cocos388-guiguiisland-v10-cocos388\\outputs\\熟悉旋律试听_候选\\source-audio\\A.m4a",
+    "seconds": 30.000998,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "30.000998"
+      }
+    }
+  },
+  {
+    "id": "B",
+    "kind": "music",
+    "title": "愤怒的小鸟 · Angry Birds Theme",
+    "artist": "Ari Pulkkinen",
+    "source_type": "原声专辑的平台公开试听",
+    "source_page": "https://music.apple.com/us/album/angry-birds-theme/1530256320?i=1530256626&uo=4",
+    "description_page": null,
+    "media_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/4d/6f/434d6f2f-98ef-89f9-a1a0-fd94fd5d7e20/mzaf_4360314660914015329.plus.aac.p.m4a",
+    "local_source": "C:\\Users\\41513\\Documents\\Codex\\2026-11-03\\e-v10-cocos388-guiguiisland-v10-cocos388\\outputs\\熟悉旋律试听_候选\\source-audio\\B.m4a",
+    "seconds": 30.000181,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "30.000181"
+      }
+    }
+  },
+  {
+    "id": "C",
+    "kind": "music",
+    "title": "超级马里奥主题 · 8 Bit Era 演奏版",
+    "artist": "8 Bit Era",
+    "source_type": "翻奏录音的平台公开试听，并非任天堂原版音源",
+    "source_page": "https://music.apple.com/us/album/super-mario-bros-theme/304228980?i=304228986&uo=4",
+    "description_page": null,
+    "media_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0a/b8/36/0ab836d5-99d5-069c-77ce-1df9604d3582/mzaf_219334530259308148.plus.aac.p.m4a",
+    "local_source": "C:\\Users\\41513\\Documents\\Codex\\2026-11-03\\e-v10-cocos388-guiguiisland-v10-cocos388\\outputs\\熟悉旋律试听_候选\\source-audio\\C.m4a",
+    "seconds": 29.976961,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "29.976961"
+      }
+    }
+  },
+  {
+    "id": "01",
+    "kind": "sfx",
+    "title": "回家参考 · 马里奥金币",
+    "source_type": "公开音效板的用户上传参考片段",
+    "source_page": "https://www.myinstants.com/en/instant/mario-coin/",
+    "media_url": "https://www.myinstants.com/media/sounds/mario_coin_sound_1.mp3",
+    "local_source": "C:\\Users\\41513\\Documents\\Codex\\2026-11-03\\e-v10-cocos388-guiguiisland-v10-cocos388\\outputs\\熟悉旋律试听_候选\\source-audio\\01.mp3",
+    "seconds": 2.011429,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "side_data_list": [
+            {}
+          ]
+        }
+      ],
+      "format": {
+        "duration": "2.011429"
+      }
+    }
+  },
+  {
+    "id": "02",
+    "kind": "sfx",
+    "title": "连回参考 · Candy Crush Sweet",
+    "source_type": "公开音效板的用户上传参考片段",
+    "source_page": "https://www.myinstants.com/en/instant/sweet-candy-crush/",
+    "media_url": "https://www.myinstants.com/media/sounds/sonidos-del-candy-crush-saga-candy-crush-sagas-sounds.mp3",
+    "local_source": "C:\\Users\\41513\\Documents\\Codex\\2026-11-03\\e-v10-cocos388-guiguiisland-v10-cocos388\\outputs\\熟悉旋律试听_候选\\source-audio\\02.mp3",
+    "seconds": 1.986372,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "1.986372"
+      }
+    }
+  },
+  {
+    "id": "03",
+    "kind": "sfx",
+    "title": "连回参考 · Candy Crush Tasty",
+    "source_type": "公开音效板的用户上传参考片段",
+    "source_page": "https://www.myinstants.com/en/instant/tasty-candy-crush-31976/",
+    "media_url": "https://www.myinstants.com/media/sounds/tasty-candy-crush.mp3",
+    "local_source": "C:\\Users\\41513\\Documents\\Codex\\2026-11-03\\e-v10-cocos388-guiguiisland-v10-cocos388\\outputs\\熟悉旋律试听_候选\\source-audio\\03.mp3",
+    "seconds": 1.367007,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "1.367007"
+      }
+    }
+  },
+  {
+    "id": "04",
+    "kind": "sfx",
+    "title": "连回参考 · Candy Crush Divine",
+    "source_type": "公开音效板的用户上传参考片段",
+    "source_page": "https://www.myinstants.com/en/instant/divine-candy-crush-85166/",
+    "media_url": "https://www.myinstants.com/media/sounds/divine-candy-crush.mp3",
+    "local_source": "C:\\Users\\41513\\Documents\\Codex\\2026-11-03\\e-v10-cocos388-guiguiisland-v10-cocos388\\outputs\\熟悉旋律试听_候选\\source-audio\\04.mp3",
+    "seconds": 1.490159,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "1.490159"
+      }
+    }
+  },
+  {
+    "id": "05",
+    "kind": "sfx",
+    "title": "受阻参考 · Sad Trombone",
+    "source_type": "公开音效板的用户上传参考片段",
+    "source_page": "https://www.myinstants.com/en/instant/sad-trombone/",
+    "media_url": "https://www.myinstants.com/media/sounds/sadtrombone.swf.mp3",
+    "local_source": "C:\\Users\\41513\\Documents\\Codex\\2026-11-03\\e-v10-cocos388-guiguiisland-v10-cocos388\\outputs\\熟悉旋律试听_候选\\source-audio\\05.mp3",
+    "seconds": 3.63102,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "3.631020"
+      }
+    }
+  },
+  {
+    "id": "06",
+    "kind": "sfx",
+    "title": "过关参考 · Yay 欢呼",
+    "source_type": "公开音效板的用户上传参考片段",
+    "source_page": "https://www.myinstants.com/en/instant/yaaaaaaaay/",
+    "media_url": "https://www.myinstants.com/media/sounds/kids-saying-yay-sound-effect_3.mp3",
+    "local_source": "C:\\Users\\41513\\Documents\\Codex\\2026-11-03\\e-v10-cocos388-guiguiisland-v10-cocos388\\outputs\\熟悉旋律试听_候选\\source-audio\\06.mp3",
+    "seconds": 8.150204,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "8.150204"
+      }
+    }
+  }
+]

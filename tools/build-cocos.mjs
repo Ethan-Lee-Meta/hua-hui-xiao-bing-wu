@@ -1,0 +1,10 @@
+import fs from 'node:fs';import {spawnSync}from'node:child_process';
+const target=process.argv[2]??'web-mobile';
+if(!['web-mobile','wechatgame'].includes(target))throw Error('Use web-mobile or wechatgame');
+const fallback=process.platform==='win32'?'D:/ProgramData/cocos/editors/Creator/3.8.8/CocosCreator.exe':'/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/MacOS/CocosCreator';
+const executable=process.env.COCOS_CREATOR??fallback;
+if(!fs.existsSync(executable))throw Error('Set COCOS_CREATOR to your Cocos Creator 3.8.8 executable.');
+const result=spawnSync(executable,['--project',process.cwd(),'--build',`configPath=./${target==='web-mobile'?'build-mobile':'build-wechat'}.json`],{stdio:'inherit',windowsHide:true});
+if(result.error)throw result.error;
+if(![0,36].includes(result.status))process.exit(result.status??1);
+const brand=spawnSync(process.execPath,['tools/brand-builds.mjs',target],{stdio:'inherit',windowsHide:true});process.exit(brand.status??1);

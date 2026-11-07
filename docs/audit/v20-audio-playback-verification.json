@@ -1,0 +1,164 @@
+{
+  "checks": {
+    "backgroundMixIsClearlyAudible": true,
+    "loadingLoopsThenClosesBeforeBoardMusic": true,
+    "blockedPenguinPlaysCollision": true,
+    "blockedClickKeepsMusicPresent": true,
+    "blockedRepeatDoesNotStack": true,
+    "junctionClick": true,
+    "ordinaryHomeDoesNotDuckMusic": true,
+    "duckingCoversLongCelebration": true,
+    "instrumentalHomeAndThreeDistinctComboTiers": true,
+    "musicDucksAndRecovers": true,
+    "rapidComboUpgradesUseOnePlayingVoice": true,
+    "evenLevelRestartKeepsThemeTrack": true,
+    "plateOpensWithDedicatedTone": true,
+    "gateClosesWithDedicatedTone": true,
+    "oddEvenLevelsSelectTheTwoThemeLoops": true,
+    "singleLoopingMusicSource": true,
+    "muteStopsMusicAndActions": true,
+    "mutePersistsIntoLoading": true,
+    "missedLoadingDoesNotReplayOverBoard": true,
+    "simulatedLifecyclePausesAndResumes": true,
+    "victoryFanfareStopsBoardMusicAndDoesNotRepeat": true,
+    "replayResumesMusic": true,
+    "savedEvenLevelRestoresThemeTrack": true,
+    "measuredOutputHasHeadroom": true
+  },
+  "samples": [
+    {
+      "label": "loading-theme",
+      "peakRms": 0.12612980489386497,
+      "minRms": 0.024659892393181032,
+      "meanRms": 0.08456468059261175,
+      "peak": 0.311208039522171
+    },
+    {
+      "label": "loading-theme-second-loop",
+      "peakRms": 0.10462954634694391,
+      "minRms": 0.03151122551340901,
+      "meanRms": 0.07933424572752344,
+      "peak": 0.3416263163089752
+    },
+    {
+      "label": "board-theme",
+      "peakRms": 0.11374236571086624,
+      "minRms": 0.03853420028100192,
+      "meanRms": 0.08245715610823383,
+      "peak": 0.3042871654033661
+    },
+    {
+      "label": "combo-three-mix",
+      "peakRms": 0.1303211440946893,
+      "minRms": 0.034520722971444796,
+      "meanRms": 0.09083882427317833,
+      "peak": 0.3536730408668518
+    },
+    {
+      "label": "penguin-slide-chase-loop",
+      "peakRms": 0.07673541991328553,
+      "minRms": 0.03608310941149145,
+      "meanRms": 0.056590537216927486,
+      "peak": 0.22703731060028076
+    },
+    {
+      "label": "board-after-full-loop",
+      "peakRms": 0.12653862885157482,
+      "minRms": 0.03311634666388077,
+      "meanRms": 0.0813967784663287,
+      "peak": 0.32657673954963684
+    },
+    {
+      "label": "muted",
+      "peakRms": 0,
+      "minRms": 0,
+      "meanRms": 0,
+      "peak": 0
+    },
+    {
+      "label": "muted-reload",
+      "peakRms": 0,
+      "minRms": 0,
+      "meanRms": 0,
+      "peak": 0
+    },
+    {
+      "label": "unmuted",
+      "peakRms": 0.07738515137724498,
+      "minRms": 0.012226807500270187,
+      "meanRms": 0.04409281497657458,
+      "peak": 0.1961909979581833
+    },
+    {
+      "label": "background-suspended",
+      "peakRms": 0,
+      "minRms": 0,
+      "meanRms": 0,
+      "peak": 0
+    },
+    {
+      "label": "foreground-resumed",
+      "peakRms": 0.07699414120260496,
+      "minRms": 0,
+      "meanRms": 0.03956095702472197,
+      "peak": 0.2184147834777832
+    },
+    {
+      "label": "saved-even-level-chase-track",
+      "peakRms": 0.10128488706656184,
+      "minRms": 0.0071141654639229664,
+      "meanRms": 0.05016687089809232,
+      "peak": 0.22851024568080902
+    }
+  ],
+  "errors": [],
+  "events": [
+    {
+      "event": "loaded",
+      "time": 1296
+    },
+    {
+      "event": "music-play",
+      "clip": "board_music_march",
+      "time": 1610
+    },
+    {
+      "event": "request",
+      "clip": "tap_0",
+      "time": 1610
+    },
+    {
+      "event": "unmuted",
+      "time": 1610
+    },
+    {
+      "event": "music-started",
+      "clip": "board_music_march",
+      "time": 1610
+    },
+    {
+      "event": "started",
+      "clip": "tap_0",
+      "time": 1610
+    }
+  ],
+  "blockedInputRequests": [
+    {
+      "time": 16.684700000047684,
+      "ambient": false,
+      "accepted": true,
+      "clip": "bump_2"
+    },
+    {
+      "time": 16.84339999985695,
+      "ambient": false,
+      "accepted": false
+    },
+    {
+      "time": 16.853200000047682,
+      "ambient": false,
+      "accepted": false
+    }
+  ],
+  "passed": true
+}

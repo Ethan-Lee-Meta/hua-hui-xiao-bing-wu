@@ -1,0 +1,141 @@
+{
+  "clips": [
+    {
+      "file": "01_普通归家_开心上扬.mp3",
+      "seconds": 1.05,
+      "peakDbfs": -5.52,
+      "sha256": "749a18e443f8ffc40f2f154934b928991e81f0f275beef446bad25d83a95430b",
+      "title": "普通归家_开心上扬",
+      "description": "木琴上扬三音，末尾轻轻落稳，表现小小的开心。",
+      "instruments": [
+        "Marimba",
+        "Xylophone",
+        "Pizzicato strings",
+        "Glockenspiel"
+      ],
+      "containsVoice": false,
+      "reelStartSeconds": 0
+    },
+    {
+      "file": "02_三连归家_小庆祝.mp3",
+      "seconds": 1.65,
+      "peakDbfs": -3.53,
+      "sha256": "7e5e6a7956d2d431ad3fef0f45a7a023b09a9c51fc37f40a73b5aa0fe47716fa",
+      "title": "三连归家_小庆祝",
+      "description": "木琴快跑接短铜管回答，表现一次明显的祝贺。",
+      "instruments": [
+        "Xylophone",
+        "Muted trumpet",
+        "Pizzicato strings",
+        "Acoustic drum kit"
+      ],
+      "containsVoice": false,
+      "reelStartSeconds": 3
+    },
+    {
+      "file": "03_多连归家_热烈庆祝.mp3",
+      "seconds": 2.35,
+      "peakDbfs": -3.53,
+      "sha256": "74446480b3433d08fa6e9032dcc06f2b72d7829b220c079d9f4f0482b2b31289",
+      "title": "多连归家_热烈庆祝",
+      "description": "铜管上行、鼓点推进和亮音收尾，增加庆祝规模。",
+      "instruments": [
+        "Pizzicato strings",
+        "Harp",
+        "Trumpet",
+        "Glockenspiel",
+        "Acoustic drum kit"
+      ],
+      "containsVoice": false,
+      "reelStartSeconds": 7
+    },
+    {
+      "file": "04_受阻_诙谐小遗憾.mp3",
+      "seconds": 1.35,
+      "peakDbfs": -5.5,
+      "sha256": "2ac5d37d0f9eaafa6a9745ae80a0b748061a9563f3c87dcad5d2218e98aca32a",
+      "title": "受阻_诙谐小遗憾",
+      "description": "闷音铜管先顿一下再向下滑，像卡通人物走不通时的小失落。",
+      "instruments": [
+        "Muted trumpet",
+        "Pizzicato strings",
+        "Trombone",
+        "Acoustic drum kit"
+      ],
+      "containsVoice": false,
+      "reelStartSeconds": 12
+    },
+    {
+      "file": "05_过关_胜利短礼乐.mp3",
+      "seconds": 3.8,
+      "peakDbfs": -3.55,
+      "sha256": "ed1f0269dc16d2e3273d5fce07ca8e0a2c70511cbbbf7f490fabaf1ca3c1ef4d",
+      "title": "过关_胜利短礼乐",
+      "description": "铜管分句、轻鼓滚奏和明亮和弦，完整表达成功与祝贺。",
+      "instruments": [
+        "Muted trumpet",
+        "Pizzicato strings",
+        "Harp",
+        "Trumpet",
+        "Glockenspiel",
+        "Acoustic drum kit"
+      ],
+      "containsVoice": false,
+      "reelStartSeconds": 16
+    },
+    {
+      "file": "06_机关开启_发现办法.mp3",
+      "seconds": 0.95,
+      "peakDbfs": -8.08,
+      "sha256": "6699c99d9c9c5b513b093e6a95daa19538485636a037882ea5b0431ae44b9ae2",
+      "title": "机关开启_发现办法",
+      "description": "清亮拨音接上扬木管，表达突然想到办法的小惊喜。",
+      "instruments": [
+        "Marimba",
+        "Clarinet",
+        "Glockenspiel"
+      ],
+      "containsVoice": false,
+      "reelStartSeconds": 21
+    },
+    {
+      "file": "07_撤销_轻轻退回.mp3",
+      "seconds": 0.85,
+      "peakDbfs": -4.37,
+      "sha256": "dc1c017dcfe870dbf1b3f2789c4afb28cf4f1af3219c8173bd7ea470064a5904",
+      "title": "撤销_轻轻退回",
+      "description": "短竖琴回落，平静地表示退回一步。",
+      "instruments": [
+        "Harp"
+      ],
+      "containsVoice": false,
+      "reelStartSeconds": 23
+    },
+    {
+      "file": "08_加载_活泼小乐队.mp3",
+      "seconds": 8.8,
+      "peakDbfs": -4.17,
+      "sha256": "641525eee31f2dc9528cf21e080603331c13a62c7d45e7ceab7c97f797bbdcfc",
+      "title": "加载_活泼小乐队",
+      "description": "木琴、拨弦低音与短铜管构成活泼开场，轻快而有弹性。",
+      "instruments": [
+        "Marimba",
+        "Muted trumpet",
+        "Pizzicato strings",
+        "Glockenspiel",
+        "Acoustic drum kit"
+      ],
+      "containsVoice": false,
+      "reelStartSeconds": 26
+    }
+  ],
+  "reel": {
+    "file": "00_纯乐器情绪总试听.mp3",
+    "seconds": 35.0,
+    "peakDbfs": -3.55,
+    "sha256": "18e1f3b3032ec0bbbc8a1ecced8c98e1eb258f27babed1a4b5fe42c39f14de9f"
+  },
+  "source": "Original note sequences rendered with GeneralUser GS 2.0.3 / FluidSynth 2.6.2",
+  "containsVoice": false,
+  "gameModified": false
+}

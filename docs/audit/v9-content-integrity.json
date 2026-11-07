@@ -1,0 +1,62 @@
+[
+  {
+    "path": "assets/resources/elements/terrain.png",
+    "bytes": 70206,
+    "sha256": "ca56b9757de0d554389283c221fab6f298e7250b270994d2e2c9e766f13b2313",
+    "matchesV8": true
+  },
+  {
+    "path": "assets/resources/elements/penguins.png",
+    "bytes": 63446,
+    "sha256": "0fc671260e48918d985e208ca642a5abf97f52e559c071df8d9f1d34788dead6",
+    "matchesV8": true
+  },
+  {
+    "path": "assets/resources/elements/igloos.png",
+    "bytes": 61574,
+    "sha256": "89871e7677c807a50ecb6d11eade2ffec9dbb6afa4cd02b40b8e428a568153de",
+    "matchesV8": true
+  },
+  {
+    "path": "assets/resources/elements/outfits-integrated.png",
+    "bytes": 229941,
+    "sha256": "96e500a0557686306293923d66463b7da4728c4d04ae0fafef056cfbe1cd1406",
+    "matchesV8": true
+  },
+  {
+    "path": "assets/resources/elements/accessories.png",
+    "bytes": 92791,
+    "sha256": "c06d7c7ed45061323993b127f4db21bcc949819dff94bd01740ff5d647ebabda",
+    "matchesV8": true
+  },
+  {
+    "path": "assets/resources/island/reference-ice.png",
+    "bytes": 281451,
+    "sha256": "1411512c1ac638f65d0e455321d67b2b7dfe01a16ff38c9074f1be19d2f4ff3e",
+    "matchesV8": true
+  },
+  {
+    "path": "assets/resources/island/modular-arctic.jpg",
+    "bytes": 388366,
+    "sha256": "d79226906a0717d08b3f37287571e7a2898e6ecb530a2ab2865fd35e6d7eeeb3",
+    "matchesV8": true
+  },
+  {
+    "path": "assets/resources/levels/catalog.json",
+    "bytes": 193754,
+    "sha256": "b35d619e7f015368689d0db51e6032f4ab8d88772377bf4450174de015207590",
+    "matchesV8": true
+  },
+  {
+    "path": "assets/resources/skins/arctic.json",
+    "bytes": 528,
+    "sha256": "da63871e58c2d707592789e6103eab7b6213dcc68ccd0eb4041dc65620d76883",
+    "matchesV8": true
+  },
+  {
+    "path": "assets/scenes/Main.scene",
+    "bytes": 15173,
+    "sha256": "d5c8aefaf15cd2d112ca84dbcf50f4c7fc781513f6be3508b1ad2020f9c5b890",
+    "matchesV8": true
+  }
+]

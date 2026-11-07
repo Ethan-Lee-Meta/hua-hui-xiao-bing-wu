@@ -1,0 +1,8 @@
+{
+  "_id": "main",
+  "schemaVersion": 1,
+  "appId": "wx3fcf70bd1adb9791",
+  "enabled": false,
+  "rewardedVideoAdUnitId": "",
+  "placements": {"outfit": true, "scene": true}
+}

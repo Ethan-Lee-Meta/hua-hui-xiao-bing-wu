@@ -1,0 +1,98 @@
+{
+  "checks": {
+    "classicDefaultAndThreeDressedPreviews": true,
+    "noIglooArrows": true,
+    "originalBoardProjection": true,
+    "snowFallsWithoutChangingBoard": true,
+    "allHouseShapesTrackOccupancyAndUndo": true,
+    "ordinaryHomesHaveNoTextBanner": true,
+    "threeHomeCelebrationAndAudio": true,
+    "outOfOrderArrivalsDoNotDecreaseCombo": true,
+    "comboRespectsMute": true,
+    "comboClearsWhenMenuOpens": true,
+    "sceneSwitchKeepsStateActorsHistoryAndUndo": true,
+    "themePreferencePersists": true,
+    "concurrentUndoCancelsStaleAnimations": true,
+    "junctionSwitchDoesNotRebuildMovingActors": true,
+    "highContrastGoldNotice": true,
+    "firstPlateGuideAndImmediateGate": true,
+    "outfitPersistsAndGuideDoesNotRepeat": true,
+    "originalSoloAndNeighborInteractions": true,
+    "mobileAndWideSnowCoverage": true
+  },
+  "concurrency": [
+    {
+      "scenario": "independent arrivals",
+      "simultaneous": 2,
+      "earlyArrivalKeepsOtherMoving": true
+    },
+    {
+      "scenario": "road frees on click",
+      "bothVisiblyMoved": true,
+      "waitedForIgloo": false
+    },
+    {
+      "scenario": "same penguin continuation",
+      "queuedSegments": 2,
+      "finished": true
+    }
+  ],
+  "runs": [
+    {
+      "id": "route13-01",
+      "penguins": 24,
+      "moves": 33,
+      "peakSimultaneous": 19,
+      "rapidRealUIClicks": true,
+      "victoryWaitsForFinalArrival": true,
+      "won": true
+    },
+    {
+      "id": "route13-02",
+      "penguins": 28,
+      "moves": 35,
+      "peakSimultaneous": 15,
+      "rapidRealUIClicks": true,
+      "victoryWaitsForFinalArrival": true,
+      "won": true
+    },
+    {
+      "id": "route13-20",
+      "penguins": 40,
+      "moves": 52,
+      "peakSimultaneous": 14,
+      "rapidRealUIClicks": true,
+      "victoryWaitsForFinalArrival": true,
+      "won": true
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "httpErrors": [],
+  "requestFailures": [],
+  "screenshots": [
+    "01-classic-board-snow-previews.png",
+    "09-empty-snowcastles.png",
+    "10-empty-arched-igloos.png",
+    "11-arched-igloo-one-resident.png",
+    "12-snowcastle-one-resident.png",
+    "13-snowcastle-multiple-residents.png",
+    "14-arched-igloo-multiple-residents.png",
+    "15-three-home-combo.png",
+    "16-four-theme-menu.png",
+    "17-theme-playground.png",
+    "17-theme-aurora.png",
+    "17-theme-camp.png",
+    "17-theme-ice-day.png",
+    "02-two-penguins-sliding.png",
+    "03-high-contrast-notice.png",
+    "04-first-plate-guide.png",
+    "05-plate-open-with-clear-notice.png",
+    "06-last-level-classic-40.png",
+    "07-mobile-snow.png",
+    "08-wide-snow.png"
+  ],
+  "initialLoadMs": 2907,
+  "passed": true,
+  "elapsedMs": 67641
+}

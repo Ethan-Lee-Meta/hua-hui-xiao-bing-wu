@@ -1,0 +1,39 @@
+{
+  "platform": "web-desktop",
+  "debug": false,
+  "name": "HuaHuiXiaoBingWu",
+  "outputName": "web-desktop",
+  "buildPath": "project://build",
+  "launchScene": "74508df8-328b-4e24-a11c-b7a2c1d0ea5d",
+  "useSplashScreen": false,
+  "showFPS": false,
+  "packages": {
+    "web-desktop": {
+      "useWebGPU": false,
+      "resolution": {
+        "designWidth": 540,
+        "designHeight": 960,
+        "fitHeight": true,
+        "fitWidth": true
+      }
+    },
+    "wechatgame": {
+      "orientation": "portrait",
+      "resolution": {
+        "designWidth": 540,
+        "designHeight": 960,
+        "fitHeight": true,
+        "fitWidth": true
+      }
+    }
+  },
+  "orientation": "portrait",
+  "startScene": "74508df8-328b-4e24-a11c-b7a2c1d0ea5d",
+  "scenes": [
+    {
+      "url": "db://assets/scenes/Main.scene",
+      "uuid": "74508df8-328b-4e24-a11c-b7a2c1d0ea5d"
+    }
+  ],
+  "sourceMaps": false
+}

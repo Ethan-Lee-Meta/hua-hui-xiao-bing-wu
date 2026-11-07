@@ -1,0 +1,26 @@
+{
+  "name": "滑回小冰屋",
+  "version": "23.0.0",
+  "appId": "wx3fcf70bd1adb9791",
+  "uploaded": true,
+  "reviewSubmitted": false,
+  "published": false,
+  "uploadEvidence": "WeChat Developer Tools showed 代码上传成功; output reported 上传完成，耗时: 21924ms.",
+  "nativeChecks": [
+    "Loading page reached saved level 4",
+    "Wardrobe opened normally with no ad labels",
+    "Independent audio settings retained"
+  ],
+  "adSource": "local",
+  "adsEnabled": false,
+  "cloudEnvironmentCreated": false,
+  "paidServicePurchased": false,
+  "cloudCode": "Dormant adapter retained; local-off release does not call wx.cloud or create a rewarded ad.",
+  "pending": "After the user opens traffic monetization and supplies a real rewarded-video ad unit ID, update local settings, verify real ad playback and upload/publish a new version.",
+  "testsPassed": 113,
+  "actualBrowserRegression": "passed",
+  "realAdPlaybackVerified": false,
+  "originalProjectUpdated": true,
+  "syncedFiles": 332,
+  "observedAtUtc": "2026-11-07T07:17:38.962484+00:00"
+}

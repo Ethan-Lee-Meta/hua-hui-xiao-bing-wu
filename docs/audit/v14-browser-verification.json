@@ -1,0 +1,139 @@
+{
+  "checks": {
+    "classicDefaultAndThreeDressedPreviews": true,
+    "noIglooArrows": true,
+    "originalBoardProjection": true,
+    "snowFallsWithoutChangingBoard": true,
+    "concurrentUndoCancelsStaleAnimations": true,
+    "junctionSwitchDoesNotRebuildMovingActors": true,
+    "highContrastGoldNotice": true,
+    "firstPlateGuideAndImmediateGate": true,
+    "outfitPersistsAndGuideDoesNotRepeat": true,
+    "originalSoloAndNeighborInteractions": true,
+    "mobileAndWideSnowCoverage": true
+  },
+  "concurrency": [
+    {
+      "scenario": "independent arrivals",
+      "simultaneous": 2,
+      "earlyArrivalKeepsOtherMoving": true
+    },
+    {
+      "scenario": "road frees on click",
+      "bothVisiblyMoved": true,
+      "waitedForIgloo": false
+    },
+    {
+      "scenario": "same penguin continuation",
+      "queuedSegments": 2,
+      "finished": true
+    }
+  ],
+  "runs": [
+    {
+      "id": "route13-01",
+      "penguins": 24,
+      "moves": 33,
+      "peakSimultaneous": 10,
+      "rapidRealUIClicks": true,
+      "victoryWaitsForFinalArrival": true,
+      "won": true
+    },
+    {
+      "id": "route13-02",
+      "penguins": 28,
+      "moves": 35,
+      "peakSimultaneous": 11,
+      "rapidRealUIClicks": true,
+      "victoryWaitsForFinalArrival": true,
+      "won": true
+    },
+    {
+      "id": "route13-20",
+      "penguins": 40,
+      "moves": 52,
+      "peakSimultaneous": 11,
+      "rapidRealUIClicks": true,
+      "victoryWaitsForFinalArrival": true,
+      "won": true
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "httpErrors": [],
+  "requestFailures": [
+    {
+      "url": "http://127.0.0.1:8895/assets/resources/native/07/0753b4b6-e0b6-4e5b-ac94-006451ac2821.mp3",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8895/assets/resources/native/51/51c6e4fb-fdb7-44a1-a52f-5d8f9d32dad2.mp3",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8895/assets/resources/native/07/07bca932-4aa2-420f-a43f-e6baf7903681.mp3",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8895/assets/resources/native/13/13acfab8-53bd-4882-b36d-43ff5e5c9854.mp3",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8895/assets/resources/native/52/52d79d93-53d8-4d3f-a8bf-bfc610afe4d3.mp3",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8895/assets/resources/native/1b/1bf8e685-0d62-44b3-a023-e352634acd98.mp3",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8895/assets/resources/native/2f/2f6de44f-dec6-48c7-b1ff-a67e47b629cc.mp3",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8895/assets/resources/native/32/32314792-1a90-4710-ab9c-ae8df21b7f50.mp3",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8895/assets/resources/native/50/50d87021-d7b5-4b25-b67a-03826d85a5fd.mp3",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8895/assets/resources/native/69/69cfbbdf-05fa-4aeb-9611-964fdfbf7be7.mp3",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8895/assets/resources/native/0e/0e3a512d-9495-4795-9a05-4009ee34249e.mp3",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8895/assets/resources/native/06/069dc276-9e27-4c9c-9da6-e5c5f08c1c78.mp3",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8895/assets/resources/native/09/099e5cc2-fc4c-44ba-87b9-f6cefc4e2e41.mp3",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8895/assets/resources/native/09/0922c63a-e356-449c-b5c4-953b8df2d73c.mp3",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8895/assets/resources/native/30/30748dfb-7cbd-4882-a27c-c0079e817874.mp3",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "screenshots": [
+    "01-classic-board-snow-previews.png",
+    "02-two-penguins-sliding.png",
+    "03-high-contrast-notice.png",
+    "04-first-plate-guide.png",
+    "05-plate-open-with-clear-notice.png",
+    "06-last-level-classic-40.png",
+    "07-mobile-snow.png",
+    "08-wide-snow.png"
+  ],
+  "initialLoadMs": 3846,
+  "passed": true,
+  "elapsedMs": 65878
+}

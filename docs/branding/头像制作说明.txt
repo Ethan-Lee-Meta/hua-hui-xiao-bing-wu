@@ -1,0 +1,16 @@
+游戏：滑回小冰屋
+工具：内置 imagegen（未使用 CLI）
+输出：滑回小冰屋_头像.png
+规格：1254 × 1254，RGB PNG，1,944,815 字节，小于页面要求的 2 MB。
+设计：沿用游戏企鹅和冰屋的形象与美术风格；无文字，冰蓝色背景，暖光冰屋，便于小尺寸识别和圆形裁切。
+说明：页面给出的 144 × 144 为建议尺寸。本文件保留较高清晰度；未改动游戏内任何美术资源或发布版本。
+参考素材：当前工程 assets/resources/elements/penguins.png 与 igloos.png。
+介绍：76 个字符，含标点，低于 120 字限制。
+
+完整生成提示词：
+Use case: stylized-concept.
+Asset type: a single production-ready square WeChat mini-game avatar for the existing Chinese game “滑回小冰屋”, with absolutely no text.
+Input image 1 is the game's original penguin sprite atlas: identity and material reference, NOT a grid to reproduce.
+Input image 2 is the game's original igloo atlas: architecture and icy color reference, NOT a grid to reproduce.
+Create ONE finished square icon, full bleed, opaque, 1024 by 1024. A single happy baby penguin takes about 65 percent of the image height in the foreground. Match the undecorated front-facing penguin in the upper left of image 1 very faithfully: dark navy-blue fluffy body, cream white face and round belly, large expressive glossy dark eyes, tiny dark blue tuft, small orange beak and orange feet, short flippers. No scarf, hat, clothing, crown, extra limbs or extra penguins. Natural cheerful pose slightly leaning into a glide, with a friendly open-beak smile. Behind it, one smaller rounded pale lavender-blue block igloo, closely matching the upper middle igloo from image 2, with a softly glowing warm yellow arched doorway and a tiny red triangular flag. The igloo is visible but clearly secondary; the penguin remains the focal point.
+Scene: bright ice-blue gradient winter backdrop, a small smooth icy foreground with just one subtle curved glide trace and very sparse soft snow specks. Use the same polished soft three-dimensional game illustration style as the reference assets. Strong simple silhouettes, soft daylight, saturated clean icy blues, warm doorway contrast. The composition must remain recognizable at 144x144 pixels. Keep the penguin's entire face and the igloo door within the central 72-percent circle so both square and circular avatar cropping work well. Fill the whole square with the colored artwork, no outer white border, no rounded-corner mask, no checkered background. No lettering, no digits, no arrows, no logo marks, no watermark, no UI, no contact sheet. Deliver just this one beautiful finished game icon.

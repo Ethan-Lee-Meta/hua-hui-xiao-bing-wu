@@ -1,0 +1,66 @@
+{
+  "checks": {
+    "completeHealthNoticeVisibleOnFourViewportSizes": true,
+    "newPlayersCanOnlyChooseLevelOne": true,
+    "everyEntryPointGuardsBeforeCancellingFlights": true,
+    "onlyVisualCompletionUnlocksNextAndSavesIt": true,
+    "nextButtonAndReloadContinueWithLevelTwo": true,
+    "replayingEarlierLevelsDoesNotSkipTheNextChallenge": true,
+    "sparseLegacyCompletionsCannotOpenLockedLevels": true,
+    "actualWechatSplashPaintedWithHealthNotice": true
+  },
+  "errors": [],
+  "screenshots": [
+    "health-320x568.png",
+    "health-390x844.png",
+    "health-540x960.png",
+    "health-1280x720.png",
+    "fresh-account-locked-levels.png",
+    "level-one-complete.png",
+    "level-two-unlocked.png",
+    "wechat-loading-health-390x844.png"
+  ],
+  "loadLayouts": [
+    {
+      "x": 25.59375,
+      "y": 363.90625,
+      "width": 268.796875,
+      "height": 130.1875,
+      "viewportWidth": 320,
+      "viewportHeight": 568,
+      "scrollWidth": 267,
+      "clientWidth": 267
+    },
+    {
+      "x": 31.203125,
+      "y": 565.40625,
+      "width": 327.59375,
+      "height": 149.1875,
+      "viewportWidth": 390,
+      "viewportHeight": 844,
+      "scrollWidth": 326,
+      "clientWidth": 326
+    },
+    {
+      "x": 60,
+      "y": 630.90625,
+      "width": 420,
+      "height": 149.1875,
+      "viewportWidth": 540,
+      "viewportHeight": 960,
+      "scrollWidth": 418,
+      "clientWidth": 418
+    },
+    {
+      "x": 430,
+      "y": 510.90625,
+      "width": 420,
+      "height": 149.1875,
+      "viewportWidth": 1280,
+      "viewportHeight": 720,
+      "scrollWidth": 418,
+      "clientWidth": 418
+    }
+  ],
+  "passed": true
+}

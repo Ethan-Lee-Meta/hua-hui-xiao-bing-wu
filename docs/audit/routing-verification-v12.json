@@ -1,0 +1,941 @@
+[
+  {
+    "id": "route12-01",
+    "penguins": 16,
+    "moves": 27,
+    "preparationTurns": 11,
+    "parking": 2,
+    "pushes": 4,
+    "usedSwitches": [
+      "J1"
+    ],
+    "usedPlates": [
+      "T1"
+    ],
+    "repeatedPenguins": [
+      [
+        "D",
+        2
+      ],
+      [
+        "A",
+        2
+      ],
+      [
+        "B",
+        2
+      ],
+      [
+        "C",
+        2
+      ],
+      [
+        "E",
+        5
+      ]
+    ],
+    "automaticDepartures": 0,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed"
+  },
+  {
+    "id": "route12-02",
+    "penguins": 16,
+    "moves": 31,
+    "preparationTurns": 15,
+    "parking": 2,
+    "pushes": 5,
+    "usedSwitches": [
+      "J2",
+      "J1"
+    ],
+    "usedPlates": [
+      "T1"
+    ],
+    "repeatedPenguins": [
+      [
+        "A",
+        3
+      ],
+      [
+        "B",
+        2
+      ],
+      [
+        "E",
+        2
+      ],
+      [
+        "G",
+        5
+      ],
+      [
+        "D",
+        2
+      ]
+    ],
+    "automaticDepartures": 0,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed"
+  },
+  {
+    "id": "route12-03",
+    "penguins": 16,
+    "moves": 31,
+    "preparationTurns": 15,
+    "parking": 2,
+    "pushes": 5,
+    "usedSwitches": [
+      "J1",
+      "J2"
+    ],
+    "usedPlates": [
+      "T1"
+    ],
+    "repeatedPenguins": [
+      [
+        "A",
+        2
+      ],
+      [
+        "F",
+        2
+      ],
+      [
+        "E",
+        4
+      ],
+      [
+        "B",
+        4
+      ],
+      [
+        "H",
+        2
+      ],
+      [
+        "G",
+        2
+      ]
+    ],
+    "automaticDepartures": 0,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed"
+  },
+  {
+    "id": "route12-04",
+    "penguins": 16,
+    "moves": 33,
+    "preparationTurns": 17,
+    "parking": 2,
+    "pushes": 3,
+    "usedSwitches": [
+      "J1",
+      "J2"
+    ],
+    "usedPlates": [
+      "T1"
+    ],
+    "repeatedPenguins": [
+      [
+        "A",
+        3
+      ],
+      [
+        "B",
+        3
+      ],
+      [
+        "D",
+        5
+      ],
+      [
+        "E",
+        2
+      ],
+      [
+        "F",
+        3
+      ],
+      [
+        "C",
+        2
+      ]
+    ],
+    "automaticDepartures": 0,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed"
+  },
+  {
+    "id": "route12-05",
+    "penguins": 16,
+    "moves": 38,
+    "preparationTurns": 22,
+    "parking": 2,
+    "pushes": 7,
+    "usedSwitches": [
+      "J2",
+      "J1"
+    ],
+    "usedPlates": [
+      "T1"
+    ],
+    "repeatedPenguins": [
+      [
+        "A",
+        10
+      ],
+      [
+        "H",
+        4
+      ],
+      [
+        "D",
+        2
+      ],
+      [
+        "E",
+        4
+      ]
+    ],
+    "automaticDepartures": 0,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed"
+  },
+  {
+    "id": "route12-06",
+    "penguins": 16,
+    "moves": 36,
+    "preparationTurns": 20,
+    "parking": 2,
+    "pushes": 3,
+    "usedSwitches": [
+      "J2",
+      "J1"
+    ],
+    "usedPlates": [
+      "T1"
+    ],
+    "repeatedPenguins": [
+      [
+        "B",
+        2
+      ],
+      [
+        "D",
+        2
+      ],
+      [
+        "A",
+        2
+      ],
+      [
+        "C",
+        4
+      ],
+      [
+        "E",
+        2
+      ],
+      [
+        "F",
+        3
+      ],
+      [
+        "G",
+        2
+      ],
+      [
+        "H",
+        4
+      ]
+    ],
+    "automaticDepartures": 0,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed"
+  },
+  {
+    "id": "route12-07",
+    "penguins": 16,
+    "moves": 36,
+    "preparationTurns": 20,
+    "parking": 1,
+    "pushes": 4,
+    "usedSwitches": [
+      "J1",
+      "J2"
+    ],
+    "usedPlates": [
+      "T1",
+      "T2"
+    ],
+    "repeatedPenguins": [
+      [
+        "A",
+        3
+      ],
+      [
+        "H",
+        3
+      ],
+      [
+        "G",
+        2
+      ],
+      [
+        "F",
+        3
+      ],
+      [
+        "B",
+        4
+      ],
+      [
+        "C",
+        5
+      ]
+    ],
+    "automaticDepartures": 0,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed"
+  },
+  {
+    "id": "route12-08",
+    "penguins": 16,
+    "moves": 33,
+    "preparationTurns": 17,
+    "parking": 0,
+    "pushes": 4,
+    "usedSwitches": [
+      "J1",
+      "J2"
+    ],
+    "usedPlates": [
+      "T2",
+      "T1"
+    ],
+    "repeatedPenguins": [
+      [
+        "B",
+        2
+      ],
+      [
+        "A",
+        5
+      ],
+      [
+        "D",
+        5
+      ],
+      [
+        "E",
+        2
+      ],
+      [
+        "F",
+        4
+      ]
+    ],
+    "automaticDepartures": 0,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed"
+  },
+  {
+    "id": "route12-09",
+    "penguins": 16,
+    "moves": 35,
+    "preparationTurns": 19,
+    "parking": 2,
+    "pushes": 3,
+    "usedSwitches": [
+      "J1",
+      "J2"
+    ],
+    "usedPlates": [
+      "T2",
+      "T1"
+    ],
+    "repeatedPenguins": [
+      [
+        "A",
+        3
+      ],
+      [
+        "C",
+        4
+      ],
+      [
+        "D",
+        2
+      ],
+      [
+        "G",
+        4
+      ],
+      [
+        "B",
+        2
+      ],
+      [
+        "E",
+        4
+      ]
+    ],
+    "automaticDepartures": 0,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed"
+  },
+  {
+    "id": "route12-10",
+    "penguins": 16,
+    "moves": 37,
+    "preparationTurns": 21,
+    "parking": 2,
+    "pushes": 5,
+    "usedSwitches": [
+      "J1",
+      "J2"
+    ],
+    "usedPlates": [
+      "T1"
+    ],
+    "repeatedPenguins": [
+      [
+        "B",
+        3
+      ],
+      [
+        "H",
+        3
+      ],
+      [
+        "G",
+        3
+      ],
+      [
+        "A",
+        4
+      ],
+      [
+        "C",
+        6
+      ]
+    ],
+    "automaticDepartures": 0,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed"
+  },
+  {
+    "id": "route12-11",
+    "penguins": 16,
+    "moves": 35,
+    "preparationTurns": 19,
+    "parking": 0,
+    "pushes": 3,
+    "usedSwitches": [
+      "J2",
+      "J1"
+    ],
+    "usedPlates": [
+      "T1",
+      "T2"
+    ],
+    "repeatedPenguins": [
+      [
+        "E",
+        5
+      ],
+      [
+        "H",
+        2
+      ],
+      [
+        "A",
+        4
+      ],
+      [
+        "F",
+        4
+      ],
+      [
+        "G",
+        2
+      ]
+    ],
+    "automaticDepartures": 0,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed"
+  },
+  {
+    "id": "route12-12",
+    "penguins": 16,
+    "moves": 37,
+    "preparationTurns": 21,
+    "parking": 2,
+    "pushes": 5,
+    "usedSwitches": [
+      "J2",
+      "J1"
+    ],
+    "usedPlates": [
+      "T1"
+    ],
+    "repeatedPenguins": [
+      [
+        "D",
+        3
+      ],
+      [
+        "B",
+        4
+      ],
+      [
+        "C",
+        6
+      ],
+      [
+        "F",
+        2
+      ],
+      [
+        "A",
+        2
+      ],
+      [
+        "G",
+        3
+      ]
+    ],
+    "automaticDepartures": 0,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed"
+  },
+  {
+    "id": "route12-13",
+    "penguins": 20,
+    "moves": 39,
+    "preparationTurns": 19,
+    "parking": 0,
+    "pushes": 4,
+    "usedSwitches": [
+      "J2",
+      "J1"
+    ],
+    "usedPlates": [
+      "T1",
+      "T2"
+    ],
+    "repeatedPenguins": [
+      [
+        "A",
+        3
+      ],
+      [
+        "E",
+        3
+      ],
+      [
+        "B",
+        3
+      ],
+      [
+        "I",
+        5
+      ],
+      [
+        "L",
+        4
+      ]
+    ],
+    "automaticDepartures": 0,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed"
+  },
+  {
+    "id": "route12-14",
+    "penguins": 20,
+    "moves": 36,
+    "preparationTurns": 16,
+    "parking": 0,
+    "pushes": 6,
+    "usedSwitches": [
+      "J1",
+      "J2"
+    ],
+    "usedPlates": [
+      "T2",
+      "T1"
+    ],
+    "repeatedPenguins": [
+      [
+        "J",
+        2
+      ],
+      [
+        "A",
+        2
+      ],
+      [
+        "B",
+        3
+      ],
+      [
+        "C",
+        3
+      ],
+      [
+        "E",
+        2
+      ],
+      [
+        "K",
+        2
+      ],
+      [
+        "F",
+        3
+      ]
+    ],
+    "automaticDepartures": 0,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed"
+  },
+  {
+    "id": "route12-15",
+    "penguins": 20,
+    "moves": 46,
+    "preparationTurns": 26,
+    "parking": 6,
+    "pushes": 4,
+    "usedSwitches": [
+      "J1",
+      "J2"
+    ],
+    "usedPlates": [
+      "T1",
+      "T2"
+    ],
+    "repeatedPenguins": [
+      [
+        "B",
+        4
+      ],
+      [
+        "D",
+        3
+      ],
+      [
+        "A",
+        3
+      ],
+      [
+        "E",
+        2
+      ],
+      [
+        "C",
+        3
+      ],
+      [
+        "G",
+        3
+      ],
+      [
+        "H",
+        5
+      ],
+      [
+        "I",
+        2
+      ],
+      [
+        "K",
+        4
+      ]
+    ],
+    "automaticDepartures": 0,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed"
+  },
+  {
+    "id": "route12-16",
+    "penguins": 20,
+    "moves": 44,
+    "preparationTurns": 24,
+    "parking": 4,
+    "pushes": 5,
+    "usedSwitches": [
+      "J2",
+      "J1"
+    ],
+    "usedPlates": [
+      "T1",
+      "T2"
+    ],
+    "repeatedPenguins": [
+      [
+        "I",
+        3
+      ],
+      [
+        "A",
+        6
+      ],
+      [
+        "B",
+        2
+      ],
+      [
+        "C",
+        2
+      ],
+      [
+        "E",
+        4
+      ],
+      [
+        "F",
+        2
+      ],
+      [
+        "G",
+        3
+      ],
+      [
+        "J",
+        2
+      ],
+      [
+        "K",
+        3
+      ]
+    ],
+    "automaticDepartures": 0,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed"
+  },
+  {
+    "id": "route12-17",
+    "penguins": 20,
+    "moves": 44,
+    "preparationTurns": 24,
+    "parking": 4,
+    "pushes": 7,
+    "usedSwitches": [
+      "J2",
+      "J1"
+    ],
+    "usedPlates": [
+      "T2",
+      "T1"
+    ],
+    "repeatedPenguins": [
+      [
+        "C",
+        4
+      ],
+      [
+        "A",
+        10
+      ],
+      [
+        "E",
+        4
+      ],
+      [
+        "F",
+        2
+      ],
+      [
+        "H",
+        2
+      ],
+      [
+        "I",
+        2
+      ],
+      [
+        "K",
+        3
+      ]
+    ],
+    "automaticDepartures": 0,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed"
+  },
+  {
+    "id": "route12-18",
+    "penguins": 20,
+    "moves": 36,
+    "preparationTurns": 16,
+    "parking": 0,
+    "pushes": 6,
+    "usedSwitches": [
+      "J2",
+      "J1"
+    ],
+    "usedPlates": [
+      "T2",
+      "T1"
+    ],
+    "repeatedPenguins": [
+      [
+        "J",
+        2
+      ],
+      [
+        "A",
+        2
+      ],
+      [
+        "B",
+        3
+      ],
+      [
+        "C",
+        3
+      ],
+      [
+        "E",
+        2
+      ],
+      [
+        "K",
+        2
+      ],
+      [
+        "F",
+        3
+      ]
+    ],
+    "automaticDepartures": 0,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed"
+  },
+  {
+    "id": "route12-19",
+    "penguins": 20,
+    "moves": 51,
+    "preparationTurns": 31,
+    "parking": 8,
+    "pushes": 10,
+    "usedSwitches": [
+      "J1",
+      "J2"
+    ],
+    "usedPlates": [
+      "T2",
+      "T1"
+    ],
+    "repeatedPenguins": [
+      [
+        "C",
+        4
+      ],
+      [
+        "D",
+        4
+      ],
+      [
+        "F",
+        3
+      ],
+      [
+        "A",
+        6
+      ],
+      [
+        "H",
+        2
+      ],
+      [
+        "E",
+        6
+      ],
+      [
+        "I",
+        2
+      ],
+      [
+        "J",
+        6
+      ]
+    ],
+    "automaticDepartures": 0,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed"
+  },
+  {
+    "id": "route12-20",
+    "penguins": 20,
+    "moves": 50,
+    "preparationTurns": 30,
+    "parking": 8,
+    "pushes": 10,
+    "usedSwitches": [
+      "J1",
+      "J2"
+    ],
+    "usedPlates": [
+      "T2",
+      "T1"
+    ],
+    "repeatedPenguins": [
+      [
+        "C",
+        4
+      ],
+      [
+        "D",
+        4
+      ],
+      [
+        "F",
+        3
+      ],
+      [
+        "A",
+        6
+      ],
+      [
+        "H",
+        2
+      ],
+      [
+        "E",
+        6
+      ],
+      [
+        "I",
+        2
+      ],
+      [
+        "J",
+        6
+      ]
+    ],
+    "automaticDepartures": 0,
+    "replay": "passed",
+    "undo": "passed",
+    "initialHint": "passed"
+  }
+]

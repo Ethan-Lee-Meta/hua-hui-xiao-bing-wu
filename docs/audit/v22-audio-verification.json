@@ -1,0 +1,168 @@
+{
+  "checks": {
+    "backgroundMixIsClearlyAudible": true,
+    "loadingLoopsAndHandsOffToBoardMusic": true,
+    "blockedPenguinPlaysCollision": true,
+    "blockedClickKeepsMusicPresent": true,
+    "blockedRepeatDoesNotStack": true,
+    "junctionClick": true,
+    "ordinaryHomeDoesNotDuckMusic": true,
+    "duckingCoversLongCelebration": true,
+    "coinHomeAndThreeVoiceComboTiers": true,
+    "musicDucksAndRecovers": true,
+    "rapidComboUpgradesUseOnePlayingVoice": true,
+    "evenLevelRestartKeepsThemeTrack": true,
+    "plateOpensWithDedicatedTone": true,
+    "gateClosesWithDedicatedTone": true,
+    "familiarPlaylistChangesWithLevels": true,
+    "singleLoopingMusicSource": true,
+    "muteStopsMusicAndActions": true,
+    "mutePersistsIntoLoading": true,
+    "missedLoadingDoesNotReplayOverBoard": true,
+    "simulatedLifecyclePausesAndResumes": true,
+    "victoryCheerKeepsBackgroundAndDoesNotRepeat": true,
+    "replayResumesMusic": true,
+    "savedEvenLevelRestoresThemeTrack": true,
+    "measuredOutputHasHeadroom": true
+  },
+  "samples": [
+    {
+      "label": "loading-theme",
+      "peakRms": 0.088896177477026,
+      "minRms": 0.020140083304540667,
+      "meanRms": 0.06930758600147366,
+      "peak": 0.28218185901641846
+    },
+    {
+      "label": "loading-theme-second-loop",
+      "peakRms": 0.08183039881033419,
+      "minRms": 0.009502826209672698,
+      "meanRms": 0.05781987124780229,
+      "peak": 0.29866456985473633
+    },
+    {
+      "label": "board-theme",
+      "peakRms": 0.10893034471331955,
+      "minRms": 0.009824320258735952,
+      "meanRms": 0.07289671239687531,
+      "peak": 0.3089183270931244
+    },
+    {
+      "label": "combo-three-mix",
+      "peakRms": 0.12690799862672764,
+      "minRms": 0.08018226690525279,
+      "meanRms": 0.09688403569638224,
+      "peak": 0.4599865674972534
+    },
+    {
+      "label": "same-approved-background-on-level-two",
+      "peakRms": 0.11462513212827341,
+      "minRms": 0.07763442002576855,
+      "meanRms": 0.09865900905691574,
+      "peak": 0.30349770188331604
+    },
+    {
+      "label": "board-after-full-loop",
+      "peakRms": 0.09905011166102509,
+      "minRms": 0.009781576850473232,
+      "meanRms": 0.06583493987198993,
+      "peak": 0.3121111989021301
+    },
+    {
+      "label": "muted",
+      "peakRms": 0,
+      "minRms": 0,
+      "meanRms": 0,
+      "peak": 0
+    },
+    {
+      "label": "muted-reload",
+      "peakRms": 0,
+      "minRms": 0,
+      "meanRms": 0,
+      "peak": 0
+    },
+    {
+      "label": "unmuted",
+      "peakRms": 0.06183553460571675,
+      "minRms": 0.016204869023618788,
+      "meanRms": 0.03859964189000524,
+      "peak": 0.1875232607126236
+    },
+    {
+      "label": "background-suspended",
+      "peakRms": 0,
+      "minRms": 0,
+      "meanRms": 0,
+      "peak": 0
+    },
+    {
+      "label": "foreground-resumed",
+      "peakRms": 0.07089901535589473,
+      "minRms": 0,
+      "meanRms": 0.040636943563964516,
+      "peak": 0.23756177723407745
+    },
+    {
+      "label": "saved-level-restores-approved-background",
+      "peakRms": 0.07962793840912293,
+      "minRms": 0.0075017049410419714,
+      "meanRms": 0.052663708919487365,
+      "peak": 0.22876034677028656
+    }
+  ],
+  "errors": [],
+  "events": [
+    {
+      "event": "loaded",
+      "time": 1366
+    },
+    {
+      "event": "music-play",
+      "clip": "board_music",
+      "time": 1684
+    },
+    {
+      "event": "preferences",
+      "time": 1684
+    },
+    {
+      "event": "music-started",
+      "clip": "board_music",
+      "time": 1684
+    },
+    {
+      "event": "preferences",
+      "time": 1694
+    },
+    {
+      "event": "request",
+      "clip": "tap_2",
+      "time": 1694
+    },
+    {
+      "event": "started",
+      "clip": "tap_2",
+      "time": 1695
+    }
+  ],
+  "blockedInputRequests": [
+    {
+      "time": 20.496700000047685,
+      "ambient": false,
+      "accepted": true,
+      "clip": "blocked"
+    },
+    {
+      "time": 20.65,
+      "ambient": false,
+      "accepted": false
+    },
+    {
+      "time": 20.660299999952315,
+      "ambient": false,
+      "accepted": false
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "tests": 66,
+  "testsFailed": 0,
+  "engineTypecheck": "passed",
+  "fullLevelReplays": 20,
+  "exactUndos": 20,
+  "protectedOriginalFiles": 66,
+  "realUICampaigns": [
+    {
+      "id": "route13-01",
+      "penguins": 24,
+      "moves": 33,
+      "realUIClicks": true,
+      "oneBirdPerTap": true,
+      "facingsAndDestinationsChecked": true,
+      "won": true
+    },
+    {
+      "id": "route13-02",
+      "penguins": 28,
+      "moves": 35,
+      "realUIClicks": true,
+      "oneBirdPerTap": true,
+      "facingsAndDestinationsChecked": true,
+      "won": true
+    },
+    {
+      "id": "route13-20",
+      "penguins": 40,
+      "moves": 52,
+      "realUIClicks": true,
+      "oneBirdPerTap": true,
+      "facingsAndDestinationsChecked": true,
+      "won": true
+    }
+  ],
+  "deadlockRecovery": true,
+  "standardGameClient": "passed",
+  "builds": [
+    "web-mobile",
+    "wechatgame"
+  ],
+  "networkErrors": 0,
+  "wechatPhysicalDevice": "not tested",
+  "uploadedOrPublished": false
+}

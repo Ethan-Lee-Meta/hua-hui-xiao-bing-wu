@@ -1,0 +1,1210 @@
+[
+  {
+    "id": "rescue-01",
+    "name": "一起回家",
+    "source": "pair-candidate-0-18",
+    "initialHash": "8da3bfaf13379e3127f801ba36e9678cdc67bdd5adaa524cb68068c0bf326053",
+    "rows": 8,
+    "cols": 6,
+    "gridCells": 48,
+    "penguins": 12,
+    "requiredMinimum": null,
+    "density": 0.25,
+    "directionCounts": {
+      "south": 3,
+      "east": 3,
+      "north": 3,
+      "west": 3
+    },
+    "homeCounts": {
+      "south": 4,
+      "east": 4,
+      "north": 2,
+      "west": 2
+    },
+    "witnessLength": 12,
+    "maxWaitingInSolution": 2,
+    "pairs": 6,
+    "initialFree": 4,
+    "blockingDepth": 4,
+    "randomWins": 21,
+    "matchingGreedyWins": 60,
+    "trialsPerPolicy": 60,
+    "firstChoices": [
+      {
+        "id": "P02",
+        "status": "solved",
+        "visited": 11
+      },
+      {
+        "id": "P04",
+        "status": "solved",
+        "visited": 11
+      },
+      {
+        "id": "P08",
+        "status": "solved",
+        "visited": 11
+      },
+      {
+        "id": "P11",
+        "status": "solved",
+        "visited": 11
+      }
+    ],
+    "orderTraps": [],
+    "humanDifficulty": "not measured; greedy simulations are not player win rates"
+  },
+  {
+    "id": "rescue-02",
+    "name": "三席的次序",
+    "source": "pair-candidate-1-2406",
+    "initialHash": "84e1e507c5ec43b31da6973f46157ce88a71f0853c8c7f59aa88c04811c656fb",
+    "rows": 8,
+    "cols": 6,
+    "gridCells": 48,
+    "penguins": 32,
+    "requiredMinimum": 32,
+    "density": 0.6666666666666666,
+    "directionCounts": {
+      "south": 8,
+      "east": 8,
+      "north": 8,
+      "west": 8
+    },
+    "homeCounts": {
+      "south": 8,
+      "east": 8,
+      "north": 8,
+      "west": 8
+    },
+    "witnessLength": 32,
+    "maxWaitingInSolution": 2,
+    "pairs": 16,
+    "initialFree": 6,
+    "blockingDepth": 8,
+    "randomWins": 0,
+    "matchingGreedyWins": 21,
+    "trialsPerPolicy": 60,
+    "firstChoices": [
+      {
+        "id": "P07",
+        "status": "exhausted",
+        "visited": 16
+      },
+      {
+        "id": "P12",
+        "status": "solved",
+        "visited": 32
+      },
+      {
+        "id": "P19",
+        "status": "solved",
+        "visited": 37
+      },
+      {
+        "id": "P20",
+        "status": "solved",
+        "visited": 37
+      },
+      {
+        "id": "P21",
+        "status": "solved",
+        "visited": 37
+      },
+      {
+        "id": "P31",
+        "status": "solved",
+        "visited": 31
+      }
+    ],
+    "orderTraps": [],
+    "humanDifficulty": "not measured; greedy simulations are not player win rates"
+  },
+  {
+    "id": "rescue-03",
+    "name": "先留一个空位",
+    "source": "pair-candidate-1-568",
+    "initialHash": "1d67e4a100fcfa4db2de203af726b4ab83fef16dd6a9ab631fd21a5851648ce1",
+    "rows": 8,
+    "cols": 6,
+    "gridCells": 48,
+    "penguins": 32,
+    "requiredMinimum": 32,
+    "density": 0.6666666666666666,
+    "directionCounts": {
+      "south": 8,
+      "east": 8,
+      "north": 8,
+      "west": 8
+    },
+    "homeCounts": {
+      "south": 8,
+      "east": 8,
+      "north": 8,
+      "west": 8
+    },
+    "witnessLength": 32,
+    "maxWaitingInSolution": 2,
+    "pairs": 16,
+    "initialFree": 5,
+    "blockingDepth": 8,
+    "randomWins": 0,
+    "matchingGreedyWins": 22,
+    "trialsPerPolicy": 60,
+    "firstChoices": [
+      {
+        "id": "P04",
+        "status": "solved",
+        "visited": 31
+      },
+      {
+        "id": "P09",
+        "status": "solved",
+        "visited": 31
+      },
+      {
+        "id": "P14",
+        "status": "solved",
+        "visited": 31
+      },
+      {
+        "id": "P17",
+        "status": "solved",
+        "visited": 31
+      },
+      {
+        "id": "P24",
+        "status": "solved",
+        "visited": 31
+      }
+    ],
+    "orderTraps": [
+      {
+        "step": 10,
+        "id": "P09",
+        "visited": 7
+      }
+    ],
+    "humanDifficulty": "not measured; greedy simulations are not player win rates"
+  },
+  {
+    "id": "rescue-04",
+    "name": "同伴在后排",
+    "source": "pair-candidate-1-2722",
+    "initialHash": "17eadbd17a23b130d98ad86631c3a105ee20c9c93d8c07b4b58cf4a9cd20a836",
+    "rows": 8,
+    "cols": 6,
+    "gridCells": 48,
+    "penguins": 32,
+    "requiredMinimum": 32,
+    "density": 0.6666666666666666,
+    "directionCounts": {
+      "south": 8,
+      "east": 8,
+      "north": 8,
+      "west": 8
+    },
+    "homeCounts": {
+      "south": 8,
+      "east": 8,
+      "north": 8,
+      "west": 8
+    },
+    "witnessLength": 32,
+    "maxWaitingInSolution": 2,
+    "pairs": 16,
+    "initialFree": 3,
+    "blockingDepth": 13,
+    "randomWins": 0,
+    "matchingGreedyWins": 13,
+    "trialsPerPolicy": 60,
+    "firstChoices": [
+      {
+        "id": "P11",
+        "status": "solved",
+        "visited": 31
+      },
+      {
+        "id": "P20",
+        "status": "solved",
+        "visited": 31
+      },
+      {
+        "id": "P28",
+        "status": "exhausted",
+        "visited": 3
+      }
+    ],
+    "orderTraps": [],
+    "humanDifficulty": "not measured; greedy simulations are not player win rates"
+  },
+  {
+    "id": "rescue-05",
+    "name": "交叉口的约定",
+    "source": "pair-candidate-2-1678",
+    "initialHash": "8e1a2c0120502c24ca65a11a3d4d1d64f0b32d4e2eb25ed45a7eda88011eeec7",
+    "rows": 9,
+    "cols": 6,
+    "gridCells": 54,
+    "penguins": 36,
+    "requiredMinimum": 36,
+    "density": 0.6666666666666666,
+    "directionCounts": {
+      "south": 9,
+      "east": 9,
+      "north": 9,
+      "west": 9
+    },
+    "homeCounts": {
+      "south": 10,
+      "east": 10,
+      "north": 8,
+      "west": 8
+    },
+    "witnessLength": 36,
+    "maxWaitingInSolution": 2,
+    "pairs": 18,
+    "initialFree": 4,
+    "blockingDepth": 15,
+    "randomWins": 0,
+    "matchingGreedyWins": 22,
+    "trialsPerPolicy": 60,
+    "firstChoices": [
+      {
+        "id": "P10",
+        "status": "solved",
+        "visited": 38
+      },
+      {
+        "id": "P11",
+        "status": "exhausted",
+        "visited": 7
+      },
+      {
+        "id": "P22",
+        "status": "solved",
+        "visited": 35
+      },
+      {
+        "id": "P32",
+        "status": "solved",
+        "visited": 36
+      }
+    ],
+    "orderTraps": [],
+    "humanDifficulty": "not measured; greedy simulations are not player win rates"
+  },
+  {
+    "id": "rescue-06",
+    "name": "远处的搭档",
+    "source": "pair-candidate-2-2805",
+    "initialHash": "e4873f98b1150e7e957ee3d731e4f16b80b62884f7c3e57091668fed5ccbf5c5",
+    "rows": 9,
+    "cols": 6,
+    "gridCells": 54,
+    "penguins": 36,
+    "requiredMinimum": 36,
+    "density": 0.6666666666666666,
+    "directionCounts": {
+      "south": 9,
+      "east": 9,
+      "north": 9,
+      "west": 9
+    },
+    "homeCounts": {
+      "south": 10,
+      "east": 10,
+      "north": 8,
+      "west": 8
+    },
+    "witnessLength": 36,
+    "maxWaitingInSolution": 2,
+    "pairs": 18,
+    "initialFree": 3,
+    "blockingDepth": 11,
+    "randomWins": 1,
+    "matchingGreedyWins": 18,
+    "trialsPerPolicy": 60,
+    "firstChoices": [
+      {
+        "id": "P05",
+        "status": "exhausted",
+        "visited": 3
+      },
+      {
+        "id": "P07",
+        "status": "solved",
+        "visited": 37
+      },
+      {
+        "id": "P15",
+        "status": "solved",
+        "visited": 37
+      }
+    ],
+    "orderTraps": [],
+    "humanDifficulty": "not measured; greedy simulations are not player win rates"
+  },
+  {
+    "id": "rescue-07",
+    "name": "两色占席",
+    "source": "pair-candidate-2-2909",
+    "initialHash": "bcbe85496c8181ce8481f0d855b34f66c2a4f79d11df94417177aef07e756ab8",
+    "rows": 9,
+    "cols": 6,
+    "gridCells": 54,
+    "penguins": 36,
+    "requiredMinimum": 36,
+    "density": 0.6666666666666666,
+    "directionCounts": {
+      "south": 9,
+      "east": 9,
+      "north": 9,
+      "west": 9
+    },
+    "homeCounts": {
+      "south": 10,
+      "east": 10,
+      "north": 8,
+      "west": 8
+    },
+    "witnessLength": 36,
+    "maxWaitingInSolution": 2,
+    "pairs": 18,
+    "initialFree": 5,
+    "blockingDepth": 15,
+    "randomWins": 0,
+    "matchingGreedyWins": 8,
+    "trialsPerPolicy": 60,
+    "firstChoices": [
+      {
+        "id": "P02",
+        "status": "solved",
+        "visited": 38
+      },
+      {
+        "id": "P03",
+        "status": "solved",
+        "visited": 38
+      },
+      {
+        "id": "P06",
+        "status": "solved",
+        "visited": 38
+      },
+      {
+        "id": "P20",
+        "status": "solved",
+        "visited": 41
+      },
+      {
+        "id": "P24",
+        "status": "solved",
+        "visited": 38
+      }
+    ],
+    "orderTraps": [
+      {
+        "step": 4,
+        "id": "P06",
+        "visited": 9
+      }
+    ],
+    "humanDifficulty": "not measured; greedy simulations are not player win rates"
+  },
+  {
+    "id": "rescue-08",
+    "name": "先解里层",
+    "source": "pair-candidate-3-649",
+    "initialHash": "467bfa107805564efe634db5eee9b94412fb98bccd9fc16ad52865aa77a004f6",
+    "rows": 10,
+    "cols": 6,
+    "gridCells": 60,
+    "penguins": 40,
+    "requiredMinimum": 40,
+    "density": 0.6666666666666666,
+    "directionCounts": {
+      "south": 10,
+      "east": 10,
+      "north": 10,
+      "west": 10
+    },
+    "homeCounts": {
+      "south": 10,
+      "east": 10,
+      "north": 10,
+      "west": 10
+    },
+    "witnessLength": 40,
+    "maxWaitingInSolution": 2,
+    "pairs": 20,
+    "initialFree": 5,
+    "blockingDepth": 16,
+    "randomWins": 0,
+    "matchingGreedyWins": 12,
+    "trialsPerPolicy": 60,
+    "firstChoices": [
+      {
+        "id": "P09",
+        "status": "solved",
+        "visited": 42
+      },
+      {
+        "id": "P13",
+        "status": "solved",
+        "visited": 42
+      },
+      {
+        "id": "P26",
+        "status": "solved",
+        "visited": 41
+      },
+      {
+        "id": "P30",
+        "status": "solved",
+        "visited": 40
+      },
+      {
+        "id": "P35",
+        "status": "solved",
+        "visited": 40
+      }
+    ],
+    "orderTraps": [
+      {
+        "step": 6,
+        "id": "P09",
+        "visited": 4
+      }
+    ],
+    "humanDifficulty": "not measured; greedy simulations are not player win rates"
+  },
+  {
+    "id": "rescue-09",
+    "name": "错开的归途",
+    "source": "pair-candidate-3-1525",
+    "initialHash": "df233df78b55713757799d51caf7b599f521c5a7b5a62363f85969526404f24d",
+    "rows": 10,
+    "cols": 6,
+    "gridCells": 60,
+    "penguins": 40,
+    "requiredMinimum": 40,
+    "density": 0.6666666666666666,
+    "directionCounts": {
+      "south": 10,
+      "east": 10,
+      "north": 10,
+      "west": 10
+    },
+    "homeCounts": {
+      "south": 10,
+      "east": 10,
+      "north": 10,
+      "west": 10
+    },
+    "witnessLength": 40,
+    "maxWaitingInSolution": 2,
+    "pairs": 20,
+    "initialFree": 4,
+    "blockingDepth": 13,
+    "randomWins": 0,
+    "matchingGreedyWins": 11,
+    "trialsPerPolicy": 60,
+    "firstChoices": [
+      {
+        "id": "P14",
+        "status": "solved",
+        "visited": 41
+      },
+      {
+        "id": "P17",
+        "status": "solved",
+        "visited": 41
+      },
+      {
+        "id": "P36",
+        "status": "exhausted",
+        "visited": 12
+      },
+      {
+        "id": "P40",
+        "status": "solved",
+        "visited": 41
+      }
+    ],
+    "orderTraps": [],
+    "humanDifficulty": "not measured; greedy simulations are not player win rates"
+  },
+  {
+    "id": "rescue-10",
+    "name": "窄路接力",
+    "source": "pair-candidate-3-2709",
+    "initialHash": "bcd8d02754f6b0765520a82472100dcaec24950f03a3d4b7647f6a68a22cfbdf",
+    "rows": 10,
+    "cols": 6,
+    "gridCells": 60,
+    "penguins": 40,
+    "requiredMinimum": 40,
+    "density": 0.6666666666666666,
+    "directionCounts": {
+      "south": 10,
+      "east": 10,
+      "north": 10,
+      "west": 10
+    },
+    "homeCounts": {
+      "south": 10,
+      "east": 10,
+      "north": 10,
+      "west": 10
+    },
+    "witnessLength": 40,
+    "maxWaitingInSolution": 2,
+    "pairs": 20,
+    "initialFree": 5,
+    "blockingDepth": 14,
+    "randomWins": 0,
+    "matchingGreedyWins": 4,
+    "trialsPerPolicy": 60,
+    "firstChoices": [
+      {
+        "id": "P15",
+        "status": "solved",
+        "visited": 141
+      },
+      {
+        "id": "P22",
+        "status": "solved",
+        "visited": 141
+      },
+      {
+        "id": "P30",
+        "status": "solved",
+        "visited": 75
+      },
+      {
+        "id": "P31",
+        "status": "solved",
+        "visited": 67
+      },
+      {
+        "id": "P40",
+        "status": "solved",
+        "visited": 67
+      }
+    ],
+    "orderTraps": [
+      {
+        "step": 10,
+        "id": "P30",
+        "visited": 52
+      },
+      {
+        "step": 12,
+        "id": "P30",
+        "visited": 26
+      }
+    ],
+    "humanDifficulty": "not measured; greedy simulations are not player win rates"
+  },
+  {
+    "id": "rescue-11",
+    "name": "四方接应",
+    "source": "pair-candidate-4-258",
+    "initialHash": "19136b010937d39472448356454dd9af26074248a7d95a3aad22947e489b9f0d",
+    "rows": 10,
+    "cols": 7,
+    "gridCells": 70,
+    "penguins": 48,
+    "requiredMinimum": 47,
+    "density": 0.6857142857142857,
+    "directionCounts": {
+      "south": 12,
+      "east": 12,
+      "north": 12,
+      "west": 12
+    },
+    "homeCounts": {
+      "south": 12,
+      "east": 12,
+      "north": 12,
+      "west": 12
+    },
+    "witnessLength": 48,
+    "maxWaitingInSolution": 2,
+    "pairs": 24,
+    "initialFree": 3,
+    "blockingDepth": 18,
+    "randomWins": 0,
+    "matchingGreedyWins": 11,
+    "trialsPerPolicy": 60,
+    "firstChoices": [
+      {
+        "id": "P03",
+        "status": "solved",
+        "visited": 59
+      },
+      {
+        "id": "P25",
+        "status": "solved",
+        "visited": 59
+      },
+      {
+        "id": "P31",
+        "status": "solved",
+        "visited": 59
+      }
+    ],
+    "orderTraps": [
+      {
+        "step": 6,
+        "id": "P31",
+        "visited": 36
+      }
+    ],
+    "humanDifficulty": "not measured; greedy simulations are not player win rates"
+  },
+  {
+    "id": "rescue-12",
+    "name": "藏在箭头后",
+    "source": "pair-candidate-4-3181",
+    "initialHash": "8612e6a21e27c81e327f65975e7d0fc74fb1ba28b8e3df2d327393206295be6e",
+    "rows": 10,
+    "cols": 7,
+    "gridCells": 70,
+    "penguins": 48,
+    "requiredMinimum": 47,
+    "density": 0.6857142857142857,
+    "directionCounts": {
+      "south": 12,
+      "east": 12,
+      "north": 12,
+      "west": 12
+    },
+    "homeCounts": {
+      "south": 12,
+      "east": 12,
+      "north": 12,
+      "west": 12
+    },
+    "witnessLength": 48,
+    "maxWaitingInSolution": 2,
+    "pairs": 24,
+    "initialFree": 5,
+    "blockingDepth": 18,
+    "randomWins": 0,
+    "matchingGreedyWins": 4,
+    "trialsPerPolicy": 60,
+    "firstChoices": [
+      {
+        "id": "P10",
+        "status": "solved",
+        "visited": 52
+      },
+      {
+        "id": "P11",
+        "status": "solved",
+        "visited": 52
+      },
+      {
+        "id": "P23",
+        "status": "exhausted",
+        "visited": 12
+      },
+      {
+        "id": "P27",
+        "status": "solved",
+        "visited": 62
+      },
+      {
+        "id": "P34",
+        "status": "solved",
+        "visited": 50
+      }
+    ],
+    "orderTraps": [],
+    "humanDifficulty": "not measured; greedy simulations are not player win rates"
+  },
+  {
+    "id": "rescue-13",
+    "name": "一席定顺序",
+    "source": "pair-candidate-4-1986",
+    "initialHash": "abfd037999577a4badc065ae6522c5bd91125a0a612564e2481c5d00fe230ea3",
+    "rows": 10,
+    "cols": 7,
+    "gridCells": 70,
+    "penguins": 48,
+    "requiredMinimum": 47,
+    "density": 0.6857142857142857,
+    "directionCounts": {
+      "south": 12,
+      "east": 12,
+      "north": 12,
+      "west": 12
+    },
+    "homeCounts": {
+      "south": 12,
+      "east": 12,
+      "north": 12,
+      "west": 12
+    },
+    "witnessLength": 48,
+    "maxWaitingInSolution": 2,
+    "pairs": 24,
+    "initialFree": 5,
+    "blockingDepth": 16,
+    "randomWins": 0,
+    "matchingGreedyWins": 2,
+    "trialsPerPolicy": 60,
+    "firstChoices": [
+      {
+        "id": "P12",
+        "status": "solved",
+        "visited": 64
+      },
+      {
+        "id": "P16",
+        "status": "exhausted",
+        "visited": 34
+      },
+      {
+        "id": "P19",
+        "status": "solved",
+        "visited": 55
+      },
+      {
+        "id": "P23",
+        "status": "solved",
+        "visited": 55
+      },
+      {
+        "id": "P25",
+        "status": "solved",
+        "visited": 52
+      }
+    ],
+    "orderTraps": [],
+    "humanDifficulty": "not measured; greedy simulations are not player win rates"
+  },
+  {
+    "id": "rescue-14",
+    "name": "长路短席",
+    "source": "pair-candidate-5-2778",
+    "initialHash": "7b5d82527d8ad30eb11e8ccba2764301eed839e87f66df6e97e6206701a2a3d0",
+    "rows": 11,
+    "cols": 7,
+    "gridCells": 77,
+    "penguins": 52,
+    "requiredMinimum": 52,
+    "density": 0.6753246753246753,
+    "directionCounts": {
+      "south": 13,
+      "east": 13,
+      "north": 13,
+      "west": 13
+    },
+    "homeCounts": {
+      "south": 14,
+      "east": 14,
+      "north": 12,
+      "west": 12
+    },
+    "witnessLength": 52,
+    "maxWaitingInSolution": 2,
+    "pairs": 26,
+    "initialFree": 5,
+    "blockingDepth": 16,
+    "randomWins": 0,
+    "matchingGreedyWins": 12,
+    "trialsPerPolicy": 60,
+    "firstChoices": [
+      {
+        "id": "P03",
+        "status": "solved",
+        "visited": 57
+      },
+      {
+        "id": "P11",
+        "status": "solved",
+        "visited": 57
+      },
+      {
+        "id": "P23",
+        "status": "solved",
+        "visited": 55
+      },
+      {
+        "id": "P31",
+        "status": "exhausted",
+        "visited": 8
+      },
+      {
+        "id": "P35",
+        "status": "solved",
+        "visited": 57
+      }
+    ],
+    "orderTraps": [],
+    "humanDifficulty": "not measured; greedy simulations are not player win rates"
+  },
+  {
+    "id": "rescue-15",
+    "name": "双路相锁",
+    "source": "pair-candidate-5-2340",
+    "initialHash": "824e32ce9d401cdd32cd2f78bfb0598a5903fbedeb09973187d42867b1574f68",
+    "rows": 11,
+    "cols": 7,
+    "gridCells": 77,
+    "penguins": 52,
+    "requiredMinimum": 52,
+    "density": 0.6753246753246753,
+    "directionCounts": {
+      "south": 13,
+      "east": 13,
+      "north": 13,
+      "west": 13
+    },
+    "homeCounts": {
+      "south": 14,
+      "east": 14,
+      "north": 12,
+      "west": 12
+    },
+    "witnessLength": 52,
+    "maxWaitingInSolution": 2,
+    "pairs": 26,
+    "initialFree": 4,
+    "blockingDepth": 16,
+    "randomWins": 0,
+    "matchingGreedyWins": 3,
+    "trialsPerPolicy": 60,
+    "firstChoices": [
+      {
+        "id": "P03",
+        "status": "solved",
+        "visited": 53
+      },
+      {
+        "id": "P27",
+        "status": "solved",
+        "visited": 53
+      },
+      {
+        "id": "P47",
+        "status": "solved",
+        "visited": 53
+      },
+      {
+        "id": "P48",
+        "status": "exhausted",
+        "visited": 17
+      }
+    ],
+    "orderTraps": [],
+    "humanDifficulty": "not measured; greedy simulations are not player win rates"
+  },
+  {
+    "id": "rescue-16",
+    "name": "先放谁回来",
+    "source": "pair-candidate-5-2232",
+    "initialHash": "bf7ddae80c268c1fff17ef5e7b2a24c5983e7eabc31fd34834f49e9021724d04",
+    "rows": 11,
+    "cols": 7,
+    "gridCells": 77,
+    "penguins": 52,
+    "requiredMinimum": 52,
+    "density": 0.6753246753246753,
+    "directionCounts": {
+      "south": 13,
+      "east": 13,
+      "north": 13,
+      "west": 13
+    },
+    "homeCounts": {
+      "south": 14,
+      "east": 14,
+      "north": 12,
+      "west": 12
+    },
+    "witnessLength": 52,
+    "maxWaitingInSolution": 2,
+    "pairs": 26,
+    "initialFree": 5,
+    "blockingDepth": 19,
+    "randomWins": 0,
+    "matchingGreedyWins": 2,
+    "trialsPerPolicy": 60,
+    "firstChoices": [
+      {
+        "id": "P09",
+        "status": "solved",
+        "visited": 52
+      },
+      {
+        "id": "P17",
+        "status": "solved",
+        "visited": 52
+      },
+      {
+        "id": "P25",
+        "status": "solved",
+        "visited": 52
+      },
+      {
+        "id": "P36",
+        "status": "solved",
+        "visited": 52
+      },
+      {
+        "id": "P39",
+        "status": "solved",
+        "visited": 52
+      }
+    ],
+    "orderTraps": [
+      {
+        "step": 12,
+        "id": "P39",
+        "visited": 85
+      }
+    ],
+    "humanDifficulty": "not measured; greedy simulations are not player win rates"
+  },
+  {
+    "id": "rescue-17",
+    "name": "满场调度",
+    "source": "pair-candidate-6-2264",
+    "initialHash": "decd30ba9b9af9b0a048011ea7b7c1b8e3cdbca0107d68e629817058d7cbdeb8",
+    "rows": 11,
+    "cols": 8,
+    "gridCells": 88,
+    "penguins": 60,
+    "requiredMinimum": 59,
+    "density": 0.6818181818181818,
+    "directionCounts": {
+      "south": 15,
+      "east": 15,
+      "north": 15,
+      "west": 15
+    },
+    "homeCounts": {
+      "south": 16,
+      "east": 16,
+      "north": 14,
+      "west": 14
+    },
+    "witnessLength": 60,
+    "maxWaitingInSolution": 2,
+    "pairs": 30,
+    "initialFree": 3,
+    "blockingDepth": 13,
+    "randomWins": 0,
+    "matchingGreedyWins": 12,
+    "trialsPerPolicy": 60,
+    "firstChoices": [
+      {
+        "id": "P06",
+        "status": "solved",
+        "visited": 59
+      },
+      {
+        "id": "P21",
+        "status": "solved",
+        "visited": 62
+      },
+      {
+        "id": "P25",
+        "status": "exhausted",
+        "visited": 3
+      }
+    ],
+    "orderTraps": [],
+    "humanDifficulty": "not measured; greedy simulations are not player win rates"
+  },
+  {
+    "id": "rescue-18",
+    "name": "远近呼应",
+    "source": "pair-candidate-6-141",
+    "initialHash": "b0ab61005d08a008c9830e01a9dedfb1a0867ca7170b92f14c36feeb16e1f83b",
+    "rows": 11,
+    "cols": 8,
+    "gridCells": 88,
+    "penguins": 60,
+    "requiredMinimum": 59,
+    "density": 0.6818181818181818,
+    "directionCounts": {
+      "south": 15,
+      "east": 15,
+      "north": 15,
+      "west": 15
+    },
+    "homeCounts": {
+      "south": 16,
+      "east": 16,
+      "north": 14,
+      "west": 14
+    },
+    "witnessLength": 60,
+    "maxWaitingInSolution": 2,
+    "pairs": 30,
+    "initialFree": 4,
+    "blockingDepth": 20,
+    "randomWins": 0,
+    "matchingGreedyWins": 0,
+    "trialsPerPolicy": 60,
+    "firstChoices": [
+      {
+        "id": "P20",
+        "status": "solved",
+        "visited": 79
+      },
+      {
+        "id": "P23",
+        "status": "solved",
+        "visited": 103
+      },
+      {
+        "id": "P28",
+        "status": "solved",
+        "visited": 65
+      },
+      {
+        "id": "P51",
+        "status": "solved",
+        "visited": 65
+      }
+    ],
+    "orderTraps": [
+      {
+        "step": 8,
+        "id": "P51",
+        "visited": 94
+      }
+    ],
+    "humanDifficulty": "not measured; greedy simulations are not player win rates"
+  },
+  {
+    "id": "rescue-19",
+    "name": "四屋连环",
+    "source": "pair-candidate-6-708",
+    "initialHash": "6e7c7bcb4dafabff849b97daad59ff310baa5b1803649dba11173495b8cf5174",
+    "rows": 11,
+    "cols": 8,
+    "gridCells": 88,
+    "penguins": 60,
+    "requiredMinimum": 59,
+    "density": 0.6818181818181818,
+    "directionCounts": {
+      "south": 15,
+      "east": 15,
+      "north": 15,
+      "west": 15
+    },
+    "homeCounts": {
+      "south": 16,
+      "east": 16,
+      "north": 14,
+      "west": 14
+    },
+    "witnessLength": 60,
+    "maxWaitingInSolution": 2,
+    "pairs": 30,
+    "initialFree": 4,
+    "blockingDepth": 25,
+    "randomWins": 0,
+    "matchingGreedyWins": 2,
+    "trialsPerPolicy": 60,
+    "firstChoices": [
+      {
+        "id": "P04",
+        "status": "exhausted",
+        "visited": 15
+      },
+      {
+        "id": "P11",
+        "status": "solved",
+        "visited": 80
+      },
+      {
+        "id": "P22",
+        "status": "solved",
+        "visited": 84
+      },
+      {
+        "id": "P57",
+        "status": "solved",
+        "visited": 67
+      }
+    ],
+    "orderTraps": [],
+    "humanDifficulty": "not measured; greedy simulations are not player win rates"
+  },
+  {
+    "id": "rescue-20",
+    "name": "冰岛总调度",
+    "source": "pair-candidate-6-629",
+    "initialHash": "77cb0a770a9495b30cb59d0529557bb2676b2417164b35da89fec8cb5d24e9d2",
+    "rows": 11,
+    "cols": 8,
+    "gridCells": 88,
+    "penguins": 60,
+    "requiredMinimum": 59,
+    "density": 0.6818181818181818,
+    "directionCounts": {
+      "south": 15,
+      "east": 15,
+      "north": 15,
+      "west": 15
+    },
+    "homeCounts": {
+      "south": 16,
+      "east": 16,
+      "north": 14,
+      "west": 14
+    },
+    "witnessLength": 60,
+    "maxWaitingInSolution": 2,
+    "pairs": 30,
+    "initialFree": 4,
+    "blockingDepth": 23,
+    "randomWins": 0,
+    "matchingGreedyWins": 0,
+    "trialsPerPolicy": 60,
+    "firstChoices": [
+      {
+        "id": "P24",
+        "status": "solved",
+        "visited": 93
+      },
+      {
+        "id": "P28",
+        "status": "exhausted",
+        "visited": 4
+      },
+      {
+        "id": "P35",
+        "status": "solved",
+        "visited": 87
+      },
+      {
+        "id": "P36",
+        "status": "solved",
+        "visited": 72
+      }
+    ],
+    "orderTraps": [
+      {
+        "step": 2,
+        "id": "P24",
+        "visited": 19
+      },
+      {
+        "step": 4,
+        "id": "P24",
+        "visited": 12
+      }
+    ],
+    "humanDifficulty": "not measured; greedy simulations are not player win rates"
+  }
+]
