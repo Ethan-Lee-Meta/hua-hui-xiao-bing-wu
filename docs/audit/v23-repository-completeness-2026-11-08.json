@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-08",
+  "repository": "Ethan-Lee-Meta/hua-hui-xiao-bing-wu",
+  "phase": "Baseline remote verification and pre-commit materials preparation",
+  "baseline": {
+    "commit": "ff887677729370a80aac8bc6211f2e740ff2094a",
+    "remoteTreeTruncated": false,
+    "remoteFiles": 580,
+    "remoteBlobBytes": 50317273,
+    "localCommittedFiles": 580,
+    "missingRemote": [],
+    "extraRemote": [],
+    "differentBlobHashes": [],
+    "tsGameScripts": 34,
+    "runtimeMp3Files": 48
+  },
+  "exactCopiesAdded": [
+    {
+      "path": "docs/submission/备案填写文案.txt",
+      "sourceRelativeToWorkspace": "outputs/小游戏资料/滑回小冰屋_备案填写文案.txt",
+      "bytes": 6517,
+      "sha256": "7dad18e689b8e96f6fd44e2a3a8c48d6e87f8bb4d48b5ee0c8893e34e07a5917",
+      "exactCopy": true
+    },
+    {
+      "path": "docs/submission/提审资料草稿_2026-11-07.txt",
+      "sourceRelativeToWorkspace": "outputs/小游戏资料/滑回小冰屋_V23_提审资料草稿.txt",
+      "bytes": 1627,
+      "sha256": "bdaf73573ea8779423c1eab5afeea661a70054099ded5c15508a871e9ba29560",
+      "exactCopy": true
+    },
+    {
+      "path": "docs/design/early-ice-routing-concept.png",
+      "sourceRelativeToWorkspace": "outputs/企鹅归归岛_冰路编排流程.png",
+      "bytes": 2429012,
+      "sha256": "2fa5aabebe05331ed28cfb05425c0555ddc46754f2b65da285c7885f152650fc",
+      "exactCopy": true
+    },
+    {
+      "path": "docs/design/early-gameplay-options.png",
+      "sourceRelativeToWorkspace": "outputs/企鹅归归岛_四种玩法对比.png",
+      "bytes": 2225030,
+      "sha256": "97f3411fd153d3b44857abb2e33a507d9243104132a1ecabe57a2fac13f3164f",
+      "exactCopy": true
+    },
+    {
+      "path": "docs/art-source/scenes/scene-aurora.png",
+      "sourceRelativeToWorkspace": "outputs/V15_场景素材/scene-aurora.png",
+      "bytes": 2122118,
+      "sha256": "e08bc7206421dab8805c62c6b54384384e8ce7afc9a44203f9f5275a3d32029a",
+      "exactCopy": true
+    },
+    {
+      "path": "docs/art-source/scenes/scene-camp.png",
+      "sourceRelativeToWorkspace": "outputs/V15_场景素材/scene-camp.png",
+      "bytes": 2191713,
+      "sha256": "c77a3a425eeeda2a9a385ac398c2e43f407fcef6b971ca81c5ff3b9253750ea6",
+      "exactCopy": true
+    },
+    {
+      "path": "docs/art-source/scenes/scene-playground.png",
+      "sourceRelativeToWorkspace": "outputs/V15_场景素材/scene-playground.png",
+      "bytes": 2135817,
+      "sha256": "9efbd5537185534dd1b5de9adc780ccb50d772e7696d3afd75389c5808f97d75",
+      "exactCopy": true
+    }
+  ],
+  "editedSourceNote": "docs/art-source/场景生成说明.md preserves original prompts; only local Markdown links become repository-relative links.",
+  "newDocumentation": [
+    "docs/GAME_OVERVIEW.md",
+    "docs/REPOSITORY_CONTENTS.md",
+    "docs/submission/README.md",
+    "docs/submission/适龄与版本更新文案.txt",
+    "docs/design/README.md",
+    "docs/art-source/README.md",
+    "docs/audit/v23-screenshots/README.md"
+  ],
+  "gameRuntimeChanged": false,
+  "buildEvidence": "v23-delivery-builds.json",
+  "plannedDeliveryTag": "v23.0.0-delivery.1",
+  "wechatReviewAndPublication": "Final status unknown; later backend form filling does not establish submission or approval.",
+  "note": "This versioned report records the baseline and prepared local delivery; it is not a claim of a completed future Git push or WeChat release."
+}
