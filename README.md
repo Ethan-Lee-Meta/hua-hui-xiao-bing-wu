@@ -89,6 +89,8 @@ npm run audit:size
 
 两个构建按顺序运行，避免同时占用 Creator 临时目录。构建脚本会应用自定义加载页、实际企鹅动画和启动音频；若在编辑器中手动构建，之后运行 `npm run brand:builds`。
 
+微信构建会生成官方游戏深度保护配置。首次加固和真机验证步骤见[微信小游戏代码加固](docs/WECHAT_CODE_FORTIFY.md)。
+
 - 网页预览：`python -m http.server 8769 --directory build/web-mobile`，然后打开 `http://127.0.0.1:8769/`。不要直接双击 HTML。
 - 微信预览：开发者工具导入 `build/wechatgame`，使用有当前 AppID 开发权限的微信账号，点击“预览”生成手机二维码。
 - 微信代码上传：在开发者工具“上传”填写版本和说明；管理员之后在微信后台办理体验、审核和发布。
