@@ -24,6 +24,7 @@ project.private.config.json
 *.key
 *.p12
 *.pfx
+id_rsa.conf
 Thumbs.db
 Desktop.ini
 
