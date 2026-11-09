@@ -32,6 +32,17 @@ const targets=process.argv.slice(2);for(const target of targets.length?targets:[
   const intro=nativeFile(root,'assets/resources/audio/ready.mp3');fs.writeFileSync(root+'/boot-audio.js',fs.readFileSync('tools/startup/boot-audio-wx.js','utf8').replace('__INTRO_URL__',intro));
   fs.copyFileSync('tools/startup/first-screen.js',root+'/first-screen.js');fs.copyFileSync('assets/resources/elements/penguins.png',root+'/boot-penguins.png');let js=fs.readFileSync(root+'/game.js','utf8');if(!js.includes('firstScreen.fail'))js=js.replace('console.error(err);','console.error(err);firstScreen.fail();');fs.writeFileSync(root+'/game.js',js);
   const file=root+'/project.config.json',config=JSON.parse(fs.readFileSync(file));config.projectname='滑回小冰屋';fs.writeFileSync(file,JSON.stringify(config,null,2)+'\n');
+  // Only protect the game's own bundle. Cocos' entry and adapters load modules dynamically.
+  const gameBundle='assets/main/index.js';
+  if(!fs.statSync(path.join(root,gameBundle)).isFile())throw Error('Missing WeChat game bundle '+gameBundle);
+  const fortifyConfig={
+   watermark:{name:'水印保护',files:[gameBundle]},
+   obfuscation:{name:'代码混淆',tasks:[{level:1,files:[gameBundle]}]}
+  };
+  const fortifyFile=path.join(root,'code.fortify.config.json');
+  // Rebuilding must not silently override a protection policy changed in DevTools.
+  const fortifyJson=JSON.stringify(fortifyConfig,null,2)+'\n';
+  if(!fs.existsSync(fortifyFile))fs.writeFileSync(fortifyFile,fortifyJson,{flag:'wx'});
  }
  console.log('Branded '+target);
 }
